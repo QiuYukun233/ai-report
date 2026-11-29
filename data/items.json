@@ -1,5 +1,18 @@
 [
  {
+  "id": "8b6b82f76dc9",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-11-28T17:45:40+00:00",
+  "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster des…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-11-29T08:45:57+00:00"
+ },
+ {
   "id": "c91c032e5231",
   "title": "datasette-charts 0.4a0",
   "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
