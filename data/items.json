@@ -1,5 +1,20 @@
 [
  {
+  "id": "c14e84e29b08",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-11-29T23:58:09+00:00",
+  "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these thin…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
   "id": "8b6b82f76dc9",
   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -41,6 +56,88 @@
   "fetched_at": "2026-11-28T08:55:20+00:00"
  },
  {
+  "id": "80e2ca79a69e",
+  "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+  "url": "https://arxiv.org/abs/2611.37936",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-27T18:57:10+00:00",
+  "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modi…",
+  "authors": [
+   "Robin Faro",
+   "Antonio Lopardo",
+   "Andrea Miele",
+   "Aurelien Lucchi",
+   "Ilija Bogunovic"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "8dc9239c09f0",
+  "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+  "url": "https://arxiv.org/abs/2611.37474",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-27T13:53:34+00:00",
+  "summary": "Decision models map an input and a predefined set of options to a probability distribution over those options; they power classification, routing, scoring, and verification in software systems, and the recent release of Jev has drawn wide attention to this model class. Training-free methods build such models directly from off-the-shelf language models, so that practitioners can use increasingly capable base models immediately, without collecting data or training. Existing training-free methods, however, only adapt the base model to the decision format through a fixed, hand-designed procedure…",
+  "authors": [
+   "Hu Tu",
+   "Zhen Zhao",
+   "Linjian Meng",
+   "Yuqi Fang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "664ceb9c31e3",
+  "title": "Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes",
+  "url": "https://arxiv.org/abs/2611.37465",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-27T13:48:27+00:00",
+  "summary": "A GitHub issue can link to several pull requests (PRs), and even a merged PR may not fix it. Benchmarks for coding agents need the PR that fixed each issue, or need to know that none did. We labeled 1,051 issues from 699 repositories and compared six non-LLM methods with eleven LLM setups. Closing keywords such as \"Fixes #N\" were precise but missed about a third of fixes. Picking any merged PR never recognized that no PR was the fix. The strongest LLM setups had similar overall accuracy (92-93%) and found merged fixes at similar rates. They differed when PRs were merged but none fixed the iss…",
+  "authors": [
+   "Afridi Mahmud",
+   "Md. As-Aid Rahman",
+   "Rifat Shahriyar"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "34597b937af2",
+  "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+  "url": "https://arxiv.org/abs/2611.37395",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-27T13:00:28+00:00",
+  "summary": "Formal verification offers guarantees beyond software testing, but brings significant technical challenges as trade off. We present AutoSpec, a Rust-to-Lean toolchain and benchmark that enables coding agents to prove mathematical specifications of existing program implementations. Our toolchain extends translation-based verification to numerical algorithms, by connecting program computation with Lean's mathematical abstraction. Our benchmark comprises 159 testcases across nine algorithmic domains and, to our knowledge, is the first to decouple implementation from specification proving and eva…",
+  "authors": [
+   "Guchan Li",
+   "Hongning Wang"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
   "id": "bd99a4d0212a",
   "title": "I don’t expect superposition in transformer MLP neurons",
   "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
@@ -56,6 +153,160 @@
   "fetched_at": "2026-11-28T08:55:20+00:00"
  },
  {
+  "id": "806632cfa9ed",
+  "title": "From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming",
+  "url": "https://arxiv.org/abs/2611.37342",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-27T12:15:20+00:00",
+  "summary": "Reactive systems must continuously respond to events and coordinate interacting behaviors, making code generation challenging: reliability depends not only on individual components but on how they compose at runtime. We investigate Scenario-Based Programming (SBP) in two complementary roles: as a structured medium for communicating domain knowledge to a Large Language Model (LLM), and as the target paradigm for generated extensions. We implement the Taki card game in SBP and ask an LLM to generate Python players using progressively richer SBP-cast domain knowledge. Separately, we ask the LLM…",
+  "authors": [
+   "Adiel Ashrov",
+   "Tom Yaacov",
+   "Guy Katz"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "9ab6dc354515",
+  "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
+  "url": "https://arxiv.org/abs/2611.36866",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-27T04:07:52+00:00",
+  "summary": "Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for preference labeling. By isolating modality-specific patterns, such as hedging and stylistic scaffolding,…",
+  "authors": [
+   "Zhongyuan Liang",
+   "Thomas Hartvigsen",
+   "Irene Y. Chen",
+   "Ahmed Alaa"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "059a664e55e5",
+  "title": "Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction",
+  "url": "https://arxiv.org/abs/2611.36832",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-27T03:05:57+00:00",
+  "summary": "We introduce token steering, a search for a few prompt tokens (a slot) that make an unmodified language model behave like a modified one, and a route test, which removes the modification's direction from the model and rescores the slot. On gemma-2b-it, Llama-3-8B-Instruct and Yi-6B-Chat, three searched tokens make the model refuse harmless requests, and removing the refusal direction takes all $62$ slots we judged to $0.004$ or less on a harm-grounded judge, while removing a random direction does not. Plain instructions depend on the direction only partly: on Llama-3-8B-Instruct, instructions…",
+  "authors": [
+   "Aniket Ghosh",
+   "Mohamed Amine Merzouk",
+   "Adam Oberman"
+  ],
+  "tags": [
+   "steering",
+   "testing"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "67b111ab4f40",
+  "title": "Anticipating Errors Before Generation: Probing Evidence of Misconception Representations in Frozen LLMs",
+  "url": "https://arxiv.org/abs/2611.36632",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T20:38:09+00:00",
+  "summary": "We probe the residual hidden states of six frozen autoregressive LLMs (2B to 9B parameters) for information about student math misconceptions. On 23 misconception categories from the Eedi benchmark, linear probes reach 40.96%-46.52% multiclass accuracy (macro-$F_1$ 0.330-0.389), against a uniform-chance macro-$F_1$ of 0.043 and a majority-class accuracy of 9.6%. Probing the question stem alone, before any answer option is shown, gives comparable decodability (39.66%-44.63% accuracy), which is consistent with models encoding likely errors while reading the stem. Across layers, misconception in…",
+  "authors": [
+   "Vivek Hruday Kavuri",
+   "Abraham Paul Elenjical",
+   "Vasudeva Varma"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "eb175fcdf118",
+  "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
+  "url": "https://arxiv.org/abs/2611.36621",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T20:24:57+00:00",
+  "summary": "Multimodal Medical Large Language Models (MedLLMs) are increasingly being explored in various healthcare settings. So far, existing efforts have predominantly focused on integrating structured electronic health records (EHR) with medical imaging and text data. However, relatively little is known about the capability of such models to jointly leverage paired EHR data and physiological waveforms. This is particularly important given the broad real-world usage and availability of waveforms for diagnosis, monitoring, and risk assessment. In this work, WavEHR, we perform a systematic evaluation of…",
+  "authors": [
+   "Megha Thukral",
+   "Yusuf Ali",
+   "Harish Haresamudram",
+   "Shruthi K. Hiremath",
+   "Katrin Hänsel",
+   "Zsolt Kira",
+   "Thomas Plötz"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "9bd8d57a8318",
+  "title": "Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models",
+  "url": "https://arxiv.org/abs/2611.36612",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T20:06:10+00:00",
+  "summary": "Visual understanding is inherently hierarchical, as high-level semantic concepts are composed of fine-grained, spatially localized components. Yet existing interpretability methods typically focus on a single feature scale, either local or global, leaving a critical gap in understanding the compositional structure between them. Recovering this structure without supervision is particularly challenging, as the correspondence between local and global concepts is latent, varies across samples, and may emerge only through inconsistent or partial patterns. To address this challenge, we introduce Lo…",
+  "authors": [
+   "Itay Benou",
+   "Tammy Riklin Raviv"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "fdbb91ce7c0d",
+  "title": "Jevidence: Evidence for System One Model Decisions",
+  "url": "https://arxiv.org/abs/2611.36493",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T18:02:48+00:00",
+  "summary": "System One models (such as Jev) are emerging as an effective and efficient classifier built by fine-tuning language models. Unlike language models, these models do not output text prior to classification, and as a result, inference is orders of magnitude faster than that of language models. Despite these advantages, System One models still lack important capabilities present in language models such as the ability to retrieve evidence (references) relevant for evaluating their output. In this work, we introduce Jevidence, a method to provide evidence for System One model outputs in a single fo…",
+  "authors": [
+   "Andrew Cheng",
+   "Jonathan Geuter",
+   "David Alvarez-Melis",
+   "Adityanarayanan Radhakrishnan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "a5f4d9f7024b",
+  "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+  "url": "https://arxiv.org/abs/2611.36483",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T17:59:13+00:00",
+  "summary": "Readout tools play an important role in mechanistic interpretability by mapping intermediate transformer representations to interpretable concepts. Existing linear readouts may miss concepts recoverable through nonlinear computation, while unrestricted nonlinear decoding can retrieve additional information from other prompt positions. We introduce iLens, a training-free mechanistic interpretability tool for reading and editing concepts in intermediate transformer representations. By applying attention knockout to block access to other token representations in the remaining layers, iLens makes…",
+  "authors": [
+   "Mohammadali Banayeeanzade",
+   "Hosein Hasani",
+   "Reihaneh Zohrabi",
+   "Mahdieh Soleymani Baghshah"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
   "id": "316e60a88e0f",
   "title": "Quoting Jack Despain Zhou",
   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
@@ -67,6 +318,25 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-11-27T09:40:45+00:00"
+ },
+ {
+  "id": "7315dc4b0778",
+  "title": "Waypoint: Collaborative Planning and Authorising with Coding Agents",
+  "url": "https://arxiv.org/abs/2611.36197",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-26T14:54:24+00:00",
+  "summary": "When delegating tasks to autonomous coding agents, developers increasingly rely on plan modes to review intended changes before execution. However, because current agents generate these plans as flat conversational text, developers struggle to pinpoint flawed assumptions, attach localised feedback, or verify if a chatbot's revision addresses their concerns. As agents tackle more complex, long-running tasks, this intermediate step becomes a critical bottleneck. Flawed, unquestioned assumptions during planning may lead to incorrect implementations and lost trust. To make pre-execution oversight…",
+  "authors": [
+   "Ludwig Felder",
+   "Leon Cena",
+   "Chunyang Chen"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
  },
  {
   "id": "ec16ddcaa46b",
@@ -82,6 +352,103 @@
    "sae"
   ],
   "fetched_at": "2026-11-27T09:40:45+00:00"
+ },
+ {
+  "id": "e2aa4cfb8a74",
+  "title": "Structure Meets Attributes: A Sparse Graph Kernel Built from Neighborhood Pairs and Paths",
+  "url": "https://arxiv.org/abs/2611.35991",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T12:14:47+00:00",
+  "summary": "Graph learning methods often require extensive tuning, while incorporating continuous node attributes into graph kernels can be computationally expensive. To tackle these issues we introduce the Neighborhood Subgraph Pairwise Path Kernel (NSPPK), which maps graphs with continuous node attributes into high-dimensional sparse feature vectors. NSPPK encodes graph structure through hashed pairs of rooted subgraphs augmented with shortest-path connectors, and incorporates continuous attributes through structure-dependent aggregation. This avoids attribute discretization and allows graph similariti…",
+  "authors": [
+   "Cosmina Simionescu",
+   "Fabrizio Costa"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "18bd3e57dcf2",
+  "title": "Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model",
+  "url": "https://arxiv.org/abs/2611.35966",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T11:51:01+00:00",
+  "summary": "Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reusable backbone generalizing across tasks. Clay v1.5 is an open (Apache-2.0), 311M-parameter ViT-L/8 masked autoencoder for Earth observation. It is conditioned on band wavelengths and ground sample distance (GSD), so one frozen checkpoint embeds optical and SAR band combinations across resolutions. It was pretrained on 72.1M 256x256 pixel chips from seven pu…",
+  "authors": [
+   "Bruno Sánchez-Andrade Nuño",
+   "Soumya Ranjan Mohanty",
+   "Daniel Wiesmann",
+   "Mason Grimshaw",
+   "Dan Hammer",
+   "Samuel Barrett",
+   "Konstantin Klemmer",
+   "Avery Cohn"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "8f70132fc623",
+  "title": "RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware",
+  "url": "https://arxiv.org/abs/2611.35798",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-26T09:19:46+00:00",
+  "summary": "Results in multi-robot research come from trials, in simulation and with physical robots. The conditions of each trial are often tracked by hand, so a trial that did not run as declared can still count as evidence and change the reported result without anyone noticing. We present RoboFACTS (Factors, A Contract, and checked Trials in Simulation and on hardware), a declarative experiment design framework. The researcher declares the factors of an experiment, their levels, and the fields that every trial must record. The framework plans the trials that are still missing, checks the setup before…",
+  "authors": [
+   "Alejandro Lorite-Mora"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "69d6a2e2c43a",
+  "title": "EmbeddingProstate: A Unified Model Integrating Diagnostic, Spatial, and Semantic Representations for Prostate MRI",
+  "url": "https://arxiv.org/abs/2611.35785",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-26T09:03:15+00:00",
+  "summary": "Training examples for prostate MRI are scattered across institutions, tasks, and training objectives. A segmentation model is trained on the exams with lesion masks, a classification model on the exams labeled for clinically significant prostate cancer (csPCa), and an image-report model on the exams with reports, which leaves several specialist models, each optimized on its own data, and a radiologist needs all of them to read one exam. Hence, we investigate whether the same training examples can instead produce one model that matches or even beats each specialist. We present EmbeddingProstat…",
+  "authors": [
+   "Zhonghao Liu",
+   "Hanxue Gu",
+   "Yu-Dong Zhang",
+   "Jie Bao",
+   "Kang Wang",
+   "Yang Yang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "95b0d42e9ec9",
+  "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+  "url": "https://arxiv.org/abs/2611.35635",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-26T06:46:40+00:00",
+  "summary": "As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This underscores the need for \\emph{GUI traversal testing}, which explores applications through their GUIs and reports defective behaviors. With strong visual reasoning ability, VLM-powered GUI agents offer a promising approach to this task. However, existing GUI-agent benchmarks evaluate either navigation capability with t…",
+  "authors": [
+   "Zixun Wang",
+   "Xiaolei Li",
+   "Wenao Ma",
+   "Mengyang Wu",
+   "Pingping Zhang",
+   "Zhijian Hou"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
  },
  {
   "id": "51efa56d95be",
@@ -124,6 +491,109 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-11-26T09:31:42+00:00"
+ },
+ {
+  "id": "0f3debd786fa",
+  "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+  "url": "https://arxiv.org/abs/2611.35273",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-25T22:26:52+00:00",
+  "summary": "A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and current evidence is primarily correlational. In this work, we study this question using mechanistic interpretability and targeted internal interventions. We localize components associated with creativity by predicting creativity metrics across established creativity benchmarks. We then intervene on these components and measure the resulting changes in factuality benchmarks. Across settings, we observe a component-level tra…",
+  "authors": [
+   "Neta Glazer",
+   "Hadas Orgad",
+   "Lenny Aharon",
+   "Ethan Fetaya"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "96d9defda906",
+  "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+  "url": "https://arxiv.org/abs/2611.35253",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-25T21:47:10+00:00",
+  "summary": "Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability. With task of ficticious unlearning for LLMs (TOFU) as our benchmark, we train SAEs across layers and dictionary sizes from 4K to 64K for GPT-2 Small, Medium, Large, and Llama 3.2 1B, then suppress features most specific to forget examples during inference. Results show that dictionary size has a scale-dependent effect:…",
+  "authors": [
+   "Amartya Hatua",
+   "Filip Cano",
+   "Badri Narayan Subudhi"
+  ],
+  "tags": [
+   "evals",
+   "sae"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "b3bd3bd10d2d",
+  "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+  "url": "https://arxiv.org/abs/2611.35250",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-25T21:43:50+00:00",
+  "summary": "Most existing software engineering benchmarks evaluate coding agents on concrete, well-specified tasks, commonly by providing a codebase together with a user-reported issue to resolve. However, as users delegate increasingly broad outcomes to coding agents, the natural next step is for agents to determine not only how to perform useful work, but also what useful work needs to be done. An agent entrusted with a repository should be able to decide what is broken, which problems matter, and how to solve them before they are reported. We introduce SWE-sweep, a benchmark for this open-ended settin…",
+  "authors": [
+   "Kilian Lieret",
+   "Jeffrey Jian Ma",
+   "Rahul Kindi",
+   "Yuxiang Wei",
+   "Jeremy Ma",
+   "Sten Sootla",
+   "Parth Thakkar",
+   "Chao Beyond Zhou"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "81eb03779430",
+  "title": "Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions",
+  "url": "https://arxiv.org/abs/2611.35203",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-25T20:39:14+00:00",
+  "summary": "On questions with no correct answer a language model cannot be right or wrong, so what matters is not accuracy but whose judgment the user is receiving. Across 220 contested questions in five domains we find that how far a model's own position steers the advice it gives is not a property of language models but a property set in training, and it differs sharply between them: on public policy, three of six models adopt and amplify whatever position the user arrives with, one overrides it, and two decline to reach a verdict. None of this is a capability limit. Asked instead to argue a stated sid…",
+  "authors": [
+   "Rohan N. Pradhan",
+   "Michael Fore",
+   "Adam Weinberger",
+   "Adam Wells",
+   "Steve Goley"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
+ },
+ {
+  "id": "da7912894635",
+  "title": "J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds",
+  "url": "https://arxiv.org/abs/2611.35165",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-25T19:49:17+00:00",
+  "summary": "Learning versatile representations from unlabelled LiDAR point clouds is crucial for systems that perceive and interact with physical environments. While joint-embedding predictive architectures (JEPAs) have had great success in images and video, prior work on self-supervised learning (SSL) for point clouds has largely focused on invariance-based methods. We address positional information leakage when adapting JEPA for point clouds and introduce a sparse deformable attention layer to build a leakage-free predictor. To improve SSL at scale, we modify existing convolution-transformer hybrid enc…",
+  "authors": [
+   "Pauline Nässlander",
+   "Willem Verbeke",
+   "Adam Lilja",
+   "Fredrik Kahl",
+   "Lars Hammarstrand"
+  ],
+  "tags": [],
+  "fetched_at": "2026-11-30T09:52:05+00:00"
  },
  {
   "id": "58fc9fd4618c",
