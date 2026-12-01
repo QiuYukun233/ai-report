@@ -1,5 +1,460 @@
 [
  {
+  "id": "84c55c0383d4",
+  "title": "Quoting Josh Dunsterville",
+  "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-01T16:10:18+00:00",
+  "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "c13aec133dbe",
+  "title": "anthropics/claude-code v2.1.333",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-11-30T22:30:49+00:00",
+  "summary": "## What's changed - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch - Added the ability for Claude to stop one running agent of a workflow while the others continue - Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit - Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together - Added a notice when a held message from another session expires unanswered - Self-hosted runner: Added…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "1896c9221e1d",
+  "title": "Week Progress",
+  "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-11-30T19:57:27+00:00",
+  "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+  "authors": [],
+  "tags": [
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "7f805bce5baa",
+  "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+  "url": "https://arxiv.org/abs/2611.41870",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T18:48:34+00:00",
+  "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer d…",
+  "authors": [
+   "Engin Deniz Alpman",
+   "Hüseyin Oktay Altun"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "914bc2e65a8c",
+  "title": "ConceptBasis",
+  "url": "https://arxiv.org/abs/2611.41772",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T18:09:20+00:00",
+  "summary": "The linear representation hypothesis proposes that semantic concepts are encoded as directions in a model's embedding space. Directions estimated with linear probes or differences between group means already support useful concept readout, steering, and debiasing. However, directions that work individually need not form a separable, additive coordinate system. Such a coordinate system would make output embeddings natively interpretable and enable more precise test-time interventions. Group-mean-derived directions can be confounded by co-occurring concepts, while directions estimated after con…",
+  "authors": [
+   "Xinyun Zhou",
+   "Walter Gerych"
+  ],
+  "tags": [
+   "probing",
+   "steering",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "fd63bf0ed939",
+  "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
+  "url": "https://arxiv.org/abs/2611.41640",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T17:03:14+00:00",
+  "summary": "Interpretability methods can now read what a model will say before it says it. The Jacobian lens (J-lens) reads representations that its authors argue constitute a global workspace in LLMs. However, whether this workspace extends to physical action remains unclear. If a robot policy shares a workspace for words and actions, reading and editing its verbal representations should let us predict and steer its behavior. We test this in Galaxea G0.5, a vision-language-action model (VLA) that writes a plan, an arm token and discrete action tokens with shared weights in one decoding stream. Despite t…",
+  "authors": [
+   "Aadi Palnitkar",
+   "Dmytro Kurdydyk"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "155537b75827",
+  "title": "Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries",
+  "url": "https://arxiv.org/abs/2611.41565",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T16:32:22+00:00",
+  "summary": "Large language models hallucinate most on facts that are weakly represented in their training data, and standard remedies (sampling more answers, or generating longer reasoning traces) spend compute without first asking whether the model knows the answer at all. We study this question on 791,060 evidence-grounded Arabic/English long-tail facts, giving 1.58M behavioral probe points per model across five open LLMs (8B-120B). The long tail is closed to everyone: every model leaves 67-93% of the bank unknown per language, and unknown sets overlap across model families with Jaccard similarity 0.75…",
+  "authors": [
+   "Owais Aijaz",
+   "Nikhil Ranjan",
+   "Maaz Maqsood",
+   "Ahmer Tabassum",
+   "Haonan Li",
+   "Hector Xuguang Ren",
+   "Zhengzhong Liu",
+   "Preslav Nakov"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "1b5f66f511ff",
+  "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
+  "url": "https://arxiv.org/abs/2611.41539",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T16:21:05+00:00",
+  "summary": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model's training history. In this study, we introduce LensLapse, an open-source web application for interactive exploration of a model's training history through token-level interpretability. Users can scrub a slider across public checkpoints from five model families and three multilingual checkpoint suites and observe how per-layer, per-position logit lens…",
+  "authors": [
+   "Tatsuki Okada",
+   "Yusuke Sakai",
+   "Taro Watanabe"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "fb7072c19898",
+  "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+  "url": "https://arxiv.org/abs/2611.41523",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T16:15:12+00:00",
+  "summary": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relat…",
+  "authors": [
+   "Yide Tao",
+   "Yichen Liu",
+   "Weize Cai",
+   "Maple Shao",
+   "Matthew Willaton",
+   "Mehrtash Harandi",
+   "Hai L. Vu",
+   "Yongqi Dong"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "cc399290a45c",
+  "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+  "url": "https://arxiv.org/abs/2611.41417",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T15:35:24+00:00",
+  "summary": "AI agents are typically evaluated one task at a time, yet deployed agents work through task after task in persistent sessions where conversation history, memory, and files carry over. We build sequential versions of GAIA2 and SWE-Bench Pro in which agents solve up to 40 tasks in a single session, with tasks and graders unchanged. Task success then depends on the model: Opus 4.6 and GPT-5.4 stay near their independent baselines, whereas DeepSeek v4 Pro loses 5.9 percentage points on average. Behavior changes for every model, with up to 60% fewer output tokens and less exploration. Agents reuse…",
+  "authors": [
+   "Romain Froger",
+   "Matteo Bettini",
+   "Théophile Laurent",
+   "Kavya Kopparapu",
+   "Grégoire Mialon",
+   "Amine Benhalloum",
+   "Djamé Seddah",
+   "Thomas Scialom"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "07aa0420e077",
+  "title": "SICP Industry Summit 2026-07: AI and Secure Software Development Summit",
+  "url": "https://arxiv.org/abs/2611.41239",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T14:09:36+00:00",
+  "summary": "AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations. AI as part of the supply chain also increases products' attack surface. On July 8, 2026, researchers from Paderborn University, also in the context of SICP - Software Innovation Campus Paderborn conducted an AI and Secure Software Development Summit with a diverse set of 12 practitioners from 12 companies, modelled after S3C2 Secure Software Supply Chain summits. The goal of the Summit is to enable sharing b…",
+  "authors": [
+   "Anna Lena Rotthaler",
+   "Yasemin Acar",
+   "Stefanie Borchert",
+   "Simon Oberthür",
+   "Elisabeth Ostryanin",
+   "Dana Rohmann",
+   "Juraj Somorovsky",
+   "Simon Trang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "6483cb899e7c",
+  "title": "SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications",
+  "url": "https://arxiv.org/abs/2611.41210",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T13:51:25+00:00",
+  "summary": "A scientific chart both represents experimental data and serves as evidence for the message an author draws from it, so a chart, the evidence needed to reconstruct it, and the author-written finding it supports form one unit. Existing resources align only part of that unit: a published chart is paired with a caption, a data table, or code, while the finding it supports is left outside the instance. To align the unit as a whole, we introduce SciChartAlign, a dataset of 4,342 charts from 2,336 published NLP papers that aligns each source chart and caption with a reconstructed data table, execut…",
+  "authors": [
+   "Hyeonseok Kang",
+   "Hyuk Namgoong",
+   "Jaewon Heo",
+   "Sangkeun Jung"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "43f2ea0a559c",
+  "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+  "url": "https://arxiv.org/abs/2611.41054",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T12:34:29+00:00",
+  "summary": "Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, we present a systematic empirical study on LLM biases across pre-training, mid-training, and post-training, examining bias emergence, the effects of training configurations, and underlying mechanisms. Our experiments cover over 780 model checkpoints, including 10 random training seeds and 25 pre-tra…",
+  "authors": [
+   "Omar Yahia",
+   "Xuran Zhou",
+   "Aaryan Gupta",
+   "Julian McAuley",
+   "Xin Xu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "400c5d85c523",
+  "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+  "url": "https://arxiv.org/abs/2611.40983",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T11:55:45+00:00",
+  "summary": "Developers inherit each other's code, but not the reasons behind it, which stay in past coding-agent sessions. BECOS (Bidirectional Episodic Consolidated Over Sessions) turns those sessions into claims, such as decisions, requirements and findings, each kept with who stated it, whether it was proposed, adopted or tested, and its source session, and gives a later task a small packet of that evidence. We evaluated BECOS on five benchmarks. Team questions: on a real team's questions whose answers existed only in past sessions, an agent with BECOS was correct in 8 of 9 runs, against none without…",
+  "authors": [
+   "Nikhil Kumar Jha",
+   "Amitoj Cheema"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "90cd03ffbd57",
+  "title": "BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance",
+  "url": "https://arxiv.org/abs/2611.40640",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T08:04:20+00:00",
+  "summary": "Autonomous coding agents accelerate localized patch synthesis, yet sustaining repository-level software evolution across multi-turn edits requires preserving verifiable links among specifications, architectural boundaries, source symbols, and test executions. Existing scaffolds conflate self-reported metadata, static file checks, and historical test outcomes with currently valid evidence, letting stale test runs, silent architectural drift, risk self-downgrades, and unverified host claims pass completion gates while flooding agent contexts. We decouple structural facts from governance authori…",
+  "authors": [
+   "Zhengshuai Yang",
+   "Changyun Li"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "d6264cff89fd",
+  "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?",
+  "url": "https://arxiv.org/abs/2611.40622",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T07:50:49+00:00",
+  "summary": "Coding agents open pull requests (PRs) at scale, and many are merged with minimal human review, yet people remain accountable for what gets merged. When review is skipped or left to agents, teams lose what PRs provide beyond defect detection: understanding, rationale, and knowledge transfer. Behind each agent-authored PR lies an execution trajectory recording what the agent read, changed, ran, and abandoned. Conventional review surfaces only the diff and the agent's own description. While raw trajectories are often too long for practical use during code review, they should be converted into c…",
+  "authors": [
+   "Hannah Estes",
+   "Saba Khanmohammadi",
+   "Amirali Rayegan",
+   "Rujuta Palimkar",
+   "Wesley Assunção"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "28a1acf0dd01",
+  "title": "SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget",
+  "url": "https://arxiv.org/abs/2611.40586",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T07:08:12+00:00",
+  "summary": "Recent systems that design quantization for large language models rely on outside help, such as a frontier coding agent. We ask whether a model can compress itself with no stronger model, API, teacher or gold label in the loop, and study this as fixed-budget self-quantization. In SelfQuant, the frozen BF16 model is the only intelligence: starting from its own BF16 weights, eight independent sessions of the model per generation measure those weights with tools and write programs that return mixed-precision configurations over 2, 3, 4, 8 and 16 bits, stored in no more bytes than uniform 4-bit w…",
+  "authors": [
+   "Linghua Zhang",
+   "Yunhe Li"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "e4780325a630",
+  "title": "Code2Figure: Generating Implementation-Faithful and Controllable Method Figures from Research Code",
+  "url": "https://arxiv.org/abs/2611.40508",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T05:53:18+00:00",
+  "summary": "As coding agents rapidly generate and edit research implementations, researchers increasingly lose their grasp of their own methods. Method figures can restore this grasp, but scientific figure generation reduces manual effort without aligning figures with the code, and software structure visualization draws design diagrams from the code without organizing them for scientific readability. To address both, we introduce Code2Figure, which generates method figures from research repositories via a figure graph, a hierarchy of scientific components and relations grounded in the source code and opt…",
+  "authors": [
+   "Takuro Kawada",
+   "Ryugo Morita",
+   "Ryotaro Shimizu",
+   "Ko Watanabe",
+   "Hitoshi Iyatomi"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "4e36c22ecb9d",
+  "title": "Clash of Languages: Political Neutrality of LLMs Shifts with the Prompting Language",
+  "url": "https://arxiv.org/abs/2611.40375",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T03:58:39+00:00",
+  "summary": "Large language models are used globally in dozens of languages, yet most studies of their political bias vary one factor at a time. In this work, we evaluate 11 models, developed in 5 countries, under 16 languages and 14 socio-political topics, generating $\\sim$74,000 passages and scoring each cell's neutral passages with a linear probe trained on that cell's own pro and con embeddings, so the measure is label-invariant. A variance decomposition shows that the prompting language explains roughly $5\\times$ more systematic variance in the neutral point than the choice of model. The pattern is s…",
+  "authors": [
+   "Alfonso Amayuelas",
+   "Efstathios Siatras",
+   "Nikolas Belle",
+   "Dakota Barnes",
+   "Antonina Sinelnik",
+   "Ashay Srivastava",
+   "Drishti Sharma",
+   "Avneet Kaur"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "e21b7466a8f4",
+  "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+  "url": "https://arxiv.org/abs/2611.40368",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T03:57:19+00:00",
+  "summary": "Production coding agent harnesses routinely reinvent five subsets of version control: session trees, file snapshots, context compaction, subagent worktrees, and memory folders. Because these subsystems live in separate logs and mutable directories, rewinding files desynchronizes conversation history and rewriting prefixes invalidates KV-caches. We present git-harness, an open-source, zero-dependency coding agent harness that builds directly on Git's object model and plumbing. Every turn, workspace snapshot, offloaded tool output, and subagent branch becomes an immutable Git object in an isola…",
+  "authors": [
+   "Hejian Sang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "57c5bd7e2ee5",
+  "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+  "url": "https://arxiv.org/abs/2611.40353",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T03:43:04+00:00",
+  "summary": "Spreadsheets are a common interface for operational data management, but building realistic spreadsheet artifacts requires coordinated edits across tables, fields, formulas, views, dashboards, workflows, and permissions. We study this problem as an execution-guided code-agent task. Given a natural-language request and an initial spreadsheet base, the agent must generate executable actions that transform the base into a persistent target artifact. This setting is different from table question answering and one-shot code generation because correctness depends on state transitions, cross-compone…",
+  "authors": [
+   "Zuowei Zhang",
+   "Xiaotian Li",
+   "Siyuan Li",
+   "Enhao Gu",
+   "Kexu Cheng",
+   "Hanbo Song",
+   "Yule Zhang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "4e62dabed20c",
+  "title": "PedsFM: Learning Pediatric Trajectories at Native Physiological Resolution with a Hybrid Discrete-Continuous Architecture",
+  "url": "https://arxiv.org/abs/2611.40221",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-30T00:59:05+00:00",
+  "summary": "Electronic health record (EHR) foundation models leverage self-supervised learning to extract clinically actionable insights without task-specific labeling. However, existing models are primarily developed and validated in adults, often discretize continuous physiological measurements, and exclude dense signals such as vital signs. These limitations are particularly relevant in pediatrics, where numerical variables are strongly age-dependent and children remain underrepresented in machine learning research. We introduce PedsFM, a pediatric-specific, decoder-only generative foundation model th…",
+  "authors": [
+   "Daniela Chanci",
+   "Baraa Abed",
+   "Mehak Arora",
+   "Henry P. Foote",
+   "Kush Narang",
+   "Noah Stanco",
+   "Tasnuba Islam",
+   "Alexandre T. Rotta"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "99dd21fcd71e",
+  "title": "DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair",
+  "url": "https://arxiv.org/abs/2611.40186",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T00:07:35+00:00",
+  "summary": "Recent advances in large language model (LLM)-driven agents have significantly improved software repair automation. While state-of-the-art LLMs achieve strong results, mainstream LLMs are more affordable but often struggle with repo-level repair due to limited controllability and weak long-horizon progress management. We introduce \\textsc{DUPLEX}, an end-to-end repo-level repair agent with a two-plane architecture: a Monitor Plane for stagnation detection and context backoff, and a Worker Plane for staged repair under independent contexts with controlled communication. On SWE-bench Verified,…",
+  "authors": [
+   "Yinuo Deng",
+   "Kaiyu Deng",
+   "Hanchen Wang",
+   "Longbin Lai",
+   "Shiqi Yang",
+   "Ying Zhang"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
   "id": "c14e84e29b08",
   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -15,6 +470,324 @@
   "fetched_at": "2026-11-30T09:52:05+00:00"
  },
  {
+  "id": "480a544aa3b8",
+  "title": "Optimizing Local Explanations in Private Tree Ensembles",
+  "url": "https://arxiv.org/abs/2611.40069",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T21:13:50+00:00",
+  "summary": "Explainability, privacy and accuracy are three essential principles for achieving trustworthiness in AI systems. However, there exists an inherent conflict in achieving these principles simultaneously. In this research, inspired by the mechanistic interpretability approach for neural networks, we propose an explainability method that leverages intrinsic model components to build local post-hoc explanations for points of interest. We demonstrate the approach on tree-based ensemble models by applying multi-objective optimization objectives on the constituent decision trees using a combination o…",
+  "authors": [
+   "Sonal Allana",
+   "Sam Fletcher",
+   "Rozita Dara",
+   "Pulei Xiong"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "4cda9eff0336",
+  "title": "Specialist Mediators: Causal Localization of Dense Fine-Tuning",
+  "url": "https://arxiv.org/abs/2611.39963",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T18:38:30+00:00",
+  "summary": "Dense fine-tuning can turn a base language model into a domain specialist, but task accuracy alone does not reveal which internal computations mediate the new behavior. We introduce specialist mediators, the internal components through which a dense specialist's lift over its base causally flows. We identify these mediators by patching specialist activations into the base model on the same input and asking which patches recover the specialist's in-domain score while minimally perturbing off-domain behavior. This separates where the specialist behavior is localized, how much of it can be recov…",
+  "authors": [
+   "Amir Asiaee"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "f3e94dd656e2",
+  "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+  "url": "https://arxiv.org/abs/2611.39870",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-29T16:55:26+00:00",
+  "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for large-scale models or optimizes post-training in isolation, leaving the end-to-end training of small agentic models poorly understood. We show that downstream agentic performance is strongly condition…",
+  "authors": [
+   "Changsheng Zhao",
+   "Ernie Chang",
+   "Zechun Liu",
+   "Dylan R. Ashley",
+   "Matteo Paltenghi",
+   "Vikas Chandra",
+   "Yangyang Shi",
+   "Raghuraman Krishnamoorthi"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "32a11e10356a",
+  "title": "What Does Graph Self-Supervision Add to Node Classification?",
+  "url": "https://arxiv.org/abs/2611.39861",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T16:49:20+00:00",
+  "summary": "A graph encoder can improve after self-supervised training without outperforming a classifier on fixed graph features. More subtly, its measured improvement can change without updating a single encoder weight. We investigate what these observations reveal about the added value of pretraining, crossing eight objectives with three architectures for frozen transductive node classification. Under a shared training recipe, the average pretrained graph convolutional network (GCN) improves on its initialization on six benchmarks. Yet when each pipeline receives a validation-selected probe, its mean…",
+  "authors": [
+   "Simone Copetti",
+   "Leonardo De Grandis",
+   "Marco D. Santambrogio"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "f5090e2dc69d",
+  "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
+  "url": "https://arxiv.org/abs/2611.39717",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-29T14:41:31+00:00",
+  "summary": "While LLM-based coding agents have advanced to repository-scale engineering, existing benchmarks predominantly focus on software maintenance, overlooking the foundational capability of system construction. We introduce CSBench, a benchmark evaluating project-level Spec-to-Code implementation across core computer science domains (e.g., OS, compilers, databases). CSBench features 100 expert-curated tasks from top-tier university assignments within containerized environments. Evaluating 9 state-of-the-art LLMs reveals a stark performance disparity: even the strongest model, GPT-5.2, achieves 94.…",
+  "authors": [
+   "Hongli Yu",
+   "Huang-ang Gao",
+   "Botian Wang",
+   "Hanlin Wu",
+   "YiFei Wang",
+   "Daoguang Zan",
+   "Anni Huang",
+   "Weinan Dai"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "a24305bd499b",
+  "title": "Forgotten but Recognizable: Erasing Classes from Released Features",
+  "url": "https://arxiv.org/abs/2611.39710",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T14:37:13+00:00",
+  "summary": "Class unlearning removes a set of classes from a trained model, with retraining on the remaining classes as the reference. When features are released, a linear probe trained on them still recognizes the forget classes in retrained models, more so for more accurate models. This implies that deleting the data of a class does not delete the class from the features. An accurate model already knows where the features of its remaining classes lie. ERAsure by SElf Knowledge (ERASE) therefore predicts the location and shape of each remaining class from the frozen model, without remaining-class sample…",
+  "authors": [
+   "Junhao Cai",
+   "Dohun Kim",
+   "Changhee Joo"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "89d8dc6db9ef",
+  "title": "MSK-LLaVA: A Multi-Image Vision-Language Model for Fracture Detection and Report Generation in Musculoskeletal Radiography",
+  "url": "https://arxiv.org/abs/2611.39669",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T13:37:00+00:00",
+  "summary": "Purpose: To develop and evaluate MSK-LLaVA, a multi-image musculoskeletal vision-language model for fracture detection and report generation, and assess AI-assisted fracture detection among nonradiologist physicians. Materials and Methods: This retrospective study included 1,404,105 radiographs from 141,241 patients during 2010-2023 (mean age, 59.7 years; 76,306 female patients), with temporal partitioning. Anatomically refined reports provided radiograph-specific supervision. MSK-LLaVA combined the musculoskeletal encoder MSK-SigLIP with a 1.7-billion-parameter language model to process up t…",
+  "authors": [
+   "Seowoo Lee",
+   "Jihun Kim",
+   "Jee Won Chai",
+   "Hyo Jin Kim",
+   "Jiwoon Seo",
+   "Yoon-Hee Choi",
+   "Hyun Beom Song",
+   "Sung Hwan Hong"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "58d1af5c3011",
+  "title": "Generalizable Probes for Detecting Factual Correctness in LLMs",
+  "url": "https://arxiv.org/abs/2611.39659",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T13:23:19+00:00",
+  "summary": "Language models are often reported to hallucinate factual information. Activation probes offer a lightweight way to detect them, yet probes trained on one benchmark often fail to generalize to others. In this work, we introduce a balanced four-class labelling scheme which improves cross-dataset performance. Across three instruction-tuned LLMs and three QA datasets with up to 6.2K test examples, non-linear probes trained solely on TriviaQA generalize zero-shot to HaluEval and PopQA, outperforming conventional binary end-of-sequence probes in five of six out-of-distribution settings. We also sh…",
+  "authors": [
+   "Smitali Bhandari",
+   "Harshith M R",
+   "Jayden Koshy Joe",
+   "Sharan Keshav",
+   "Arsh Mathur"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "264821c74001",
+  "title": "Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual OCR-VQA",
+  "url": "https://arxiv.org/abs/2611.39588",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T11:58:10+00:00",
+  "summary": "Multilingual vision-language models (VLMs) show large performance gaps in OCR-based visual question answering, raising questions about why they fail on languages such as Thai and Hindi. One possible explanation is language commitment: models may hold useful answer information but fail to express it in the target language. If so, shifting the model's language state might recover some failed answers. Activation patching can alter output-language behavior by replacing hidden states, but the English donor may also introduce answer content, making apparent recovery difficult to interpret. We there…",
+  "authors": [
+   "Surapon Nonesung",
+   "Pakin Siwathammarat",
+   "Natapong Nitarach",
+   "Warit Sirichotedumrong",
+   "Pittawat Taveekitworachai",
+   "Kunat Pipatanakul"
+  ],
+  "tags": [
+   "patching"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "764d80d9819d",
+  "title": "How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3",
+  "url": "https://arxiv.org/abs/2611.39575",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T11:48:02+00:00",
+  "summary": "Can a linear probe on a language model's prompt-time hidden state predict which upcoming answers will be wrong on an unseen corpus? We evaluate frozen Gemma-3-4B-IT representations immediately before decoding across nine medical QA corpora (5,848 binary items; 4,973 cross-corpus) and five MRQA extractive QA corpora (3,235 items; 2,750 cross-corpus). Single-source probes lose error-ranking discrimination under shift ($0.624 \\to 0.558$ AUROC medical; $0.759 \\to 0.709$ MRQA). With multi-source leave-one-corpus-out training, retaining 250 dense features raises AUROC over all 2,560 coordinates fro…",
+  "authors": [
+   "Ali Jafar",
+   "Abdul Ghani",
+   "Muhammad Tayyab",
+   "Maryam Bashir"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "05d06c3898f4",
+  "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+  "url": "https://arxiv.org/abs/2611.39561",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-29T11:25:13+00:00",
+  "summary": "Coding agents now write research papers from their repositories and revise them under a large language model (LLM) reviewer, yet nothing in this loop checks that the numbers they type follow from the data. We introduce PaperAnchor, a check that runs at each edit. For every number it writes, the agent also writes a short recipe, a few lines of Python that return the unrounded value from the raw data, and a Claude Code hook reruns it as soon as the number is typed. To find where such a check belongs, we build AnchorBench, a testbed of recent arXiv papers, real repositories, hand-checked numbers…",
+  "authors": [
+   "Thanh-Huy Nguyen",
+   "Ulas Bagci"
+  ],
+  "tags": [
+   "agents",
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "5051fa412fc3",
+  "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+  "url": "https://arxiv.org/abs/2611.39516",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-29T10:19:36+00:00",
+  "summary": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded alongside it. We introduce GameSWE, a benchmark of 150 repair and construction tasks built from open-source mods for 12 popular games across five programming languages. Each submission is compiled, loaded into the real game or its dedicated server together with the pinned third-party mods it depends on, and judged by fail-to-p…",
+  "authors": [
+   "Hui Shen",
+   "Zhihan Liu",
+   "Xingzhi Li",
+   "Sihan Xu",
+   "Yifei Zuo",
+   "Wenhao Chai",
+   "Jisen Li",
+   "Zhuoran Yin"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "16e88b0995e9",
+  "title": "Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs",
+  "url": "https://arxiv.org/abs/2611.39487",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T09:27:24+00:00",
+  "summary": "Whole-slide pathology questions often hinge on local tissue patterns, such as those distinguishing ductal from lobular breast carcinoma. Models compress gigapixel slides into a few visual tokens. Answer accuracy alone gives little indication of which tissue regions influenced a prediction. PathSleuth uses Visual Evidence Tracing for visual attribution across tissue patches, eight compressed slots and the language model. We trace each slot to its patches through routing weights and test their influence by gradient-guided deletion. Linear probes measure how well each slot encodes the queried at…",
+  "authors": [
+   "Zhuo Chen",
+   "Wenshuo Chen",
+   "Shaofeng Liang",
+   "Lei Wang",
+   "Le Yang",
+   "Zirui Wang",
+   "Kaishen Yuan",
+   "Songning Lai"
+  ],
+  "tags": [
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "27bdf929b854",
+  "title": "Semantic Apertures: Recognizing Structure Under Competing Visual Content",
+  "url": "https://arxiv.org/abs/2611.39184",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-29T00:40:54+00:00",
+  "summary": "An object's outline can provide cues to its identity even when it reveals unrelated visual content, as in a shape wiped into a fogged mirror. We introduce Semantic Apertures, a benchmark of 14,400 composites built from 600 photographs across 100 categories, in which a target-derived aperture exposes independently assigned scene content through heavy fog, allowing us to examine structural recognition under altered visibility and visual appearance. Across eight frozen checkpoints, top-1 accuracy falls from 12.44--65.06% on isolated structure to 0.17--23.08% on final composites. A matched constr…",
+  "authors": [
+   "Kianoosh Vadaei",
+   "Melika Shirian",
+   "Mohammad Sabokrou"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "cd3a5137dca4",
+  "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+  "url": "https://arxiv.org/abs/2611.39166",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T23:39:01+00:00",
+  "summary": "Activation patching is a central tool of mechanistic interpretability, and circuit explanations are often built from single-site measurements. Suppose patching a head moves a logit difference by +0.5. Does the head still contribute +0.5 after an upstream head changes? Explanations that reuse such effects assume it does, yet patching one site at a time generally cannot test this assumption. We give a framework that determines, from the internal states an experiment reaches and before any output is read, which candidate mechanisms it can distinguish. For idealised connections, we prove which po…",
+  "authors": [
+   "Ankush Kadu",
+   "Ananth Kalyanasundaram",
+   "Aswanth Krishnan"
+  ],
+  "tags": [
+   "circuits",
+   "patching",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
   "id": "8b6b82f76dc9",
   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -26,6 +799,203 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-11-29T08:45:57+00:00"
+ },
+ {
+  "id": "07821df4b4d2",
+  "title": "Decomposing and Detecting Shared Error Across Models",
+  "url": "https://arxiv.org/abs/2611.38906",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T15:24:23+00:00",
+  "summary": "AI oversight often relies on one language model auditing another, treating agreement as evidence of correctness. However, agreement conflates joint correctness with shared error, leaving identical mistakes unflagged. We study two models evaluating fixed claims to test whether shared errors can be detected without human labels and whether internal representations help. We formalize false agreement, where both models accept the same false claim, and show it is determined by individual error rates and error correlation. To detect these failures without ground truth, we introduce a label-free con…",
+  "authors": [
+   "Matt Gorbett",
+   "Sina Shaham",
+   "Suman Jana"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "ec311f0e36ca",
+  "title": "Cross-Modality Learning on Heavily Noisy Attributed Graphs",
+  "url": "https://arxiv.org/abs/2611.38713",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T10:17:42+00:00",
+  "summary": "Graph learning aims to recover latent topological structures from noisy graphs and auxiliary data. Existing attributed graph models typically learn hidden representations by integrating the node connections in graphs with the node attributes in auxiliary data, but their effectiveness is limited by heavy noise, which obscures genuine node relationships and hinders the discovery of intrinsic structures. In this work, a novel framework of Cross-Modality Learning (CML) is proposed, motivated by our previous work on graph refinement. CML adopts a bidirectional cross-modality strategy to mutually e…",
+  "authors": [
+   "Xi Wang",
+   "Limin Li",
+   "Zhenyue Zhang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "bd3ff8165bf6",
+  "title": "Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations",
+  "url": "https://arxiv.org/abs/2611.38668",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T09:03:24+00:00",
+  "summary": "Reward models play a critical role in aligning large language models (LLMs) with human preferences. However, scalar reward models compress heterogeneous response qualities into one value, making the basis of a judgment difficult to inspect, while rubric-based generative judges make evaluation criteria explicit at the cost of high inference latency. We present Multi-Head ProbeRM, which learns five rubric-aligned dimension scores (Accuracy, Compliance, Clarity, Coverage, and Fidelity) from offline teacher supervision and computes them from one frozen prompt-response encoding. The rubric defines…",
+  "authors": [
+   "Chaokun Wang",
+   "Zirui Liu",
+   "Zhenya Huang",
+   "Jinze Wu",
+   "Suyi Liu",
+   "Junqiang Chen",
+   "Tingyue Pan",
+   "Shijin Wang"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "eb5ac99375d2",
+  "title": "TinyMonOS: An Operating System Entirely Written by AI Built by a Compiler Entirely Written by AI",
+  "url": "https://arxiv.org/abs/2611.38658",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-28T08:52:35+00:00",
+  "summary": "We report on TinyMonOS, an x86 operating system in which every line of code, from the boot sector to the compiler that builds it, was written by Claude working as a coding agent. TinyMonOS boots in QEMU through its own two-stage boot loader into a 32-bit kernel with a disk driver, a file system, a shell, a scripting language, and a compiler. Its build uses no third-party compiler, assembler or linker: the agent wrote its own, and bootstrapped them until the second and third self-compiled generations were byte-identical. The human operator set the goals and wrote no code. What made this possib…",
+  "authors": [
+   "Martin Monperrus"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "37d68c46a25f",
+  "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
+  "url": "https://arxiv.org/abs/2611.38628",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T08:09:12+00:00",
+  "summary": "A reasoning model can answer a competition problem correctly and still fail once the problem is reworded or given a contradictory premise. The AIMO Interpretability Challenge asks if such fragility can be predicted from the model itself, with almost no labeled data. In the organizer's labeled split, models labeled on the same problem receive the same label, so robustness behaves as a property of the problem. We therefore propose the difficulty probe. Linear probes trained on 497 unlabeled olympiad problems read how long a reference model would reason about a problem, and each model's threshol…",
+  "authors": [
+   "Md Farhan Ishraq",
+   "Didhiti Nahid",
+   "Nakib Saleh",
+   "Md Farhan Ishmam"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "c2050f41958d",
+  "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+  "url": "https://arxiv.org/abs/2611.38588",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T06:57:59+00:00",
+  "summary": "Identifying the root causes of failures in large language model (LLM) agents is difficult because errors may propagate across multiple trajectory steps, thereby obscuring their true origins. User feedback can often point to specific problems in agent behavior, providing direct evidence for tracing error origins. To this end, we propose Static Intervention for Root Cause Attribution (SIRCA), a method that leverages user feedback to localize root causes in agent trajectories without replaying agent execution. SIRCA uses negative user feedback as an attribution anchor, constructing an attributio…",
+  "authors": [
+   "Kun Jiang",
+   "Han Lin",
+   "Xingyu Liao",
+   "Guang Yang",
+   "Mengjie Zhang",
+   "Sijie Wu",
+   "Kai Zhang",
+   "Xingyu Yan"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "71e3b15b2c59",
+  "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+  "url": "https://arxiv.org/abs/2611.38535",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-28T05:14:05+00:00",
+  "summary": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In this work, we adapt techniques from network neuroscience and introduce transformer connectomics, a network-level framework that applies the statistical methodology of structural and functional connectomics to attention heads. We treat attention heads as the nodes of a directed graph, define structural connectivity (SC) f…",
+  "authors": [
+   "Daming Li",
+   "Sophia Simeng Han",
+   "Wanyu Lei",
+   "Can Meng",
+   "Jialu Zhang"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "bb30d33a451a",
+  "title": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+  "url": "https://arxiv.org/abs/2611.38442",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-28T02:26:03+00:00",
+  "summary": "Scientific visualization is a demanding setting for code-generating agents: a plotting program may execute correctly while the rendered figure still violates the user's intended chart type, visual encoding, layout, or annotations. We reproduce a MatPlotAgent-style pipeline on MatPlotBench and study whether its visual feedback stage can be made more explicit. Inspired by text-space visual imagination, we replace free-form visual critique with a structured critic that first describes the current figure and then converts the diagnosis into code repair instructions. We evaluate direct generation,…",
+  "authors": [
+   "Zhiyu Yang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "4419aa15246f",
+  "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+  "url": "https://arxiv.org/abs/2611.38421",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-28T01:46:43+00:00",
+  "summary": "When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction (context compression) methods are usually judged by whether relevant information survives or how a compacted agent performs on benchmarks. We instead ask whether the agent carried on in its task as it was doing before compaction. In the Pi coding-agent harness, we compare Pi's default model summary with two alternatives: transparent-compact-pi (TC), our own design, and pi-vcc, a third-party extension taking a similar approach. We tested them on a natural case from an agentic-cod…",
+  "authors": [
+   "Felix Woolford",
+   "Keisuke Suzuki"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "33a5c4f28bb7",
+  "title": "What Compact MoE Models Reveal About Coding Harnesses",
+  "url": "https://arxiv.org/abs/2611.38385",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-28T00:16:27+00:00",
+  "summary": "Why does the same compact model solve a repository issue in one coding harness but fail in another? Similar scores can conceal different solved issues for the same coding model. We study model-harness cooperation by evaluating four compact open-weight mixture-of-experts models (Qwen3-Coder-30B-A3B, Nemotron-Nano-3-30B, gpt-oss-20b and Gemma-4-26B-A4B) on 413 SWE-bench-Live MultiLang issues using Codex CLI, OpenCode, mini-SWE-agent, SWE-agent and the DeepSeek harness. We describe all configurations as run, with a common-cohort check across three models and four harnesses. Every model and every…",
+  "authors": [
+   "Pawel Zarzycki"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
  },
  {
   "id": "c91c032e5231",
@@ -54,6 +1024,43 @@
    "sae"
   ],
   "fetched_at": "2026-11-28T08:55:20+00:00"
+ },
+ {
+  "id": "da3bdda66012",
+  "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+  "url": "https://arxiv.org/abs/2611.38282",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-27T21:04:08+00:00",
+  "summary": "LLM-as-a-judge systems are assessed mainly by how well their scores agree with human ratings. Instead of treating the judge as a black box, we ask what it represents internally when it applies an evaluation criterion. We use sparse autoencoders to examine the internal states of Gemma 3 and Qwen 3.5 while they score SummEval summaries, and isolate features that separate high- from low-scoring summaries. We find these features to be few, concentrated in later layers, and criterion-specific. We then fit probes on expert ratings, using a few dozen such features per probe. These probes are competi…",
+  "authors": [
+   "Rajarshi Haldar",
+   "Ikhyun Cho",
+   "Sewoong Lee",
+   "Julia Hockenmaier"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "sae"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
+  "id": "3e95abf74160",
+  "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
+  "url": "https://arxiv.org/abs/2611.38168",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-11-27T19:00:18+00:00",
+  "summary": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topological phase transition to Boolean logic. Rather than stagnating in local minima, this transition q…",
+  "authors": [
+   "Damiano Anselmi"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
  },
  {
   "id": "80e2ca79a69e",
@@ -480,6 +1487,24 @@
   "fetched_at": "2026-11-26T09:31:42+00:00"
  },
  {
+  "id": "0939a6c2fc7e",
+  "title": "Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation",
+  "url": "https://arxiv.org/abs/2611.38055",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-25T23:22:23+00:00",
+  "summary": "Preliminary report. We study escalation on failure for code generation with locally served open-weight models: one coder model tries fast, and when a test run fails the same model is switched to reasoning mode. On the 225 exercises of the public Aider Polyglot benchmark, each exercise gets a fixed schedule of tries and stops at the first passing test run. In-sample (stage boundaries were tuned on the same exercises), every escalation run solved 215 to 222, against 205 (91.1%) for a settings-matched baseline of ten fast tries. A second model was not needed to reach these solve counts: the two-…",
+  "authors": [
+   "Brian K. Hudes"
+  ],
+  "tags": [
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
+ },
+ {
   "id": "ff694900d5a6",
   "title": "jbloomAus/SAELens v6.56.2",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.2",
@@ -809,6 +1834,32 @@
   ],
   "tags": [],
   "fetched_at": "2026-11-26T09:31:42+00:00"
+ },
+ {
+  "id": "590e807c8fee",
+  "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+  "url": "https://arxiv.org/abs/2611.38050",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-25T15:30:52+00:00",
+  "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend on one another, and measuring how much of a delivery works, which a whole-task verdict misses and a test pass rate can overstate. We present NL2Repo-Pro, a benchmark of 150 tasks built from real libraries with a median of 74 thousand lines of code, spanning five programming lan…",
+  "authors": [
+   "Heli Qi",
+   "Minghao Liu",
+   "Jiarui Liu",
+   "Jingzhe Ding",
+   "Qingcheng Zeng",
+   "Weijia Zhang",
+   "Yunze Xiao",
+   "Yuchen Wu"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
  },
  {
   "id": "b2da78e39db7",
@@ -1442,6 +2493,19 @@
    "agents"
   ],
   "fetched_at": "2026-11-24T10:55:45+00:00"
+ },
+ {
+  "id": "9fdd1b8ba77f",
+  "title": "llm-glm 0.1",
+  "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-11-23T20:19:15+00:00",
+  "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-01T17:24:39+00:00"
  },
  {
   "id": "1ba6d6502241",
