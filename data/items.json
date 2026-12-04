@@ -1,5 +1,292 @@
 [
  {
+  "id": "b6424a2cbfbe",
+  "title": "jbloomAus/SAELens v6.56.8",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.8",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-04T01:40:23+00:00",
+  "summary": "# v6.56.8 (2026-12-04) ## Fix * fix: give SAEs their own hook names back after they are removed from a model (#819) ([`3cc0515`](https://github.com/decoderesearch/SAELens/commit/3cc051520cc6ebca3f4b610bbc69b149051fda30)) * fix: use full TemporalSAE reconstruction in evals (#814) ([`5c04751`](https://github.com/decoderesearch/SAELens/commit/5c04751108b420bb42c1efb81ec3bc609cf70203)) * fix: fire hook_sae_acts_post in MatchingPursuit SAEs (#818) ([`c87d081`](https://github.com/decoderesearch/SAELens/commit/c87d08188b2d6bbc48ced277392121a6a36cd30e))",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "1238de9504c4",
+  "title": "jbloomAus/SAELens v6.56.7",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.7",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-04T01:27:13+00:00",
+  "summary": "# v6.56.7 (2026-12-04) ## Fix * fix(training): preserve integer token IDs when loading cached activations (#815) ([`78161e9`](https://github.com/decoderesearch/SAELens/commit/78161e90a25ee6f2e401e7ea325e81cd88420b5f)) * fix: load cached activations that were saved with a seqpos_slice (#817) ([`fbe84cd`](https://github.com/decoderesearch/SAELens/commit/fbe84cd2cea958ef6943e87a49cc413fbf938660)) * fix: skip already passed checkpoints when resuming training (#816) ([`f58d619`](https://github.com/decoderesearch/SAELens/commit/f58d619d92e46bf05c876fa099bb496c5e60a702))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "507ce3c342b9",
+  "title": "anthropics/claude-code v2.1.336",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-03T20:16:11+00:00",
+  "summary": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console - Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console - Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` address - Added rows to `/…",
+  "authors": [],
+  "tags": [
+   "agents",
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "eb76141d2f1b",
+  "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+  "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-03T16:57:23+00:00",
+  "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions. TL;DR. Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that addr…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "cae2b026c830",
+  "title": "Toward a science of RL dynamics",
+  "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-03T16:46:24+00:00",
+  "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of two. In our second post ( arXiv ), we describe a specific direction we pursued. Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and will they remain successful post- RSI ? Answering these questions requires understanding RL dynamics , that is, how traits (which include beha…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "708d098abfcc",
+  "title": "anthropics/claude-code v2.1.335",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-03T00:17:36+00:00",
+  "summary": "## What's changed - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans - Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row - Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named - Added support for cloud sessions loading the plugins and mods…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "62ed2048ed0f",
+  "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+  "url": "https://arxiv.org/abs/2612.04234",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T17:48:11+00:00",
+  "summary": "AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57 agent commits and compare them with Tambon et al.'s taxonomy of function level error. Interestingly, many defects fell outside the taxonomy, particularly those involving inconsistent sources of truth and incomplete change propagation. Only a minority of defects were caught by automated tests. Thes…",
+  "authors": [
+   "Ding Lin Lee",
+   "Jiaxin Dai",
+   "Ivonne Wijaya",
+   "Fang Li"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "c5610f9197f5",
+  "title": "Learning over Imagined Observations for N-Agent Ad Hoc Teamwork",
+  "url": "https://arxiv.org/abs/2612.03884",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-02T14:11:37+00:00",
+  "summary": "N-agent ad hoc teamwork (NAHT) requires a controlled subteam of agents to cooperate with uncontrolled teammates whose behaviors are unknown in advance. Existing solutions are model-free and must experience many team compositions directly in the environment, which makes learning sample inefficient. We propose LION (Learning on Imagined Observations for N-agent Ad hoc teamwork), which brings model-based reinforcement learning to NAHT: a multi-agent world model is learned from the controlled agents' own interaction, and the controlled agents' policies are optimized on trajectories imagined with…",
+  "authors": [
+   "Felipe Procaci Kestelman",
+   "Mateus Levi Simões Fernandes",
+   "Alberto Sardinha"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "ca997109fea7",
+  "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
+  "url": "https://arxiv.org/abs/2612.03700",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T12:05:36+00:00",
+  "summary": "Most existing research on secure code generation for Large Language Models (LLMs) heavily relies on disclosed vulnerability reports or synthetic datasets for fine-tuning. This approach frequently overlooks the diverse, secure coding practices that emerge naturally during real-world software development. This paper bridges this gap by proposing a novel framework to automatically extract and leverage secure practices observed in the wild to enhance secure code generation, with a particular focus on low-resource Common Weakness Enumerations (CWEs). Our methodology utilizes a multi-agent system c…",
+  "authors": [
+   "Junjie Li",
+   "Jinqiu Yang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "bdf421954ee0",
+  "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+  "url": "https://arxiv.org/abs/2612.03381",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T08:19:27+00:00",
+  "summary": "Whether coding agents can reliably reproduce published research remains unclear. Evaluating this ability requires jointly verifying faithful experimental execution and result validity under resource constraints. We introduce ReproBoundary, a benchmark of 47 paper-reproduction tasks from seven AI conferences, constructed through a human-LLM-assisted pipeline that fixes execution requirements, resource budgets, and evaluation protocols. We verify required stages from execution traces and independently recompute metrics from submitted outputs using frozen evaluators. Our evaluation covers execut…",
+  "authors": [
+   "Suping Sun",
+   "Yelin Chen",
+   "Fanjin Zhang",
+   "Shu Zhao",
+   "Jie Tang",
+   "Juanzi Li"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "d486025596cb",
+  "title": "Same Component, Different Role: Automatic Role-Aware Circuit Discovery",
+  "url": "https://arxiv.org/abs/2612.03340",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-02T07:47:48+00:00",
+  "summary": "Circuit discovery seeks sparse subcircuits that preserve a language model's behavior on a target task. Standard node and edge pruning learn one mask per component and apply it uniformly across token positions. As a result, components needed at only a few positions must be retained throughout the prompt, limiting sparsity. Existing position/role-aware methods instead rely on predefined token roles that must be specified before circuit discovery. We introduce automated role-aware circuit discovery (ARACD), a circuit discovery method that jointly learns token roles and role-specific masks in a s…",
+  "authors": [
+   "Yousaf Raza",
+   "Muhammad Umair Haider",
+   "Hammad Rizwan",
+   "Hassan Sajjad",
+   "A. B. Siddique"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "be908e5445ac",
+  "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+  "url": "https://arxiv.org/abs/2612.03336",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T07:43:06+00:00",
+  "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce ProgramGen, a scalable and efficient pipeline that turns real repositories into such environments, where coding agents learn forward and reverse engineering. In forward mode, the agent implements a repository from a specification, and the repository tests grade the result. In reverse mode, the agent reimplements a reference program without seeing the source code, and tests gene…",
+  "authors": [
+   "Conghao Xiong",
+   "Chaofan Tao",
+   "Jierun Chen",
+   "Yuxin Jiang",
+   "Ruoyu Wang",
+   "Sidi Yang",
+   "Xiao-Hui Li",
+   "Lifeng Shang"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "a3fde9e45552",
+  "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+  "url": "https://arxiv.org/abs/2612.03253",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T06:28:57+00:00",
+  "summary": "Traditional inference frameworks put a human reviewer on every change; existing purely agent-driven systems build a serving stack for one deployment at a time. WeaveLayer takes a path between the two: it is a general-purpose inference framework that one engineer develops by directing coding agents. It is not limited to one type of model: it serves LLM, vision-language, speech and video models, among others. No human routinely reviews its changes line by line, yet the engineer stays deeply involved, owning direction, architecture and code taste, and reviewing the modules they care about; agent…",
+  "authors": [
+   "Weiliang Liu"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "0e8cf5881cc0",
+  "title": "Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them",
+  "url": "https://arxiv.org/abs/2612.03224",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-02T06:02:21+00:00",
+  "summary": "Multimodal LLM judges score model outputs and supply training rewards, yet they often reward fluent responses that contradict the image. Is such a judge blind to the contradiction, or does it see it and rule against it anyway? We answer in three steps. Measure: CrossExam, 5,713 quadruples, crosses two paired images with two responses, each true of exactly one image, so that a correct verdict must follow the image and a judge's scores split into visual evidence and a preference for one response; eleven open judges and four closed judges behind APIs each misjudge 37-84% of the quadruples, and i…",
+  "authors": [
+   "Shuyang Hou",
+   "Xuan Qi",
+   "Ting Ye",
+   "Simon Shaolei Du"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "51b7aa95736b",
+  "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+  "url": "https://arxiv.org/abs/2612.03091",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T03:51:48+00:00",
+  "summary": "Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributions of teacher model and student model. However, output matching alone does not explicitly characterize the internal computations reflecting the teacher's reasoning capability, and directly aligning the representations of paired Transformer components risks disrupting the student's intrinsic reasoning pattern. To address these limitations, we propose model-inherent Reasoning Circuit Distillation (RCD). RCD characterizes model-inherent reasoning patterns as critical circuits…",
+  "authors": [
+   "Wenshui Luo",
+   "Jialiang Tang",
+   "Jie Yang",
+   "Chen Gong"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "f20eb9e4c483",
+  "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+  "url": "https://arxiv.org/abs/2612.03088",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T03:47:46+00:00",
+  "summary": "A large-scale quantum computer would break the public-key cryptography that protects today's communications, and NIST has standardized ML-KEM, ML-DSA, and SLH-DSA (FIPS 203-205) as replacements that cryptographic libraries must implement. It remains unexplored whether coding agents can turn such a standard into a working and conforming patch for an existing library. This paper presents PQCImplement-Bench, a benchmark comprising 15 tasks derived from 14 pull requests across nine repositories and seven programming languages, each pairing a pre-change repository snapshot with a reviewed specific…",
+  "authors": [
+   "Souhardya Saha Dip",
+   "Moshood A. Fakorede",
+   "A. B. Siddique",
+   "Umar Farooq"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
   "id": "d41d5fa002e1",
   "title": "jbloomAus/SAELens v6.56.6",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.6",
@@ -11,6 +298,70 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-02T22:43:55+00:00"
+ },
+ {
+  "id": "c33e9ee2ecc0",
+  "title": "Where Do Scarce Labels Belong? Evaluating Contrastive Pretraining under Equal Compute and Realistic Label Budgets",
+  "url": "https://arxiv.org/abs/2612.02929",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-02T00:28:30+00:00",
+  "summary": "Supervised contrastive learning uses labels during pretraining, but labels are often scarce and unlabeled images plentiful. Should the few labels go inside the contrastive loss, or wait until after label-free pretraining? Two confounds hide the answer: unequal compute, and evaluations that use labels the practitioner does not have. We remove both with a compute-matched $2\\times 2$ design: SimCLR and supervised contrastive learning (SupCon), each trained on the labeled subset or on all images for the same number of gradient steps, on CIFAR-10, CIFAR-100, STL-10 and Tiny-ImageNet. First, labels…",
+  "authors": [
+   "Mahmoud Alyosify",
+   "Mirna Imbabi",
+   "Natalie Nashed",
+   "Hazem M. Abbas"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "69636e19fd3b",
+  "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+  "url": "https://arxiv.org/abs/2612.02919",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T00:20:14+00:00",
+  "summary": "Trajectories collected from deployed coding agents record many actions but little of the reasoning behind them. In a dataset of 20,000 sessions and 775K assistant turns, we observe only 17.6 non-empty reasoning blocks per 100 turns, i.e., more than 82% of assistant turns carry no reasoning supervision. In this paper, we study whether the missing reasoning can be synthesized from the recorded actions. Specifically, we propose an action-grounded synthesis method in which a writer model is shown the context and the kind of the next action (e.g., reading a file) but not its arguments, and several…",
+  "authors": [
+   "Qin Wang",
+   "Afsoun Owji",
+   "Hang Yin",
+   "Guangyi Liu"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "aba9ca65b42d",
+  "title": "$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines",
+  "url": "https://arxiv.org/abs/2612.02898",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-01T23:37:33+00:00",
+  "summary": "Software engineering has long been organized around the scarcity of human expert effort, which leads to generality and modularity that split systems into abstraction layers. As a prime example, general-purpose LLM serving engines such as vLLM and SGLang are split into reusable components to support many models, hardware and use cases from the same codebase. Yet peak performance requires specialization across the boundaries, and general-purpose engines leave much performance on the table. We show that coding agents resolve this tension by circumventing the underlying scarcity of human expert e…",
+  "authors": [
+   "Yaoyao Ding",
+   "Qidong Su",
+   "Baorun Mu",
+   "Yang Hu",
+   "Zihao Ye",
+   "Caitlin Wang",
+   "Junru Shao",
+   "Shang Wang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
  },
  {
   "id": "0d9e975aba19",
@@ -39,6 +390,30 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-02T22:43:55+00:00"
+ },
+ {
+  "id": "ba5eb089af4c",
+  "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+  "url": "https://arxiv.org/abs/2612.02821",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-01T21:56:20+00:00",
+  "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection,…",
+  "authors": [
+   "Zijian Chen",
+   "Gonçalo Faria",
+   "Jingming Zhuo",
+   "Rulin Shao",
+   "Shashank Gupta",
+   "Dongfu Jiang",
+   "Luke Zettlemoyer",
+   "Pang Wei Koh"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
  },
  {
   "id": "41791eec68ad",
@@ -751,6 +1126,27 @@
    "sae"
   ],
   "fetched_at": "2026-12-02T22:43:55+00:00"
+ },
+ {
+  "id": "1261684e1503",
+  "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+  "url": "https://arxiv.org/abs/2612.02506",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-11-30T17:41:48+00:00",
+  "summary": "Coding agents now open pull requests, yet are judged almost entirely by whether their changes pass the tests. Passing tests is necessary but not sufficient for a merge: a maintainer also asks whether the change stays within the request, fits the codebase and comes with adequate tests, and whether its author's report can be trusted. We introduce MergeReady-Bench, a benchmark of 50 tasks built from recent pull requests in 20 open-source repositories. Each attempt is graded on three outcomes: solved (hidden and existing tests pass), merge-ready (also passes the repository's code checks, with no…",
+  "authors": [
+   "Priyatham Kattakinda",
+   "Wenxiao Wang",
+   "Soheil Feizi"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-04T01:59:32+00:00"
  },
  {
   "id": "fd63bf0ed939",
