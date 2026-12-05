@@ -1,5 +1,76 @@
 [
  {
+  "id": "94ed6855d64a",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-04T23:54:46+00:00",
+  "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "0efb5d25a0de",
+  "title": "anthropics/claude-code v2.1.337",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-04T19:25:32+00:00",
+  "summary": "## What's changed - Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown - Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away - Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control - Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer - Added \"R…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "14801dcea69b",
+  "title": "November sponsors-only newsletter",
+  "url": "https://simonwillison.net/2026/Dec/4/november/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-04T18:48:52+00:00",
+  "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "f45e06c2bfa4",
+  "title": "astral-sh/uv 0.13.13",
+  "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+  "source": "astral-sh/uv",
+  "source_type": "release",
+  "track": "engineering",
+  "published": "2026-12-04T15:28:05+00:00",
+  "summary": "## Release Notes Released on 2026-12-04. ### Enhancements - Add the `wasm32-pyemscripten_2026_0` target triple ([astral-sh/uv#23504](https://github.com/astral-sh/uv/pull/23504)) - Accept `wasm32-pyemscripten_2025_0` as an alias for the Pyodide 2025 target triple ([astral-sh/uv#23505](https://github.com/astral-sh/uv/pull/23505)) - Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ([astral-sh/uv#23484](https://github.com/astral-sh/uv/pull/23484)) ### Preview features - Allow `proxy-for` to select an upstream index by URL instead of requiring a named inde…",
+  "authors": [],
+  "tags": [
+   "python-tooling"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "578277b2d3b9",
+  "title": "My AGI safety research: 2026 review, ’27 plans",
+  "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-04T15:11:24+00:00",
+  "summary": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].” ELEANOR: “[Robustly positive AI x-risk interventions] are real.” JASON: “That’s the spirit, Eleanor. They’re real to me too.” –After a The Good Place meme by @Linch 1. Background & threat model (copied from last year, with minor updates) The main threat model I’m working to address is the same as it’s been since I was hobby-blogging about…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
   "id": "b6424a2cbfbe",
   "title": "jbloomAus/SAELens v6.56.8",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.8",
@@ -44,6 +115,48 @@
   "fetched_at": "2026-12-04T01:59:32+00:00"
  },
  {
+  "id": "0c2eb8260ebb",
+  "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+  "url": "https://arxiv.org/abs/2612.06202",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T18:17:56+00:00",
+  "summary": "Code migrations recur as platforms, dependencies, and architectural requirements change, and they are costly in legacy code. When each owning team migrates its own code, teams repeat the same reasoning, implementation, and validation, and the migration is complete only when every team finds time for it among its other work. Coding agents can adapt edits to each codebase, but the user directing a migration must still coordinate their work and review the resulting changes across repositories. We present Compose, an agentic system for centralized coordination of code migrations. A contract deriv…",
+  "authors": [
+   "Pantazis Deligiannis",
+   "Rahee Ghosh Peshawaria",
+   "Gabriela Martinez Sanchez",
+   "Galen Hunt"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "7899cdcf8dc2",
+  "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+  "url": "https://arxiv.org/abs/2612.06172",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T18:00:42+00:00",
+  "summary": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes and other text that the tool or its configuration adds to many PRs, rather than text the agent writes for that PR. A fingerprint built on templates would reflect the tool's signature, not the agent's style. We examine this distinction on AIDev, a corpus of 7.69M PRs from six AI coding agents, using a…",
+  "authors": [
+   "Zainb Maged Arafa Zahran",
+   "Fatma Yousuf Mohamed Abu Al Wafa",
+   "Wafaa Mohamed Elsayed Ahmed",
+   "Mostafa Mohamed Mostafa Mohamed Elsayed",
+   "Timofey Sanko",
+   "Yuan Tian"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
   "id": "eb76141d2f1b",
   "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
   "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
@@ -55,6 +168,25 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "f7bb48f8ebeb",
+  "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+  "url": "https://arxiv.org/abs/2612.06066",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-03T16:57:02+00:00",
+  "summary": "Strong multimodal models often struggle to answer difficult neuroimaging questions directly from MRI. We show that these failures are not simply explained by a lack of predictive signal: on the same controlled task, an end-to-end CNN reaches 0.962 balanced accuracy and a Qwen2.5-VL post-projector linear probe reaches 0.897, while direct generation is at chance (0.333) and rises only to 0.743 after language-side fine-tuning. We then evaluate nine frontier and open-weight multimodal models with and without quantitative measurement tools. On the hardest questions (L3), Tool-OFF accuracy ranges f…",
+  "authors": [
+   "Mohammad H. Abbasi",
+   "Gustavo Chau Loo Kung",
+   "Ehsan Adeli"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
  },
  {
   "id": "cae2b026c830",
@@ -70,6 +202,250 @@
   "fetched_at": "2026-12-04T01:59:32+00:00"
  },
  {
+  "id": "dd8874154d11",
+  "title": "Towards Training Your Language Flow Model from Scratch",
+  "url": "https://arxiv.org/abs/2612.06003",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T16:17:19+00:00",
+  "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion b…",
+  "authors": [
+   "Adnen Abdessaied",
+   "Ravichandra Addanki",
+   "Axel Sauer",
+   "Dustin Podell",
+   "Robin Rombach"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "9fc0ed04f7a1",
+  "title": "Diagnosing State Validity in Agent-Generated Code",
+  "url": "https://arxiv.org/abs/2612.05893",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T15:17:55+00:00",
+  "summary": "In exact search and optimization, programs must decide which partial solutions to represent, update, and retain. An incorrect decision can remove information needed to reach the optimum, even when the program passes every hidden test. We examine fifteen programs written by coding agents for seven exact optimization tasks. Each passed every hidden test and received full verifier reward, yet each is incorrect on a valid input. We establish each error independently of the task's reference solution, using a proof, an exhaustive oracle, or a permitted plan checked by a simulator derived from the t…",
+  "authors": [
+   "Abhishek Kaushik",
+   "Jordan Feldstein",
+   "Dalila Pîrvu",
+   "Krishnendu Ray",
+   "Leo Tsourides"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "677283d55b32",
+  "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+  "url": "https://arxiv.org/abs/2612.05699",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-03T13:43:02+00:00",
+  "summary": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance? Do VLM capabilities persist through adaptation to influence action predictions? To answer these questions, we introduce \\textbf{VLM-VLA}, a systematic study framework that connects VLM cap…",
+  "authors": [
+   "Pengyu Yan",
+   "Yichen Zhu",
+   "Kaixuan Wang",
+   "Zecong Tang",
+   "Shaojia Xing",
+   "Yechi Liu",
+   "Haoran Li",
+   "Lingyi Meng"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "14970be6f2f9",
+  "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+  "url": "https://arxiv.org/abs/2612.05675",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T13:26:12+00:00",
+  "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \\textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets wi…",
+  "authors": [
+   "Tong Zheng",
+   "Yanshuo Chen",
+   "Xidong Wu",
+   "Zheng Zhang",
+   "Ruoqiao Wei",
+   "Meiqi Guo",
+   "Huiwen Bao",
+   "Rui Liu"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "906f91eaddff",
+  "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+  "url": "https://arxiv.org/abs/2612.05657",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T13:15:15+00:00",
+  "summary": "Every coding agent runs a model inside a $\\mathit{harness}$, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness has li…",
+  "authors": [
+   "Melissa Z. Pan",
+   "Shuo Yang",
+   "Negar Arabzadeh",
+   "Wei-Lin Chiang",
+   "Ion Stoica",
+   "Matei Zaharia"
+  ],
+  "tags": [
+   "agents",
+   "claude-code",
+   "evals"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "4ff3ec23107e",
+  "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
+  "url": "https://arxiv.org/abs/2612.05651",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-03T13:11:58+00:00",
+  "summary": "Self-supervised foundation models for biomedical imaging are typically trained with non-sequential objectives that encourage invariance between augmented crops or predict missing content within a limited spatial resolution or range. This paradigm can be limiting for biomedical images, where diagnostically relevant structure often depends on relationships across widely different spatial extents and resolutions. We investigate sequential, action-conditioned prediction as an alternative self-supervised pretraining objective for biomedical imaging. As a proof of concept, we adapt seq-JEPA, origin…",
+  "authors": [
+   "Linus Schilpp",
+   "Angelo Jovin Yamachui Sitcheu",
+   "Thomas Lautenschlager",
+   "Leonard Saur",
+   "Nils Friederich",
+   "Ralf Mikut",
+   "Stephan Allgeier"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "c15048f0d4ca",
+  "title": "What Do Code Judges Add Beyond Public Tests and Generator Priors?",
+  "url": "https://arxiv.org/abs/2612.05399",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T10:09:04+00:00",
+  "summary": "Code generation systems often write several programs for one problem, run them on public examples, and must return one. When several pass, the examples cannot separate them, yet some may fail on untried inputs, so the last choice matters. We ask what a language-model judge adds at this step, beyond the public tests and knowing which model wrote each program. We hold each candidate pool fixed, change only the chooser, and score every choice on hidden tests that no chooser sees. In a prospective study of 1,450 Codeforces and contest-jury problems, DeepSeek judging raises acceptance from about 7…",
+  "authors": [
+   "Taleb Alhajji",
+   "Yonghong He"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "2dbd6bf52db8",
+  "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
+  "url": "https://arxiv.org/abs/2612.05192",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T08:01:44+00:00",
+  "summary": "Large Language Models (LLMs) have made significant progress in code generation, yet the correctness of generated code remains a major challenge, particularly for complex programming tasks. Test-driven code generation offers a promising solution by leveraging automatically generated tests to guide code generation and verification. However, existing approaches often suffer from insufficient test correctness, limited test diversity, and inadequate utilization of test information. To address these limitations, we propose TCG, a test-centric code generation framework comprising three complementary…",
+  "authors": [
+   "Chaohang Wen",
+   "Zhao Tian",
+   "Shiqi Kuang",
+   "Chaofan Tao",
+   "Shaowei Wang",
+   "Xiaohui Li",
+   "Haoli Bai",
+   "Lifeng Shang"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "a3e69249c181",
+  "title": "Can Representation Diagnostics Guide Further Training?",
+  "url": "https://arxiv.org/abs/2612.05179",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-03T07:51:38+00:00",
+  "summary": "Improving a trained model involves choosing which components to update and whether to change the training objective. Probes can estimate task variables from learned representations, but whether such diagnostics can inform these choices remains unclear. We compare alternative training procedures from the same checkpoints under specified budgets. In physical prediction, models with similar initial prediction errors and linear probe scores for the drag coefficient respond differently to an additional loss that encourages representations of histories from the same system to agree. At matched upda…",
+  "authors": [
+   "Ji Dai",
+   "Jiayi Li",
+   "Zihan Zhou",
+   "Quan Fang"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "fb5f78ff0e31",
+  "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+  "url": "https://arxiv.org/abs/2612.04946",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T04:12:17+00:00",
+  "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVisio…",
+  "authors": [
+   "Qingyao Li",
+   "Xinyi Dai",
+   "Di Yin",
+   "Xing Sun",
+   "Weiwen Liu",
+   "Weinan Zhang",
+   "Yong Yu"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "9f0fe9b9d673",
+  "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+  "url": "https://arxiv.org/abs/2612.04874",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-03T02:58:18+00:00",
+  "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool o…",
+  "authors": [
+   "Zaid Khan",
+   "Joykirat Singh",
+   "Runchu Tian",
+   "Justin Chih-Yao Chen",
+   "Akshay Nambi",
+   "Hyunji Lee",
+   "Elias Stengel-Eskin",
+   "Mohit Bansal"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
   "id": "708d098abfcc",
   "title": "anthropics/claude-code v2.1.335",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
@@ -81,6 +457,120 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "bd357fc12fdf",
+  "title": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming",
+  "url": "https://arxiv.org/abs/2612.04701",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T22:37:27+00:00",
+  "summary": "As enterprises increasingly adopt AI agents for data analytics, coding agents are emerging as a natural-language interface for building DataFrame-based analysis and preparation workflows. In practice, users may start with unclear requests, refine them through multiple rounds of interaction, and target backends beyond widely used pandas, such as PySpark. In this setting, it remains unclear how reliably agents interpret users' requirements and generate correct DataFrame programs across backends. We present dfArena, an evaluation framework for agentic DataFrame programming. It comprises 472 cura…",
+  "authors": [
+   "Weizheng Lu",
+   "Zhaoyang Ma",
+   "Yanjie Gao",
+   "Wei Lu",
+   "Yueguo Chen"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "66598074967e",
+  "title": "Rewriting the Past: How an AI-Assisted Benefits Model Handles Dated Rules",
+  "url": "https://arxiv.org/abs/2612.04685",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T22:10:59+00:00",
+  "summary": "Benefit rules change on set dates, but hearings, corrections and reviews concern earlier months, so software encoding the rules must still answer correctly for the past. We studied how one open-source policy model, PolicyEngine-US, handled its dated rules for the Supplemental Nutrition Assistance Program (SNAP) during 2026, a year in which 89 of the 101 commits that touched a dated value named an AI tool as co-author. Comparing every dated entry before and after each commit, we find that revising the past is routine. Seventy-two commits changed a period already in effect, new periods were ent…",
+  "authors": [
+   "Shirshak Jung Thapa"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "8478c208a9ce",
+  "title": "Taxonomy-Guided Sparse Autoencoders for Biologically Meaningful Concepts",
+  "url": "https://arxiv.org/abs/2612.04671",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-02T21:53:13+00:00",
+  "summary": "Biological traits provide a common basis for comparing organisms and understanding evolutionary and ecological relationships among Earth's millions of species. Yet extracting and characterizing these traits requires extensive expert effort. We investigate sparse autoencoders (SAEs) as a scalable approach to identifying candidate traits without predefined trait annotations. We find that conventional SAEs can learn inconsistent concepts and favor frequent or background patterns, leaving potentially informative traits poorly captured. We therefore propose to incorporate taxonomy as weak supervis…",
+  "authors": [
+   "Fangxun Liu",
+   "Jianyang Gu",
+   "Tsui-Wei Weng",
+   "Wei-Lun Chao"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "7dba96ba0ac7",
+  "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+  "url": "https://arxiv.org/abs/2612.04613",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T20:43:31+00:00",
+  "summary": "AI coding agents routinely produce correct solutions that include far more code than necessary, adding unrequested tests, documentation, refactoring and error handling beyond what the task requires. We formalize this phenomenon as over-engineering and introduce the Over-Engineering Score (OES), a family of metrics comparing the size and location of an agent's patch with the reference solution. Analyzing 6,790 agent--task pairs from 14 public agents on SWE-bench Verified, we find that over-engineering is pervasive (median OES between 0.67 and 8.20$\\times$ the reference size, depending on the a…",
+  "authors": [
+   "Jay Desai",
+   "Fanyou Wu",
+   "Srinivasan H. Sengamedu"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "04835f9aa191",
+  "title": "ContrAst: Factorized Representation Learning for Multimodal Astronomical Data",
+  "url": "https://arxiv.org/abs/2612.04532",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-02T19:07:58+00:00",
+  "summary": "ContrAst is a self-supervised framework for multimodal astronomical survey data that uses information-theoretic principles and astronomy-aware augmentations to factorize the latent space into shared and non-shared components with respect to the input modalities. We demonstrate the potential advantages of the factorized ContrAst embeddings compared to those from the multimodal astrophysics foundation model AION-1 on several downstream tasks using galaxy images & spectra. For morphology classification, using ContrAst private image embeddings and shared spectrum embeddings improve k-NN accuracy…",
+  "authors": [
+   "Radha Mastandrea",
+   "Tom Hehir",
+   "Carolina Cuesta-Lazaro",
+   "Mariel Pettee"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "40d9eaebc0c8",
+  "title": "Verification by design for AI-generated scientific software: a controlled experiment",
+  "url": "https://arxiv.org/abs/2612.04471",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-02T18:30:23+00:00",
+  "summary": "AI coding agents can now implement complex scientific workflows in hours, shifting the bottleneck from writing code to verifying what it computes. While passing tests and reproducing reference results provide evidence of correctness, establishing rigorous criteria to validate AI-generated code has become an urgent scientific priority. We designed an experiment using the crystal elastic tensor, computed through two distinct formulations (stress and energy derivatives) and independently verified with an external implementation. Under acceptance criteria frozen before any code existed, a provena…",
+  "authors": [
+   "Cristiano Malica"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-05T09:02:48+00:00"
  },
  {
   "id": "62ed2048ed0f",
