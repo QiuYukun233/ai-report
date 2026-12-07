@@ -1,5 +1,101 @@
 [
  {
+  "id": "21811669dfc5",
+  "title": "LLM UI Smells & How to Avoid Them",
+  "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-07T05:33:18+00:00",
+  "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers wh…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "a98a5ef65b63",
+  "title": "jbloomAus/SAELens v6.56.15",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.15",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-06T18:40:11+00:00",
+  "summary": "# v6.56.15 (2026-12-06) ## Fix * fix: reject constant_norm_rescale and layer_norm when training TopK-based SAEs (#835) ([`c9b3a53`](https://github.com/decoderesearch/SAELens/commit/c9b3a536aff848adbd30f0742288f3e44e7c8ec4))",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "1ae402bc8408",
+  "title": "jbloomAus/SAELens v6.56.14",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.14",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-06T18:25:18+00:00",
+  "summary": "# v6.56.14 (2026-12-06) ## Fix * fix: do not keep tokenizer-added special tokens when pretokenizing (#826) ([`7bf2339`](https://github.com/decoderesearch/SAELens/commit/7bf2339798ec68f41416509151994b930004d15f))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "232637873943",
+  "title": "jbloomAus/SAELens v6.56.13",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.13",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-06T18:15:27+00:00",
+  "summary": "# v6.56.13 (2026-12-06) ## Fix * fix: keep BatchTopK's float64 threshold when loading with load_from_disk (#834) ([`1b83c68`](https://github.com/decoderesearch/SAELens/commit/1b83c68a56b9fc35a5e7b252921c5579a8763446))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "599f2c2036a0",
+  "title": "jbloomAus/SAELens v6.56.12",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.12",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-06T18:03:09+00:00",
+  "summary": "# v6.56.12 (2026-12-06) ## Fix * fix: accept a local path for a pretokenized dataset (#823) ([`0009bc8`](https://github.com/decoderesearch/SAELens/commit/0009bc831c7091722b3d67105c6b03f54ade313d)) * fix: raise a clear error when run_evals is given a transcoder (#833) ([`7d68f44`](https://github.com/decoderesearch/SAELens/commit/7d68f449d41c0696948638051d9888b16f0ce242)) ## Test * test: run the tiny-model eval tests on TransformerBridge too (#832) ([`c76a774`](https://github.com/decoderesearch/SAELens/commit/c76a774481a034fd3ca907e6dfa23049d7a8a034))",
+  "authors": [],
+  "tags": [
+   "sae",
+   "testing"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "72162bac590b",
+  "title": "jbloomAus/SAELens v6.56.11",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.56.11",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-06T17:49:51+00:00",
+  "summary": "# v6.56.11 (2026-12-06) ## Fix * fix: draw fresh correlation matrices when no seed is given (#828) ([`f3ba4d7`](https://github.com/decoderesearch/SAELens/commit/f3ba4d7862e211128baa7721e527640b268f3bb8))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "d0ca9cbbc975",
+  "title": "TransformerLensOrg/TransformerLens v4.5.0",
+  "url": "https://github.com/TransformerLensOrg/TransformerLens/releases/tag/v4.5.0",
+  "source": "TransformerLensOrg/TransformerLens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-06T10:51:09+00:00",
+  "summary": "## What's Changed * feat(bridge): language, task and timestamps in Whisper generate() by @dipo101 in https://github.com/TransformerLensOrg/TransformerLens/pull/1996 * Make test_faithfulness_recovery_is_graded_not_binary independent of float32 rounding by @pablocs116 in https://github.com/TransformerLensOrg/TransformerLens/pull/1998 * fix: stop JointQKVAttentionBridge keeping the last attention pattern by @ska2704 in https://github.com/TransformerLensOrg/TransformerLens/pull/2000 * fix: treat LFM2 short-conv blocks as sequence-mixer variants by @YHC66 in https://github.com/TransformerLensOrg/T…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
   "id": "3472e9852ecd",
   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -87,6 +183,105 @@
   "fetched_at": "2026-12-05T09:02:48+00:00"
  },
  {
+  "id": "dd45a827b99d",
+  "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+  "url": "https://arxiv.org/abs/2612.07896",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-04T18:02:32+00:00",
+  "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with acti…",
+  "authors": [
+   "Amartya Hatua",
+   "Ashley Nicole Babjac",
+   "Adrienne Hoarfrost"
+  ],
+  "tags": [
+   "probing",
+   "sae"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "957bc537f6a8",
+  "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+  "url": "https://arxiv.org/abs/2612.07792",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-04T16:47:45+00:00",
+  "summary": "Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets. We show that the dictionary of a flat top-$k$ SAE can be organised during training into a fixed binary tree with semantic locality, at negligible reconstruction cost and without altering the forward pass, decoder, sparsity rule, or inference code. HaarSAE identifies atoms with the leaves of the tree and adds a single Haar-wavelet proximity loss betwee…",
+  "authors": [
+   "Andrzej Bedychaj",
+   "Adam Wróbel",
+   "Łukasz Struski",
+   "Marek Śmieja",
+   "Marcin Kurdziel",
+   "Jacek Tabor"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "c5561ab4b109",
+  "title": "Crossover Diagnostics for Frozen and Fine-Tuned Transfer Recognition",
+  "url": "https://arxiv.org/abs/2612.07756",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-04T16:24:33+00:00",
+  "summary": "Frozen-backbone linear probing and end-to-end fine-tuning are standard adaptation endpoints for pretrained recognition models. Freezing preserves the pretrained representation and reduces update variance, whereas fine-tuning can reduce representation bias by moving the encoder toward the downstream task. This paper formulates their comparison as a local bias-variance crossover and uses the formulation to define a compact diagnostic rule for assigning transfer regimes. The population term is the representation-bias cost of keeping the encoder fixed, and the finite-sample term is the update-var…",
+  "authors": [
+   "Rajdeep Naha",
+   "Suman Sanyal",
+   "Snehanshu Saha"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "a057fa1dfe10",
+  "title": "Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft",
+  "url": "https://arxiv.org/abs/2612.07731",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T16:06:44+00:00",
+  "summary": "ArtCraft is an open-source project in which a small core team used coding agents to build replicas of widely used commercial applications. After reports in forums and tech media, hundreds of external contributors joined, many of them using agents themselves. We mine the GitHub repositories of the first 13 apps, classify contributions as internal or external and as agentic or not, identify bug fixes, and compare the apps with popular projects from the pre-AI era. Within six weeks, the seven apps of the first wave reach about half a million lines of code and 300 commit authors on average, a num…",
+  "authors": [
+   "Dominik Sobania",
+   "Martin Briesch"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "5306250dab6c",
+  "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+  "url": "https://arxiv.org/abs/2612.07676",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T15:41:47+00:00",
+  "summary": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply. Removing external scaffolds yields MinRSI, which learns directly from the base model via binary answer verification, rank-32 LoRA, and Dr. GRPO, without supervised warm-up, distillation, or learned reward models. Across three seeds, MinRSI matches ScafRSI's mean terminal accuracy i…",
+  "authors": [
+   "Yuxiang Lu",
+   "Dongjie Wang",
+   "Yanjie Fu",
+   "Yanyong Huang",
+   "Dong Han",
+   "Wei Fan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
   "id": "f45e06c2bfa4",
   "title": "astral-sh/uv 0.13.13",
   "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
@@ -102,6 +297,48 @@
   "fetched_at": "2026-12-05T09:02:48+00:00"
  },
  {
+  "id": "d25d866284ee",
+  "title": "Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks",
+  "url": "https://arxiv.org/abs/2612.07648",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-04T15:27:00+00:00",
+  "summary": "Continual learning with large pre-trained models has converged on parameter-efficient fine-tuning of a nearly frozen model. In open-domain continual learning (ODCL), most methods train one light module per task, which removes forgetting, and route each test image to it, so the stability-plasticity dilemma rests on routing alone. We show that routing is so easy that a simple baseline, RouteDumb, made of zero-shot CLIP, one linear probe per task and a linear discriminant analysis router, outperforms every published method without ever facing the dilemma. We argue that the current benchmarks do…",
+  "authors": [
+   "Yasser Benigmim",
+   "Imad Eddine Marouf",
+   "Stéphane Lathuilière",
+   "Karteek Alahari"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "00664d530a21",
+  "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
+  "url": "https://arxiv.org/abs/2612.07624",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T15:16:04+00:00",
+  "summary": "Coding agents open many pull requests (PRs), and some redo work that is already open, costing maintainers a needless review. Jinx is an open-source GitHub Action and CLI that compares a new PR with every open PR in the repository and posts one comment naming likely duplicates, each with short plain-language reasons. It learns and strips the boilerplate that agents add to PR descriptions, combines lexical (optionally embedding) text similarity with code and link signals in a small logistic model, and lists only the reasons that raise a pair's score. It needs no API key and never runs PR code;…",
+  "authors": [
+   "Harshul Jain",
+   "Saurabh Yergattikar",
+   "Tanya Sah",
+   "Parv Khatri"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
   "id": "578277b2d3b9",
   "title": "My AGI safety research: 2026 review, ’27 plans",
   "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
@@ -113,6 +350,125 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-05T09:02:48+00:00"
+ },
+ {
+  "id": "3e35d7ad559c",
+  "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+  "url": "https://arxiv.org/abs/2612.07587",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-04T14:51:25+00:00",
+  "summary": "Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency, instability, and poor interpretability. We propose SaySee, a label-free single-pass approach that makes image content interpretable by training a sparse autoencoder on a frozen VLM's visual activations in a self-supervised manner. At each step, SaySee measures the coherence bet…",
+  "authors": [
+   "Yiting Liu",
+   "Zhi-Hong Deng"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "6c110c5b4dd2",
+  "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+  "url": "https://arxiv.org/abs/2612.07506",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T13:55:36+00:00",
+  "summary": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports, fitting…",
+  "authors": [
+   "Robert Hoehndorf"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "a9bb60f062db",
+  "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+  "url": "https://arxiv.org/abs/2612.07455",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T13:23:52+00:00",
+  "summary": "Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The harness distills a candidate Experience when a failing check passes after an edit and admits it to later sessions only after approval; a published Skill reaches other agents once two evaluators other than its publisher report qualifying results. On rec…",
+  "authors": [
+   "Guangyuan Wang",
+   "Wei Deng",
+   "Langlin Wan",
+   "Yinling Zhang",
+   "Shilong Liu"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "bc6d3a821a11",
+  "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+  "url": "https://arxiv.org/abs/2612.07445",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T13:18:51+00:00",
+  "summary": "Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that protocol intact while adapting the software to available hardware. While developing an automated workflow with general-purpose software coding agents, we observed three recurring failures: unconstrained agents skipped or reordered reproduction stages, selected convenient repository defaults instead of the settings authors reported, and finally if there is a need to rewrite kernels and libraries fo…",
+  "authors": [
+   "Chaitanya Manem",
+   "Pretam Ray",
+   "Gaurav Sarkar",
+   "Umang Pandey",
+   "Pratik Prabhanjan Brahma",
+   "Emad Barsoum"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "b68029727173",
+  "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+  "url": "https://arxiv.org/abs/2612.06859",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T04:39:51+00:00",
+  "summary": "Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown capable of narrowing the gap, and they can be used where the data of an ongoing study must stay in-ho…",
+  "authors": [
+   "Wannita Takerngsaksiri",
+   "Manya Mahajan",
+   "Scott Barnett"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
+ },
+ {
+  "id": "443182d92ed1",
+  "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+  "url": "https://arxiv.org/abs/2612.06816",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-04T03:54:00+00:00",
+  "summary": "Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard's chart counts a task as solved at a limit only if the agent submitted a passing answer within that many steps (completion-only scoring). But an agent that runs out of steps still leaves code behind, and that code often already passes the hidden tests. We grade it instead (the stopped-state score). In a pre-registered test we stopped GPT-5.4-mini and MiniMax-M3 at a real 30-step limit on 150 h…",
+  "authors": [
+   "Amit Singh Bhatti",
+   "Vishal Vaddina"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
  },
  {
   "id": "b6424a2cbfbe",
@@ -157,6 +513,27 @@
    "claude-code"
   ],
   "fetched_at": "2026-12-04T01:59:32+00:00"
+ },
+ {
+  "id": "8ee105ccf240",
+  "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+  "url": "https://arxiv.org/abs/2612.06391",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-03T18:59:00+00:00",
+  "summary": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action model…",
+  "authors": [
+   "Zichen Jeff Cui",
+   "Gaoyue Zhou",
+   "Pierrick Rugery",
+   "Hengkai Pan",
+   "Bowen Tan",
+   "Yann LeCun",
+   "Lerrel Pinto"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-07T09:50:14+00:00"
  },
  {
   "id": "0c2eb8260ebb",
