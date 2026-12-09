@@ -1,5 +1,375 @@
 [
  {
+  "id": "3b83c62d31d2",
+  "title": "anthropics/claude-code v2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-08T22:05:51+00:00",
+  "summary": "## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials - Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript - Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings - Gateway: Added si…",
+  "authors": [],
+  "tags": [
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "ae2745b24428",
+  "title": "Quoting Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-08T19:17:25+00:00",
+  "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "d18fcbce347a",
+  "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+  "url": "https://arxiv.org/abs/2612.13667",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T18:46:57+00:00",
+  "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced…",
+  "authors": [
+   "Mina Mikhael"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "ea4cb7b5f4e8",
+  "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+  "url": "https://arxiv.org/abs/2612.13645",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T18:28:55+00:00",
+  "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Usi…",
+  "authors": [
+   "Sweta Jena",
+   "Shruthi Muthukumar",
+   "Adithya Casichetty Addepalli",
+   "Likhit Bhogadi",
+   "Ronit Jalihal",
+   "Hemang Jain",
+   "Ponnurangam Kumaraguru"
+  ],
+  "tags": [
+   "sae",
+   "steering",
+   "superposition"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "c52638a4a6c7",
+  "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+  "url": "https://arxiv.org/abs/2612.13330",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T15:03:10+00:00",
+  "summary": "Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contract: we return code only after it runs and produces a chart. The framework routes each request, infers its intent, grounds it in the data, plans and styles the chart, and generates code with an orchestrator and workers. Each worker's code passes a four-gate harness with typed repair, wrapped in a reliability loop that en…",
+  "authors": [
+   "Arian Yavari",
+   "Christian Gagné",
+   "Jiayi Hong"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "b76d69e18fb3",
+  "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+  "url": "https://arxiv.org/abs/2612.13254",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T14:17:54+00:00",
+  "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce SpecBench to evaluate the ability of language models to generate cod…",
+  "authors": [
+   "Chuan Xiao",
+   "Zhengbo Jiao",
+   "Yiming Cheng",
+   "Juanxi Tian",
+   "Weiwei Xu",
+   "Bingxiang He",
+   "Hongyu Xian",
+   "Zhikang Chen"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "80f26cd7c16f",
+  "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+  "url": "https://arxiv.org/abs/2612.13150",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T13:18:06+00:00",
+  "summary": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substantial overhead. Instead, agentic code retrieval commonly runs grep directly on the current working tree, so searches reflect edits without index maintenance. However, grep returns unranked results that can introduce substantial irrelevant context and increase token consumption. We…",
+  "authors": [
+   "Yicheng Tao",
+   "Jun Araki",
+   "Lukas Lange"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "d767c225dfe5",
+  "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+  "url": "https://arxiv.org/abs/2612.12987",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T11:39:30+00:00",
+  "summary": "Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that demand lookahead. Diffusion language models owe part of their planning advantage to jointly predicting future tokens, and ForeAct brings this joint prediction into agent training at action granularity, without test-time search. Two objectives act on lightweight heads attached to action-boundary states. Latent Future-Action Prediction forecasts dist…",
+  "authors": [
+   "Taoran Fu",
+   "Ziqian Wang",
+   "Shugong Xu"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "faa93df66930",
+  "title": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
+  "url": "https://arxiv.org/abs/2612.12830",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T09:51:53+00:00",
+  "summary": "Language models are often sycophantic, abandoning correct answers when the user asserts different ones. Accounts attribute this to failing to judge who is credible or to weighing users by credibility like a rational listener. Both rest on the model's judgment of the user's credibility (credibility judgment), never measured alongside sycophancy. We pair a background sentence, from which the model infers whether the user knows the answer, with a claim stating certainty (``I guess'', ``I believe'' or ``I know''), and compare sycophancy with the model's own rating of the user. Across 32 open-weig…",
+  "authors": [
+   "Jianfei Ma",
+   "Zhaoxin Feng",
+   "Emmanuele Chersoni",
+   "Si Chen"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "15e412b14e68",
+  "title": "What Makes an Agent Skill Effective?",
+  "url": "https://arxiv.org/abs/2612.12725",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T08:25:06+00:00",
+  "summary": "Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance. We present a controlled leave-one-out ablation of skill components. For each task, one skill with four sections (procedure, examples, validation and recovery advice) is written, and six conditions are derived from it mechanically: the full skill, four variants that each omit exactly one section, and a no-skill baseline. We evaluate Claude Haiku…",
+  "authors": [
+   "Md Juhaer Adittya Pasha",
+   "Yash Ram Nimbalkar",
+   "Aishwarya Pramod Sawant",
+   "Parthosarothi Mahottam",
+   "Xiao Cheng"
+  ],
+  "tags": [
+   "agents",
+   "patching"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "22d0dbbd8c4f",
+  "title": "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction",
+  "url": "https://arxiv.org/abs/2612.12678",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T07:58:08+00:00",
+  "summary": "Multimodal molecular property predictors typically assume that different views of a molecule carry complementary information, and that exploiting it requires a fusion mechanism that models interactions between modalities. We test both assumptions for frozen encoders combined by late fusion: a pretrained chemical language model and two graph autoencoders, evaluated on all eleven MoleculeNet benchmarks over twenty seeds, each with its own scaffold split, using paired significance tests. Adding the graph encoders to the language model changes ROC-AUC by +0.006 on average, with significant gains…",
+  "authors": [
+   "Abrar Zahin Raihan",
+   "Aurchi Chowdhury",
+   "Md Toki Tahmid",
+   "Tanjeem Azwad Zaman",
+   "Sanjida Islam Era",
+   "M Saifur Rahman"
+  ],
+  "tags": [
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "06fb0482b276",
+  "title": "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs",
+  "url": "https://arxiv.org/abs/2612.12651",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T07:41:10+00:00",
+  "summary": "Large Language Models (LLMs) have shown strong capabilities in generating code from natural language, leading to their widespread adoption in modern software development through tools such as GitHub Copilot, Cursor, and Codex. However, these models are prone to generating code that often appears functional but deviates from the user's intended requirement, a phenomenon known as code hallucination. Previous works on code hallucination have primarily examined code generation tasks, leaving other coding tasks underexplored. In this work, we conduct a systematic study of code hallucinations acros…",
+  "authors": [
+   "Ishan Kavathekar",
+   "Sriharini Margapuri",
+   "Kritin Maddireddy",
+   "Adithya Addepalli Casichetty",
+   "Ponnurangam Kumaraguru",
+   "Karthik Vaidhyanathan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "0014c4ee1990",
+  "title": "LiTe: A Linear Probe Is Enough to Stop Latent Reasoning",
+  "url": "https://arxiv.org/abs/2612.12575",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T06:49:44+00:00",
+  "summary": "Latent chain-of-thought (CoT) models reason through a fixed number K of continuous latent steps and spend the same computation on easy and hard questions. Their answers usually settle before step K, at a step that varies across questions. We show that a linear probe on the latent thoughts of a frozen model is enough to decide when to stop. LiTe (Linear Thought Exit) uses such a probe, a logistic regression with d+1 parameters, as a plug-and-play stopping gate. Its training labels are derived from the number of steps in the reference solution and require no additional annotation. At inference,…",
+  "authors": [
+   "Jinho Ju",
+   "Minhyeok Lee"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "ac9c77723b46",
+  "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+  "url": "https://arxiv.org/abs/2612.12434",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T03:55:40+00:00",
+  "summary": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The…",
+  "authors": [
+   "Jiahao Zhang",
+   "Shiyu Jiang",
+   "Xinyue Xu",
+   "Jiayuan Ding",
+   "Hao Wang",
+   "Mohsen Guizani",
+   "Fakhreddine",
+   "Karray"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "256d87d07c24",
+  "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+  "url": "https://arxiv.org/abs/2612.12385",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T03:20:57+00:00",
+  "summary": "Looped language models (LoopLMs) increase effective depth by repeatedly applying shared Transformer blocks, offering a parameter-efficient approach to reasoning. While knowledge distillation provides a promising way for further enhancing their reasoning capabilities, conventional distillation does not explicitly account for their recurrent computation. In particular, readouts at different recurrent depths can generate reasoning trajectories with different lengths and structures. A single teacher trajectory may therefore provide uneven supervision across loops, while training only the final re…",
+  "authors": [
+   "Yucheng Zhang",
+   "Yuhang Zhou",
+   "Bo Peng",
+   "Yifan Wu",
+   "Zhuokai Zhao",
+   "Serena Li",
+   "Bruno Ribeiro",
+   "Lizhu Zhang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "aaed14547b00",
+  "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+  "url": "https://arxiv.org/abs/2612.12374",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T03:10:07+00:00",
+  "summary": "Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark for geospatial code generation. It comprises 178 end-to-end tasks reconstructed from real open-source projects and covers four core categories of geospatial applications. Each task provides a natural-language specification, real geospatial input data, and a reproducible Docker environment, together…",
+  "authors": [
+   "Hao Zhou",
+   "Quanjun Zhang",
+   "Jingzhou Chen",
+   "Weifeng Sun",
+   "Liang Xiao"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "50061e66be1f",
+  "title": "Gaze as Images: Evaluating Frozen Vision-Language Encoders for Distinguishing Autism Subgroups by IQ",
+  "url": "https://arxiv.org/abs/2612.12258",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-08T00:46:46+00:00",
+  "summary": "Eye-tracking classifiers for autism are mostly trained on small datasets and can rely on recording site, age, and data quality rather than gaze. We ask whether frozen, language-aligned image encoders can represent rendered gaze across groups that differ in intellectual functioning, under an evaluation that exposes these shortcuts. Each trial's gaze was rendered as a heatmap and embedded with frozen encoders (Qwen2.5-VL-7B, CLIP ViT-L/14, DINOv2, ResNet-50); a linear probe separated typically developing children (TD, $n=65$), autistic children with FSIQ $\\geq 85$ (ASD-HI, $n=33$), and autistic…",
+  "authors": [
+   "Targol Bakhtiarvand",
+   "Jugal Kalita",
+   "Pamela Ventola†",
+   "Frederick Shic",
+   "Adham Atyabi"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "cd9ca858f10d",
+  "title": "Coding Agents (Don't) Adhere to Process Requirements",
+  "url": "https://arxiv.org/abs/2612.12229",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-08T00:07:03+00:00",
+  "summary": "Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their changes addressed it. As coding agents take over development tasks, they also need to follow the processes specified for their work. Yet current evaluation (e.g., checking a patch against tests) does not establish that the agent followed those processes. This motivates us to conduct a study of such process requirements and agents' adherence to them.…",
+  "authors": [
+   "Zipeng Ling",
+   "Dayi Lin",
+   "Prachi Patel",
+   "Summer Davies",
+   "Sarah Payne",
+   "Judge Hiciano",
+   "Gemma Garriga",
+   "Zhou Yang"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
   "id": "a941d232ddf2",
   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
   "url": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -11,6 +381,46 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-08T11:51:59+00:00"
+ },
+ {
+  "id": "df7a5ec74ccf",
+  "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+  "url": "https://arxiv.org/abs/2612.12179",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-07T22:50:39+00:00",
+  "summary": "Models trained for EEG-to-image decoding typically lose about half of their accuracy when they are evaluated on subjects they were not trained on. In this work, we look inside one such decoder, ATM, in order to understand how it relies on subject identity while processing signals from different subjects. To do so, we split each trial into the subject's mean event-related potential (ERP) over all images and an image-dependent residual, and show that ATM reads image content conditionally on this mean ERP. We use activation patching to trace this conditioning through electrode attention and feed…",
+  "authors": [
+   "Philippe Forest",
+   "Giulia Lioi",
+   "Mai Pham Quyen",
+   "Adrien Merlini",
+   "Javen Shi"
+  ],
+  "tags": [
+   "patching"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "a75ed0e140ed",
+  "title": "Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist",
+  "url": "https://arxiv.org/abs/2612.12143",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-07T22:08:07+00:00",
+  "summary": "Engineers at Ciena diagnose slow and stuck programs from Linux kernel traces. Reading a trace takes expertise, and a trace is far too large and too interleaved for a large language model (LLM) to read: a model that sees only part of it declines to answer or reports a problem that is not there, and a false alarm costs an engineer hours. We present TraceAssist, an assistant inside Trace Compass in which code measures and the LLM explains. Analyzers compute measured findings from the whole trace; the LLM makes only small decisions that code checks, writes the answer from the findings alone, and…",
+  "authors": [
+   "Sneh Patel",
+   "Yuvraj Sehgal",
+   "Mahsa Panahandeh",
+   "Francois Tetreault",
+   "Naser Ezzati-Jivan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
  },
  {
   "id": "a465ea7fa9e6",
@@ -39,6 +449,47 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-08T11:51:59+00:00"
+ },
+ {
+  "id": "2856c951d32e",
+  "title": "ORDO: Order-Constrained Reference Memories for Label-Free Surgical Phase Recognition",
+  "url": "https://arxiv.org/abs/2612.12085",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-07T21:07:03+00:00",
+  "summary": "Surgical phase recognition depends on dense annotation. Surgical vision--language models recognise phases zero-shot, but their per-clip predictions are noisy: SurgCLIP-$β$, the strongest public surgical model, reaches only 39.8 macro-F1 on Cholec80. We show that these noisy scores become reliable labels once each video is aligned as a whole to the documented order of the procedure. We build on this observation to propose ORDO, which turns unlabelled recordings of past operations into an order-constrained reference memory. ORDO aligns each recording to the phase order by dynamic programming, r…",
+  "authors": [
+   "Mohammad Almansoori",
+   "Ivo Gollini Navarrete"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "30a412dda33b",
+  "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+  "url": "https://arxiv.org/abs/2612.11983",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-07T19:37:22+00:00",
+  "summary": "Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, increasing latency and deployment complexity. This paper tests whether factuality-relevant signals are already encoded in internal activations and can be read out with lightweight methods. We present a three-pillar multi-faceted empirical investigation --- predictive probing, exploratory neuron intervention…",
+  "authors": [
+   "Hansika Aredla",
+   "Shoaib Sadiq Salehmohamed",
+   "Jinal Prashant Thakkar",
+   "Shaik Mohammed Omar",
+   "Naveen Bera",
+   "Pulijala Sai Nikhila",
+   "Kondaguduru Abhiram",
+   "Shaik Gayaz Ali"
+  ],
+  "tags": [
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
  },
  {
   "id": "937a969c69a0",
@@ -135,6 +586,48 @@
    "agents"
   ],
   "fetched_at": "2026-12-08T11:51:59+00:00"
+ },
+ {
+  "id": "8a4151725046",
+  "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
+  "url": "https://arxiv.org/abs/2612.11858",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-07T13:13:44+00:00",
+  "summary": "Large language model (LLM)-based coding agents undertake software-development tasks through interactions with repositories, tools, and execution environments. Their trustworthiness concerns both the resulting software and the development process that produces it. Existing surveys, however, give limited attention to how trustworthiness concerns, engineering mechanisms, and supporting evidence relate across software-development activities. To address this gap, we synthesize 344 primary studies across five software-development activities: requirement and intent, design and architecture, implemen…",
+  "authors": [
+   "Zongmin Wang",
+   "Yun Peng",
+   "Lingxiao Jiang",
+   "Zhenchang Xing",
+   "David Lo",
+   "Jiakun Liu"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
+ },
+ {
+  "id": "27deb4ea0b88",
+  "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+  "url": "https://arxiv.org/abs/2612.11850",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-07T08:41:15+00:00",
+  "summary": "Coding agents are billed per token, and most of those tokens are chosen not by the model but by the harness around it. Yet little is documented about what a cost problem looks like from inside a shipping agent. We measure what the harness does to cost in puq code, our production terminal coding agent developed by XON. The measurements cover 504 test-graded multi-turn benchmark sessions, single-turn task runs and same-model comparisons with five other agents. A harness has two kinds of lever. Optimizations are fixed rules, such as cache layout and digests of tool output. Decisions are made by…",
+  "authors": [
+   "Hakan Torun",
+   "Ali Yılmaz"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
  },
  {
   "id": "9419bf6ddfba",
@@ -330,6 +823,31 @@
    "sae"
   ],
   "fetched_at": "2026-12-08T11:51:59+00:00"
+ },
+ {
+  "id": "e3c333c55af4",
+  "title": "Coding2Anything",
+  "url": "https://arxiv.org/abs/2612.11844",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-06T15:49:13+00:00",
+  "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls…",
+  "authors": [
+   "Ke Wang",
+   "Jingtong Tan",
+   "Chengyu Shen",
+   "Zhen Hao Wong",
+   "Runming He",
+   "Haoyuan Liang",
+   "Xi Chen",
+   "Dave Christian Thio"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-09T12:46:20+00:00"
  },
  {
   "id": "c376931cbbf5",
