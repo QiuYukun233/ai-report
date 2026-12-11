@@ -1,5 +1,169 @@
 [
  {
+  "id": "3f1000d169e2",
+  "title": "anthropics/claude-code v2.1.345",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-10T22:04:55+00:00",
+  "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code - Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast` - Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5 - Added Workforce…",
+  "authors": [],
+  "tags": [
+   "agents",
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "371685fc9429",
+  "title": "How AI Agents Refactor, and How We Perceive It",
+  "url": "https://arxiv.org/abs/2612.17282",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T18:45:53+00:00",
+  "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as well as how AI agents process and respond to such refactoring-related PRs. Aims. To address this gap, our objective is to understand the practice of refactoring in human and AI agent PRs, from what (d…",
+  "authors": [
+   "Eman Abdullah AlOmar",
+   "Vaansh Virral Sanghrajka",
+   "Xing Qian",
+   "Anthony Peruma",
+   "Mohamed Wiem Mkaouer",
+   "Christian D. Newman",
+   "Ali Ouni"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "f40c2f28c0ac",
+  "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+  "url": "https://arxiv.org/abs/2612.17128",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T17:11:32+00:00",
+  "summary": "Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that this is actually the case by demonstrating that standard Top-K reconstruction-only sparse autoencoders recover cross-modal features selective for the same object category in image patches and caption tokens. To identify and evaluate these features, we introduce an annotation-grounded method that measures visual and textual category selectivity separately using human-annotated b…",
+  "authors": [
+   "Zelal Çiçek Taçyıldız Öztürk",
+   "Ruben Härle",
+   "Antonia Wüst",
+   "Kristian Kersting"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "52fa3fce7618",
+  "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+  "url": "https://arxiv.org/abs/2612.17119",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T17:08:50+00:00",
+  "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff…",
+  "authors": [
+   "Jiaojiao Han",
+   "Zhenjie Wan",
+   "Xiujin Liu",
+   "Jinman Zhao",
+   "Minghao Guo",
+   "Mengru Wang",
+   "Julian McAuley",
+   "Xin Xu"
+  ],
+  "tags": [
+   "agents",
+   "sae",
+   "testing"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "dc8e5fa602c6",
+  "title": "astral-sh/ruff 0.17.7",
+  "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.7",
+  "source": "astral-sh/ruff",
+  "source_type": "release",
+  "track": "engineering",
+  "published": "2026-12-10T16:25:04+00:00",
+  "summary": "## Release Notes Released on 2026-12-10. ### Preview features - Support PEP 723 inline script configuration ([#29768](https://github.com/astral-sh/ruff/pull/29768), [#30607](https://github.com/astral-sh/ruff/pull/30607), [#30835](https://github.com/astral-sh/ruff/pull/30835), [#30836](https://github.com/astral-sh/ruff/pull/30836), [#30584](https://github.com/astral-sh/ruff/pull/30584), [#30615](https://github.com/astral-sh/ruff/pull/30615), [#30609](https://github.com/astral-sh/ruff/pull/30609)) - \\[`pedantic`\\] Implement `empty-percent-format-cell` ([#31156](https://github.com/astral-sh/ruff…",
+  "authors": [],
+  "tags": [
+   "python-tooling"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "b96b7ebae8d6",
+  "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+  "url": "https://arxiv.org/abs/2612.16993",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T16:03:00+00:00",
+  "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workflow in a brown-field case study of adding Qwen3-30B-A3B Mixture-of-Experts (MoE) inference to nano-vLLM, a pedagogical vLLM fork, which requ…",
+  "authors": [
+   "Jun Yang",
+   "Wei Zhang",
+   "Kexin Pei",
+   "Shyam Ramji"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "67293e50a308",
+  "title": "Can Coding Agents Build Search Engines?",
+  "url": "https://arxiv.org/abs/2612.16984",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T15:59:56+00:00",
+  "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluatio…",
+  "authors": [
+   "Jianlyu Chen",
+   "Bingyu Yan",
+   "Haoran Jin",
+   "Niklas Muennighoff",
+   "Jianjin Zhang",
+   "Nan Wang",
+   "Jiahao Wang",
+   "Lei Xiong"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "e0d365ab0737",
+  "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+  "url": "https://arxiv.org/abs/2612.16953",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T15:40:47+00:00",
+  "summary": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semantically corrupted tool response that passes transport-layer validation intact. Because such corruption is invisible to the protocol, output verification is required independently of model intelligence.…",
+  "authors": [
+   "Vishesh Narayan",
+   "Faizan Wajid",
+   "Ashok Agrawala"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
   "id": "739028b1d30a",
   "title": "astral-sh/uv 0.13.14",
   "url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
@@ -15,6 +179,112 @@
   "fetched_at": "2026-12-10T15:23:07+00:00"
  },
  {
+  "id": "c5ce622aa984",
+  "title": "Probe Hygiene: Same Hidden States, Opposite Probe Conclusions",
+  "url": "https://arxiv.org/abs/2612.16903",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T15:12:27+00:00",
+  "summary": "Linear probes are widely used to argue that a language model's hidden states encode a target property. This inference treats a favorable held-out score as a property of the hidden states, but the score also depends on the evaluation pipeline around them. We define \\emph{probe conclusion multiplicity} as the ability of defensible pipelines to reach opposing conclusions from the same hidden states, and introduce \\textbf{Probe Hygiene}, a three-stage audit based on paired prompt interventions, nested configuration selection, and strong text- and output-based baselines. We apply it to controlled…",
+  "authors": [
+   "Liming Liu"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "969027e3400a",
+  "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+  "url": "https://arxiv.org/abs/2612.16837",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T14:33:41+00:00",
+  "summary": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how to control it. We can read from the model's state of the code it writes, if a generated algorithm w…",
+  "authors": [
+   "Niki van Stein"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "e217317d5360",
+  "title": "TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs",
+  "url": "https://arxiv.org/abs/2612.16821",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T14:22:32+00:00",
+  "summary": "Text-Attributed Graphs (TAGs) incorporate rich text as attributes into graph structures, effectively modeling both node semantics and structural relationships. Traditional TAG learning methods typically require labels from a target graph, limiting their applicability to unseen graphs. With powerful language understanding and zero-shot inference capabilities, Large Language Models (LLMs) offer promising solutions for learning on unseen TAGs without target labels. However, existing zero-shot TAG learning methods struggle to adequately characterize the label semantics of the target graph. First,…",
+  "authors": [
+   "Wenxuan Sun",
+   "Yongqi Huang",
+   "Jitao Zhao",
+   "Dongxiao He",
+   "Weixiong Zhang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "dabf23888268",
+  "title": "Label-Efficient Few-Shot Adaptation of Foundation Models",
+  "url": "https://arxiv.org/abs/2612.16493",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T10:19:18+00:00",
+  "summary": "Few-shot adaptation of pretrained vision encoders for optical coherence tomography (OCT) classification remains under-researched, particularly when only a few labeled scans are available per disease class. Retinal foundation models provide reusable ophthalmic representations, yet it remains unclear whether low-label OCT classification is better addressed by updating model parameters or by exploiting the geometry of frozen feature spaces. In this work, we evaluate frozen representations of three retinal-domain foundation models (RETFound, VisionFM, UrFound) and two general-purpose vision encod…",
+  "authors": [
+   "Anastasiia Rozhyna",
+   "Gábor Márk Somfai",
+   "Henning Müller",
+   "Rui Santos"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "114bc786e79d",
+  "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+  "url": "https://arxiv.org/abs/2612.16310",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T08:07:35+00:00",
+  "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic c…",
+  "authors": [
+   "Xinyang Zhou",
+   "Zigeng Chen",
+   "Qi Li",
+   "Xinchao Wang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "2a3331e81edf",
+  "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+  "url": "https://arxiv.org/abs/2612.16273",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T07:37:25+00:00",
+  "summary": "Vision-language models (VLMs) excel across many multimodal tasks but still struggle with fine-grained visual comparison. Prior work attributes this weakness to linguistic anchoring: models map visual tokens to interpretable linguistic representations and reason in the linguistic space, potentially overlooking details that are difficult to verbalize. We first analyze frontier proprietary VLMs on paired matching. We select these latest and most capable models to determine whether the problem persists at the current capability frontier. Even without useful semantic labels, they continue to verba…",
+  "authors": [
+   "Shuyue Feng",
+   "Cedric Caremel",
+   "Shintaro Shiba",
+   "Yoshihiro Kawahara"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
   "id": "9577030bdaf7",
   "title": "Quoting Claude Model 4",
   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
@@ -28,6 +298,48 @@
   "fetched_at": "2026-12-10T15:23:07+00:00"
  },
  {
+  "id": "472576fc6c82",
+  "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models",
+  "url": "https://arxiv.org/abs/2612.16238",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T06:58:19+00:00",
+  "summary": "Scalar reward models (RMs) compress cues, such as correctness and style, into a single score. When these cues conflict, style can override correctness, causing an incorrect but polished response to outrank a correct one. Existing post-hoc corrections often require identifying and suppressing bias-related signals, potentially disrupting useful preference information. We instead use verifiable correctness supervision to strengthen correctness without explicitly targeting individual bias features. Using controlled response variants with varying styles, we propose two post-hoc interventions requi…",
+  "authors": [
+   "Changhee Cho",
+   "Donghyun Yun",
+   "Seoyoung Park",
+   "Jay-Yoon Lee"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "886e4568574f",
+  "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+  "url": "https://arxiv.org/abs/2612.16160",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-10T05:45:19+00:00",
+  "summary": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could…",
+  "authors": [
+   "Philine L. Bommer",
+   "Marlene Kretschmer",
+   "Anna Hedström",
+   "Emma Kasteleyn",
+   "Ana Lucic",
+   "Fiona R. Spuler",
+   "Fanny Lehmann",
+   "Marina Marie-Claire Höhne"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
   "id": "718a509b0bd2",
   "title": "The Stop AI Now (SAIN) Plan",
   "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
@@ -39,6 +351,26 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-10T15:23:07+00:00"
+ },
+ {
+  "id": "88be0f61a7bd",
+  "title": "STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation",
+  "url": "https://arxiv.org/abs/2612.16044",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T03:32:52+00:00",
+  "summary": "TextGrad casts prompt optimization as a textual analogue of stochastic gradient descent, and reports strong results under mini-batch optimization on tasks such as question answering and code generation. However, when TextGrad is applied to open-ended text generation with small batch sizes, we observe unstable optimization dynamics, particularly witnessed by the prompt length. A larger batch size may mitigate this instability, but may fail to accumulate the gradient feedback across the many examples for optimal reward. To address these issues, we propose Stable TextGrad (STextGrad), which leve…",
+  "authors": [
+   "Bo Yang",
+   "Christopher Malon",
+   "Bing Bai",
+   "Konosuke Temmei",
+   "Masahiro Kubo",
+   "Martin Renqiang Min"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
  },
  {
   "id": "117679e4d112",
@@ -208,6 +540,27 @@
    "testing"
   ],
   "fetched_at": "2026-12-10T15:23:07+00:00"
+ },
+ {
+  "id": "b1516be162e0",
+  "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market",
+  "url": "https://arxiv.org/abs/2612.15607",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-09T02:21:38+00:00",
+  "summary": "Coding agents driven by large language models (LLMs) sharply reduce the marginal cost of generating software. We report on an industrial project---the delivery of Broker WorkBench, a specialty insurance and reinsurance placement platform for the London market---in which a team used this shift to move away from a Scrum-based, estimation-driven process toward a continuous, agent-assisted lifecycle. We describe four practices that emerged: (i) encoding traditional delivery roles (refinement, sizing, status reporting, traceability) as role-specialised agents, and subsequently retiring rather than…",
+  "authors": [
+   "Remo H. Jansen",
+   "Sarah Kellerman",
+   "Barry Owens",
+   "Anthony Siggers",
+   "Kiara McFadden"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-11T16:24:17+00:00"
  },
  {
   "id": "3b83c62d31d2",
