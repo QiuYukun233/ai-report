@@ -1,5 +1,135 @@
 [
  {
+  "id": "4ce5b4484228",
+  "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+  "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-12T14:06:06+00:00",
+  "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition. Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model. Part 3: Oversight assessments: Check whether a scheming model acting inside the AI developer would be detected by the developer's monitoring. Method assessments: W…",
+  "authors": [],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "bdafff65d039",
+  "title": "astral-sh/uv 0.13.15",
+  "url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+  "source": "astral-sh/uv",
+  "source_type": "release",
+  "track": "engineering",
+  "published": "2026-12-12T10:36:16+00:00",
+  "summary": "## Release Notes Released on 2026-12-12. ### Python - Add CPython 3.14.11 and 3.15.3 ([astral-sh/uv#23535](https://github.com/astral-sh/uv/pull/23535)) - Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ([astral-sh/uv#23696](https://github.com/astral-sh/uv/pull/23696)) - Support longer installation paths for managed CPython on macOS ([astral-sh/uv#23707](https://github.com/astral-sh/uv/pull/23707)) - Update PyPy 3.12.15 to build 8.1.1 ([astral-sh/uv#23535](https://github.com/astral-sh/uv/pull/23535)) ### Bug f…",
+  "authors": [],
+  "tags": [
+   "python-tooling"
+  ],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "607797124c65",
+  "title": "jbloomAus/SAELens v6.57.1",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.57.1",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-12T01:41:41+00:00",
+  "summary": "# v6.57.1 (2026-12-12) ## Fix * fix: increment n_training_steps before periodic checkpointing (#841) ([`d2a5d58`](https://github.com/decoderesearch/SAELens/commit/d2a5d58cb5e43eed6b0f4e658940e52b7465cc68))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "4e2a43f58552",
+  "title": "jbloomAus/SAELens v6.57.0",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.57.0",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-12T01:26:11+00:00",
+  "summary": "# v6.57.0 (2026-12-12) ## Documentation * docs: make the custom SAE guide's code examples run (#840) ([`97bbac4`](https://github.com/decoderesearch/SAELens/commit/97bbac4cb92e273b25757ef812070d1b584e5e45)) ## Feature * feat: support exclude_special_tokens in SAETransformerBridge (#843) ([`c740c21`](https://github.com/decoderesearch/SAELens/commit/c740c21812566b9aeda3c8d4a07c4a37dc829123)) ## Fix * fix: ignore zero activations in sparse hierarchy_modifier (#842) ([`98fb547`](https://github.com/decoderesearch/SAELens/commit/98fb5472122c8b1e16ef9e973a5323690bf92cd9))",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "9d66665f419c",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-11T23:52:35+00:00",
+  "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datase…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "cdb713280ca9",
+  "title": "GPT-6.3 Astra",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-11T22:30:41+00:00",
+  "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notab…",
+  "authors": [],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "176d910dd271",
+  "title": "datasette-graphql 3.2a0",
+  "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-11T21:16:05+00:00",
+  "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+  "authors": [],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "53ea7966c36b",
+  "title": "anthropics/claude-code v2.1.346",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-11T19:54:56+00:00",
+  "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next - Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default - Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "990fc22c28ae",
+  "title": "Ambitious mechanistic estimation",
+  "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-11T16:51:10+00:00",
+  "summary": "This document lays out ARC's approach to indefinitely scalable alignment : how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system. [1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This work is an attempt to describe this entire picture in detail. [2] In short, ARC's approach is ambitious mechanistic estimation : something that would achieve the safety objectives of ambitious mechanistic interpretability [3] – detecting and preventing da…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
   "id": "3f1000d169e2",
   "title": "anthropics/claude-code v2.1.345",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
