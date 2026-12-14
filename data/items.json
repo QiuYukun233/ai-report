@@ -1,5 +1,33 @@
 [
  {
+  "id": "01e948f56401",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-13T23:45:15+00:00",
+  "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "ae819e39d3f5",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-13T22:16:51+00:00",
+  "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
   "id": "4ce5b4484228",
   "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
   "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
@@ -117,6 +145,26 @@
   "fetched_at": "2026-12-12T15:36:12+00:00"
  },
  {
+  "id": "48f0f8496029",
+  "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+  "url": "https://arxiv.org/abs/2612.18975",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T18:33:13+00:00",
+  "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie…",
+  "authors": [
+   "Vishal Das",
+   "Vivek Khetan"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "steering"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
   "id": "990fc22c28ae",
   "title": "Ambitious mechanistic estimation",
   "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
@@ -128,6 +176,206 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "2ebbce7daf15",
+  "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
+  "url": "https://arxiv.org/abs/2612.18756",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T16:13:06+00:00",
+  "summary": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overcome the auditing limitations of current methods, we introduce Mechanistic Interpretability to AI-assisted administrative adjudication. By applying Batch Top-K Sparse Autoencoders to a BERT model appl…",
+  "authors": [
+   "Strahinja Klem",
+   "Stergios Aidinlis",
+   "Noura Al Moubayed"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "d5d7dcd6f4a2",
+  "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+  "url": "https://arxiv.org/abs/2612.18709",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-11T15:41:54+00:00",
+  "summary": "AI systems are increasingly able to navigate and reason over vast collections of text to produce grounded answers with supporting evidence. As a result, there is growing interest in using them to support knowledge work in high-stakes domains: physicians can use them to better advise patients, lawyers to build legal arguments for clients, and journalists to report on matters of public interest. Yet, understanding how these systems combine or discard information to arrive at an answer requires considerable technical expertise. In this work, we introduce R3Trace, an AI tool that combines strong…",
+  "authors": [
+   "Michael Theologitis",
+   "Brooke Fisher",
+   "Haemin Choi",
+   "Hoda Ayad",
+   "Dean Light",
+   "Benjamin Newman",
+   "Shuyue Stella Li",
+   "Tanu Mitra"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "6cd7793cd2a9",
+  "title": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+  "url": "https://arxiv.org/abs/2612.18702",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T15:37:57+00:00",
+  "summary": "We replace hallucination detection with a relaxation decidable by construction: for each generated token, was its evidence present in the context, and does the model's internal state reflect that? Each item is a two-part question about a 10-K filing, with the supporting sentence for one part replaced by a length-matched sentence from another filing. The label is exact because we delete it ourselves, and because both parts are answered in one generation, the two classes share prompt, document, question and output. A linear probe on mid-network activations ranks the supported part's tokens abov…",
+  "authors": [
+   "Bill Kay",
+   "Bhaskarjit Sarmah",
+   "Stefano Pasquali"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "eff9f3f83894",
+  "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+  "url": "https://arxiv.org/abs/2612.18644",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T15:05:15+00:00",
+  "summary": "Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor's code, data, or methodology. We make two axes of reason-code trustworthiness operational and \\emph{source-free}, needing no ground-truth feature dictionary. Axis~1 asks whether an input is \\emph{in scope} for the SAE, read from label-free per-input reconstruc…",
+  "authors": [
+   "Bill Kay",
+   "Bhaskarjit Sarmah",
+   "Stefano Pasquali"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "sae"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "128db86e99b3",
+  "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
+  "url": "https://arxiv.org/abs/2612.18498",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T13:33:49+00:00",
+  "summary": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated model complies not only with cybersecurity requests, but also with far more dangerous requests--such as building bioweapons, making destructive weapons, financial theft, and spreading hate--posing severe threats to human safety if served directly. We introduce ResGate, a single-pass category firewall for purposefully and responsibly serving abliterated language models. ResGate restricts weight e…",
+  "authors": [
+   "Kai Ni",
+   "Jiaming Li"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "ceb875e3e643",
+  "title": "Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing",
+  "url": "https://arxiv.org/abs/2612.18312",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T10:44:37+00:00",
+  "summary": "Tool-integrated reasoning (TIR) augments language models with retrieval and computation, but models often use tools even when their parametric knowledge is sufficient, increasing cost and sometimes coinciding with correct-to-incorrect answer flips relative to Tool-Free execution. We study selective tool use as a routing problem under uncertainty. From query-level Tool-Free outcomes, we train a lightweight linear probe on the final input-token hidden state of a frozen backbone to estimate model-specific answerability. Although this pre-generation score is informative, its discrimination degrad…",
+  "authors": [
+   "Dongyeon Kim",
+   "ChangSu Choi",
+   "SunJin Park",
+   "Hoyun Song",
+   "KyungTae Lim"
+  ],
+  "tags": [
+   "agents",
+   "probing"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "b95e6ed4999c",
+  "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+  "url": "https://arxiv.org/abs/2612.18082",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-11T07:21:42+00:00",
+  "summary": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite of plug-and-play modular components, with interfaces designed for both autonomous coding agents and human developers. We empirically evaluate the frame…",
+  "authors": [
+   "CAMEL-AI. org",
+   "Guohao Li",
+   "Wendong Fan",
+   "Ziyi Yang",
+   "Aznaur Aliev",
+   "Ahmed Awelkair",
+   "Canyu Chen",
+   "Hongyi Chen"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "0ac51b723ff6",
+  "title": "Budget-Distribution Reinforcement Learning (BDRL)",
+  "url": "https://arxiv.org/abs/2612.18022",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-11T06:09:14+00:00",
+  "summary": "Reinforcement learning from verifiable rewards (RLVR) typically optimizes single-attempt success (pass@1) or likelihood-inspired objectives, yet deployed systems often draw several samples per prompt, and the number varies across requests. We introduce Budget-Distribution Reinforcement Learning (BDRL), which trains for expected success under a specified distribution over test-time sampling budgets. The resulting policy gradient reweights each prompt by its success probability: larger budgets shift learning signal toward hard prompts. BDRL recovers expected-reward RL, fixed-budget pass@k optim…",
+  "authors": [
+   "Xiaomin Li",
+   "Aakash Goel",
+   "Shengjie Ma",
+   "Gaurav Mittal",
+   "Yu Hu"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "20d4bee4e31a",
+  "title": "Distinguishing Public and Private Routes in Latent Planning",
+  "url": "https://arxiv.org/abs/2612.17960",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T04:20:07+00:00",
+  "summary": "Interventions on a language model's internal state can change later output by changing an intermediate token that the model then reads. A future-token effect therefore does not establish that influence persists internally after the intermediate token is fixed. We introduce a six-cell intervention assay and a four-stage causal-validity ladder to distinguish this public route from private influence that survives token control. In occupation completion, planning nodes selected using noun-related criteria without requiring an article effect in Qwen3 4B-14B act predominantly through the generated…",
+  "authors": [
+   "Anthony J. DeCostanzo",
+   "Jeffrey Seely",
+   "Lorenzo Fontolan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
+ },
+ {
+  "id": "23d5334bd3a9",
+  "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+  "url": "https://arxiv.org/abs/2612.17862",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T02:07:46+00:00",
+  "summary": "Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone's refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response rates by up to 4.8 percentage points. Moreover, net safety changes obscure severe underlying verdict…",
+  "authors": [
+   "Oitijhya Hoque",
+   "Tasinul Islam Ahon",
+   "Sheikh Azizul Hakim"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
  },
  {
   "id": "3f1000d169e2",
@@ -144,6 +392,30 @@
    "claude-code"
   ],
   "fetched_at": "2026-12-11T16:24:17+00:00"
+ },
+ {
+  "id": "466a2ffc5905",
+  "title": "Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection",
+  "url": "https://arxiv.org/abs/2612.17685",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-10T21:19:33+00:00",
+  "summary": "Response-level uncertainty can flag unreliable code generated by foundation models, but assessing code quality also requires locating faulty regions. We study block-level hallucination detection by assessing aligned description--code blocks in step-wise solutions. CodeLUP trains lightweight supervised probes on hidden states from frozen large language models (LLMs) and compares them with training-free baselines. Our primary evidence comes from target-domain transfer: configurations selected by area under the precision--recall curve (AUPR) on the source-domain in-distribution (ID) test partiti…",
+  "authors": [
+   "Yuzhe Ou",
+   "Yifan Zhang",
+   "Tianhao Wang",
+   "Leyang Zeng",
+   "Ryan Juramongkol",
+   "Haipeng Cai",
+   "Feng Chen"
+  ],
+  "tags": [
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
  },
  {
   "id": "371685fc9429",
@@ -572,6 +844,26 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-10T15:23:07+00:00"
+ },
+ {
+  "id": "82b268da5e8e",
+  "title": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+  "url": "https://arxiv.org/abs/2612.17494",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-09T19:25:08+00:00",
+  "summary": "AI coding agents are making software dramatically cheaper and faster to write, shifting the engineering bottleneck from generating changes to knowing which ones to trust. That challenge is especially acute at Roblox's scale, where every change ships toward a live platform serving 138 million daily active users, millions of creators, and infrastructure moving over 18 trillion messages a day. To meet that challenge, we built our AI code review agent as a platform that lets every team encode its own standards and risk boundaries, scaling their engineering judgment to every pull request. It has s…",
+  "authors": [
+   "Kushan Mehta",
+   "Andrew Swerdlow",
+   "Sepideh Setayeshfar",
+   "David Rahn"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-14T15:38:53+00:00"
  },
  {
   "id": "f4a23be1941d",
