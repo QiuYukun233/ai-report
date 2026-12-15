@@ -1,5 +1,402 @@
 [
  {
+  "id": "31c5a99a1a50",
+  "title": "anthropics/claude-code v2.1.348",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-15T20:07:02+00:00",
+  "summary": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it - Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting - Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned in…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "bedfa8202d07",
+  "title": "Fragments: December 15",
+  "url": "https://martinfowler.com/fragments/2026-12-15.html",
+  "source": "Martin Fowler",
+  "source_type": "blog",
+  "track": "engineering",
+  "published": "2026-12-15T14:29:00+00:00",
+  "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held under the Chatham House Rule , so I won’t attribute any comments (but if you want to be attributed,…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "028845f08757",
+  "title": "Quoting Sarah Drasner",
+  "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-14T23:01:10+00:00",
+  "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "cdc4b529722d",
+  "title": "anthropics/claude-code v2.1.347",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-14T19:55:28+00:00",
+  "summary": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once - Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) - Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole di…",
+  "authors": [],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "556e725d2989",
+  "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+  "url": "https://arxiv.org/abs/2612.22881",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T18:40:46+00:00",
+  "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine Move-Only Rust (edition 2024), and Linear Stim QEC (evaluated strictly under the classical Stim stabilizer simulator rather than physical quantum hardware), paired with four-way formal verif…",
+  "authors": [
+   "Kunjian Wang"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "9cc26d733217",
+  "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+  "url": "https://arxiv.org/abs/2612.22864",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T18:31:53+00:00",
+  "summary": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than…",
+  "authors": [
+   "Daniel C. Friedman",
+   "Eamon Duede"
+  ],
+  "tags": [
+   "probing",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "3fae268fb56c",
+  "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories",
+  "url": "https://arxiv.org/abs/2612.22849",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T18:24:34+00:00",
+  "summary": "Coding agents often try a task several times, and a scoring model picks the attempt to keep. We checked those picks against the projects' real test suites on two SWE benchmarks: 35% and 45% of the committed trajectories were silent failures, where the agent said it was done, the scorer agreed, and the tests failed. The proposed safeguard is disagreement among a second panel of critics: when four independent reward models give the pick very different scores, flag it. We pre-registered this test and ran it on the trajectories the scorer actually committed, measured against the scorer's own scor…",
+  "authors": [
+   "Joseph Morante"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "beba240e7a73",
+  "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+  "url": "https://arxiv.org/abs/2612.22802",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T17:55:25+00:00",
+  "summary": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention caches still grow with trajectory length, and training-free eviction heuristics often inflate model turns and tool calls even when final pass rate appears unchanged. We introduce KV-CHEESE, co-designing proactive learned KV eviction with a low-intrusion sparse serving runtime. A ligh…",
+  "authors": [
+   "Wenhui Sun",
+   "Ming Zhao",
+   "Jianhua Lu"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "05da7d30c848",
+  "title": "LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages",
+  "url": "https://arxiv.org/abs/2612.22722",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T17:18:21+00:00",
+  "summary": "Large language models write much worse code in low-resource programming languages, which have little public code to learn from. We ask whether they also lose the ability to judge code in these languages, that is, to tell a correct program from an incorrect one. We test six open models ranging from 2B to 27B parameters on HumanEval and MBPP problems across 18 programming languages from MultiPL-E. We find that writing accuracy falls steeply as public code becomes scarce, but judging skill falls much less. In the three rarest languages, OCaml, D, and Racket, Qwen3.5-9B retains only 26% of its Py…",
+  "authors": [
+   "Aayush Neupane",
+   "Janak Sharma"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "57e65147e18c",
+  "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
+  "url": "https://arxiv.org/abs/2612.22663",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T16:46:29+00:00",
+  "summary": "Automatic prompt optimization typically relies on specialized search algorithms designed specifically for instruction space. We ask whether an off-the-shelf coding agent, equipped only with standard file and shell tools, can replace dedicated prompt optimizers under bounded evaluation budgets. Empirically, existing approaches exhibit complementary failure modes: specialized optimizers routinely overrun evaluation caps and bloat prompts, whereas unconstrained coding agents overfit to training traces and copy sensitive examples into the prompt. We introduce \\textbf{PS-Harness} (Prompt Scientist…",
+  "authors": [
+   "Sanket Badhe",
+   "Deep Shah",
+   "Nehal Kathrotia",
+   "Priyanka Tiwari"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "bca53bea530c",
+  "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+  "url": "https://arxiv.org/abs/2612.22564",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T15:55:56+00:00",
+  "summary": "Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. Visually grounded 4D world modeling, however, demands more than matching a single view or scripting a detached motion: an agent must reconstruct an observed 3D scene and then evolve that same world toward a new goal. A scene that looks right from the opening camera can fall apart once motion begins, and an animation that reaches its target can still contradict the observed structure or its own history. Existing benchmarks largely test static procedural modeling, replay of motion already pr…",
+  "authors": [
+   "Zheng Jiang",
+   "Dongyu Chen",
+   "Rui Zhu",
+   "Yiming Chen",
+   "Houde Qian",
+   "Chaoyang Li",
+   "He Wang",
+   "Ling Li"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "4a4f24a32073",
+  "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+  "url": "https://arxiv.org/abs/2612.22551",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T15:51:59+00:00",
+  "summary": "An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. Tokens removed against a task score, the usual evaluation, does not say which evidence was lost or on what material. Each case carries a gold set naming the evidence an answer must rest on; cases range from short documents to long public records of a coding agent at work. We hold every compressor to about the same savings, let agent command-line tools answer in one turn from the compressed material, and score the evidence that survived compression…",
+  "authors": [
+   "Anton Sokolov"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "f7bc673bd903",
+  "title": "Do AI-Generated Tests Verify Anything?",
+  "url": "https://arxiv.org/abs/2612.22284",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T13:53:05+00:00",
+  "summary": "AI coding agents now write a large share of the tests that guard production code, yet most of those tests are checked only for coverage, which rewards executing lines rather than verifying behavior. Across eight agent-assisted industrial repositories, we measure twenty verification metrics and find that tests which look thorough often verify little: up to 30\\% of assertions check only that a value is present, files with full line coverage kill zero mutants, and one project's mutation score sits below its own threshold. Coverage therefore certifies execution, not verification, and a harness th…",
+  "authors": [
+   "Gustavo Pinto"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "91e1d9f84c6e",
+  "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+  "url": "https://arxiv.org/abs/2612.22166",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T12:53:19+00:00",
+  "summary": "AI coding agents can multiply the coding activity without comparable gains in the shipped software. Legacy modernization compounds this challenge: teams must recover institutional knowledge and establish which behaviors to preserve before they can trust a replacement. We present an innovative specification-driven framework organized around three pillars: understand before modernizing, modernize with AI, and validate with confidence. It combines evidence-linked reverse engineering, explicit rules for resolving conflicting requirements and retiring defects, and module-by-module generation with…",
+  "authors": [
+   "Enkhzol Dovdon",
+   "Marc Hutten",
+   "Cor Stienstra",
+   "Marco Boeve"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "858b9e61b7b2",
+  "title": "Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing",
+  "url": "https://arxiv.org/abs/2612.22031",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T11:34:37+00:00",
+  "summary": "Large language models (LLMs) generate code and power coding agents, yet generated code can be syntactically valid and still hide logical defects when tests are missing or costly to run. Next-token probability distributions offer a natural risk signal during generation, yet existing estimators apply uniform token cutoffs or pool tokens without code structure, so high-uncertainty comments and syntax tokens dilute signals on executable logic. We propose Structure-Aware Uncertainty, a test-free representation that summarizes token Shannon entropy into upper-quantile line metrics across three abst…",
+  "authors": [
+   "Yiping Jia",
+   "Shayan Noei",
+   "Ying Zou"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "c9892f226ee1",
+  "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+  "url": "https://arxiv.org/abs/2612.21946",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T10:40:25+00:00",
+  "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap,…",
+  "authors": [
+   "Yifei Li",
+   "Zhehao Yin",
+   "Jie Yan",
+   "Zhensu Sun"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "9fd8a0787e12",
+  "title": "From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing",
+  "url": "https://arxiv.org/abs/2612.21797",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-14T09:04:25+00:00",
+  "summary": "Repository-level bug fixing aims to generate a correct patch within the context of a specified repository. Unlike existing agentic systems that issue tens of LLM calls per instance, single-pass bug fixing retrieves code context once, invokes the model once, and emits one patch, which can be much cheaper. Effective single-pass approaches need the right context: we present a diagnostic study of retrieval design for single-pass LLM-based bug fixing. We use this diagnostic to evaluate a single-pass approach that leverages static analysis and ranking to retrieve code entities. Finally, we evaluate…",
+  "authors": [
+   "Asma Ben Ali",
+   "Romain Robbes",
+   "Thomas Degueule"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "5365701c9442",
+  "title": "Scalable Binary Attribution via Dual-Shell Optimization and Trajectory Readout",
+  "url": "https://arxiv.org/abs/2612.21602",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T06:46:18+00:00",
+  "summary": "Circuit discovery and targeted model editing both rely on attribution to identify which components to retain, replace, or remove. These interventions are binary, yet many attribution methods optimize continuous masks whose performance can degrade after thresholding. Searching directly over binary masks avoids this mismatch, but a single scalar reward provides little guidance on how to assign credit across millions of components. We introduce \\textbf{Antipode}, a scalable attribution framework that evaluates strictly binary interventions while using dense, per-component gradients to learn a ra…",
+  "authors": [
+   "Zihan Gu",
+   "Jiangcan Jia",
+   "Junchi Zhang",
+   "Lulu Zhao",
+   "Wenbo Su",
+   "Hua Zhang"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "670b7d92eb7b",
+  "title": "SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders",
+  "url": "https://arxiv.org/abs/2612.21562",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T06:16:18+00:00",
+  "summary": "Safety alignment of large language models remains inconsistent across languages: while attack success rates in English stay near zero, the same models can exceed 50% ASR in low-resource languages such as Swahili. Prior approaches mitigate this gap through output-level objectives or multilingual collinearity of hidden states, while recent work studies sparse weight editing and shared safety neurons. We introduce SAEVoting, which makes multilingual safety alignment auditable at the feature level. Built on Sparse Autoencoders (SAEs), SAEVoting decomposes hidden states into interpretable features…",
+  "authors": [
+   "Han Zheng",
+   "Jiaqi Weng",
+   "Xuekun Zhang",
+   "Jialing Tao",
+   "Yitong Yang",
+   "Hui Xue",
+   "Zhixuan Chu"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "02c6ba83b714",
+  "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+  "url": "https://arxiv.org/abs/2612.21288",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T01:09:41+00:00",
+  "summary": "Looped transformers run the same block of layers several times, and pretrained looped models now exist for text (Ouro) and proteins (recAMPLIFY). Sparse autoencoders (SAEs), which split activations into interpretable features, are usually trained separately for each layer and tested by removing a feature at one layer. In a looped model the same layers run at every iteration, which raises two questions: do the iterations need separate SAEs, and does a removed feature stay removed? Comparing Ouro-1.4B and recAMPLIFY-1m with comparable non-looped transformers, we find that the answer to both is…",
+  "authors": [
+   "Anqi Li",
+   "Zhixuan Ge",
+   "Jiarong Qian",
+   "Wei Qiu"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "2bb03f6f95cb",
+  "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+  "url": "https://arxiv.org/abs/2612.21282",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T00:59:46+00:00",
+  "summary": "Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for mechanistic interpretability. Transcoders extend this approach to computation by mapping MLP inputs to MLP outputs, making them attractive for circuit-level analysis. We ask whether a prominent SAE reliability fix, Matryoshka nested-prefix training, transfers to transcoders. In SAEs, Matryoshka training reduces feature absorption by encouraging broad features to appear in early dictionary prefixes. Training Gemma-2-2B MLP transcoders at width 16k under a matched recipe, we f…",
+  "authors": [
+   "Quoc Dat Ngo",
+   "Hung Nguyen"
+  ],
+  "tags": [
+   "circuits",
+   "sae"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
   "id": "01e948f56401",
   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -28,6 +425,320 @@
   "fetched_at": "2026-12-14T15:38:53+00:00"
  },
  {
+  "id": "f2fac813105b",
+  "title": "Tunable Unbound Clouds for Interatomic Potentials",
+  "url": "https://arxiv.org/abs/2612.21153",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T21:03:15+00:00",
+  "summary": "Molecular interactions arise from extended electron distributions, yet point-atom potentials typically model local bonding and long-range interactions separately. We introduce TUCIP (Tunable Unbound Clouds for Interatomic Potentials), a conservative $O(3)$-equivariant potential that learns both from energies and forces alone. Each atom anchors one anisotropic Gaussian cloud and carries $k$ mobile valence clouds whose shared geometry determines local overlap, electrostatic screening, and dispersion. With one mobile cloud per atom, TUCIP achieves state-of-the-art energy and force accuracy acros…",
+  "authors": [
+   "Can Polat",
+   "Mustafa Kurban",
+   "Erchin Serpedin",
+   "Hasan Kurban"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "fc64cc811e4b",
+  "title": "Task Flags or Geometry? Disentangling Input Conditioning, Dimensionality Budgets and Field Provenance in Text Embeddings",
+  "url": "https://arxiv.org/abs/2612.21118",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T20:03:25+00:00",
+  "summary": "Text embedding pipelines rarely pass raw input to an encoder; instead, they add API task flags, inline instructions, truncation, and prepended document titles, mixing model quality with wrapper choices. We separate these factors across two Gemini API encoders (Gemini-001 and Gemini-2), two open encoders (BGE-small and E5-small), and TF-IDF on SciFact, STS-B, Banking77, and 20 Newsgroups. Our API probe shows consecutive releases change behavior without warning: Gemini-001 responds to taskType and title, whereas Gemini-2 accepts both parameters while returning unchanged vectors. Conditioning he…",
+  "authors": [
+   "Mounika Kamsali Veera",
+   "Aditya Mulik"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "4e69575cb473",
+  "title": "Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models",
+  "url": "https://arxiv.org/abs/2612.21065",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T18:53:19+00:00",
+  "summary": "A user shows a visual assistant a photo of their object, says where they left it, and asks whether it is in a new photo. The remark is true but out of date, and it does not show which object in the new photo is theirs. People ignore it: in our study they still said \"yes\" to the moved object. Many vision-language models (VLMs) do not. We keep the photos fixed. The remark then makes the model worse at telling the user's moved object from a lookalike in the old spot in 59 of 64 pairs of 16 open VLMs and four datasets, including photos from real homes. Four of six closed models also say \"yes\" to…",
+  "authors": [
+   "Parsa Razmara",
+   "Seyedarmin Azizi",
+   "Sajjad Ghiasvand",
+   "Ardalan Aryashad",
+   "Tina Khezresmaeilzadeh"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "f691c3a9634c",
+  "title": "Automating Combinatorial Optimization Knowledge Transfer with LLMs",
+  "url": "https://arxiv.org/abs/2612.21047",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-13T18:30:36+00:00",
+  "summary": "Developing combinatorial optimization algorithms is time-consuming and labor-intensive. While recent LLM-based methods enable automated algorithm design, they often overlook the transferable knowledge encoded in mature solvers. In this paper, we study Automated Knowledge Transfer (AutoKT), which asks: to what extent can LLMs automate knowledge transfer from a source solver to a target problem? To this end, we formalize the algorithmic knowledge space and transfer process, defining a comprehensive evaluation protocol across three tiers: same-domain, cross-domain, and new-domain transfer. We th…",
+  "authors": [
+   "Ni Zhang",
+   "Yining Ma",
+   "Han Zheng",
+   "Cathy Wu",
+   "Zhiguang Cao"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "faa58b2d2d85",
+  "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+  "url": "https://arxiv.org/abs/2612.21036",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-13T18:21:00+00:00",
+  "summary": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program, including host computation and data transfers. We evaluate fifteen model-agent configurations. Pass rate is the fraction of tasks an agent solves, and speedup coverage is the fraction on which it also exceeds a target speedup. Every task has a passing submis…",
+  "authors": [
+   "Mingzhe Du",
+   "Anh Tuan Luu",
+   "Dong Huang",
+   "See-Kiong Ng"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "4ee2d7a9edcc",
+  "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
+  "url": "https://arxiv.org/abs/2612.20909",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T15:59:04+00:00",
+  "summary": "Generative recommendation (GR) assigns each item a discrete Semantic ID (SID) via vector quantization and autoregressively predicts user preferences. However, existing quantization methods optimize purely pointwise reconstruction objectives, entirely ignoring the pairwise relational topology between items that is fundamental to recommendation quality. We propose TopoSID, a topological pairwise alignment framework for SID construction that explicitly injects inter-item relational structure into the discrete token space. TopoSID constructs an interaction graph and an attribute graph to capture…",
+  "authors": [
+   "Sirui Chen",
+   "Yi Xu",
+   "Hao Deng",
+   "Yuan Gao",
+   "Yu Zhang",
+   "Xiaoyi Zeng",
+   "Jinxin Hu",
+   "Can Wang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "1538376358f6",
+  "title": "Structured Comp-UT: Regression-Aware Compositional Unit Tests and Execution-Gated Verification for Repository-Level Software Engineering",
+  "url": "https://arxiv.org/abs/2612.20535",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-13T08:27:17+00:00",
+  "summary": "Offline execution-guided patch verification supports historical PR auditing, benchmark curation, and preference labeling whenever a reference fix is available, since candidate patches must resolve issues without breaking untouched behavior. Flat multi-call LLM test generators inflate valid-patch false rejections and omit regression invariants; classical minimization halts at branch saturation, AST mutation fails to amortize in container replays, and neural verifiers lack execution grounding. We introduce Structured Comp-UT, pairing Blind Three-Layer Atomic Synthesis (Single, Pair, Reg roles)…",
+  "authors": [
+   "Zizheng Peng"
+  ],
+  "tags": [
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "67f1ce9910cd",
+  "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+  "url": "https://arxiv.org/abs/2612.20489",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-13T06:55:41+00:00",
+  "summary": "Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories. Emerging platforms often lack these histories, yet each application task requires a runnable scaffold, an agent-visible behavioral contract, device-executable tests, and a verified implementation. We call this linked set a task package and its contract the public Spec. Building it is costly because correctness must be exercised through device-level GUI workflows. We present HomeTrans, a cross-ecosystem benchmark-construction protocol that transfers Android source and runtime evidenc…",
+  "authors": [
+   "Zhihao Lin",
+   "Han Hu",
+   "Mingyi Zhou",
+   "Yue Li",
+   "Kui Liu",
+   "Gang Fan",
+   "Li Li"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "6f0126da5886",
+  "title": "One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering",
+  "url": "https://arxiv.org/abs/2612.20485",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T06:52:34+00:00",
+  "summary": "A steering vector is as good as the contrastive prompts it is constructed from, but how those prompts are designed is rarely treated as a choice in its own right. We compare three contrast formats on the same source-target concept pairs: multiple-choice questions (MCQ), which varies a committed answer label; the Hangman format, which varies a list of related words; and Winograd-style contrasts, which we introduce, where the two prompts differ only in one event-structural variable such as the agent or the order of two compared entities. Across three lexical steering tasks (causal attribution,…",
+  "authors": [
+   "Shuhe Wang",
+   "Yulia Otmakhova",
+   "Jey Han Lau",
+   "Eduard Hovy"
+  ],
+  "tags": [
+   "agents",
+   "steering"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "90e0ca46736c",
+  "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+  "url": "https://arxiv.org/abs/2612.20437",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-13T05:15:05+00:00",
+  "summary": "Coding agents have progressed rapidly on GPU-based AI infrastructure, yet their effectiveness on low-resource accelerators such as NPUs remains unclear. Existing benchmarks mostly evaluate isolated kernels or mature GPU repositories, leaving real-world maintenance on these platforms largely unevaluated. Therefore, we introduce InfraMaint, a repository-level benchmark in the Ascend NPU ecosystem comprising 157 verified tasks across nine repositories and four stack layers. Across eight configurations, agents resolve only 29.0\\% of instances on average, with the strongest reaching 34.4\\%. Diagno…",
+  "authors": [
+   "Jiawei Liu",
+   "Can Chen",
+   "Zhuo Li",
+   "Yujie Zheng",
+   "Shenglin Wang",
+   "Jiaqian Wang",
+   "Yucong Huang",
+   "Keyu Chen"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "115ed7abdcc3",
+  "title": "Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars",
+  "url": "https://arxiv.org/abs/2612.20405",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T04:02:04+00:00",
+  "summary": "Weather forecasts are needed for the entry, descent, landing and surface operations of Mars missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars reanalyses have so far been deterministic, and their dust forecasts have not been shown to improve on persistence. Here we develop Mars-ENS, a lightweight ensemble model with 20 million parameters, which is trained on the OpenMARS reanalysis to predict winds and temperature on 35 levels, surface pressure, surface temperature, CO2 ice and the column dust optical depth up to 10 sols ahead. In two Mars y…",
+  "authors": [
+   "Minjong Cheon"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "bdce7456ca96",
+  "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+  "url": "https://arxiv.org/abs/2612.20402",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-13T03:57:53+00:00",
+  "summary": "Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0''. Existing techniques give each component one importance score, measured on one prompt set. Yet on an LLM's real traffic, a different component can matter more. CircuitPERTURB checks a claim on every traffic mix the request logs allow. It certifies the claim, or abstains and names what to log next. With perturbation theory from quantum physics, it predicts how the pairing of clean and corrupted prompts changes a component's importance. At 7 billion parameters, i…",
+  "authors": [
+   "Lang Liu",
+   "Minghui Lu",
+   "Xin Heng"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "9c14d89d1080",
+  "title": "More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs",
+  "url": "https://arxiv.org/abs/2612.20239",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-12T20:45:04+00:00",
+  "summary": "A multimodal large language model (MLLM) can answer a question correctly from an image and then change its answer to the one given in a misleading note. We identify this phenomenon as Visual Overwrite. We then introduce EyeWitness to measure overwrites by pairing image-only and conflict responses for each of 12 models on 1,000 open-ended questions. A misleading note overwrites 15-77% of correct image-only answers across eight open models. When we compare questions that each model answers correctly with both the clear and blurred images, mild blur raises the mean overwrite rate from 41% to 55%…",
+  "authors": [
+   "Pinqiao Wang",
+   "Daiqing Qi",
+   "Wenhao Zhang",
+   "Lehan Yang",
+   "Tianlong Wang",
+   "Yiqing Yang",
+   "Hanzhang Yuan",
+   "Sheng Li"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "db73d17468a4",
+  "title": "SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks",
+  "url": "https://arxiv.org/abs/2612.20146",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-12T17:44:53+00:00",
+  "summary": "Coding agents have become everyday collaborators in software teams, yet they are still evaluated as patch generators: a benchmark hands them a fully specified issue and runs the tests. Real developer sessions tell a different story. Developers ask agents why an incident happened, how a system fits together, or whether a change is safe, and they reveal the details that matter only as the conversation unfolds. In sessions from 23 Microsoft internal product repositories, two thirds of the requests are such Analytical tasks. Because these sessions already record what developers asked for, when ea…",
+  "authors": [
+   "Haomin Qi",
+   "Xingliang Wang",
+   "Siyu Chen",
+   "Xin Zhang",
+   "Yu Kang",
+   "Pengfei Gao",
+   "Qingwei Lin",
+   "Saravan Rajmohan"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "3efa6b4908c4",
+  "title": "An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark",
+  "url": "https://arxiv.org/abs/2612.20103",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-12T16:36:47+00:00",
+  "summary": "The Universal Brain Model (UBM) was pretrained on brain recordings from five modalities. Its utility for electroencephalography (EEG) decoding depends on how well its representations transfer across acquisition systems, task paradigms, and calibration protocols. To our knowledge, this is the first independent systematic evaluation of UBM-Base for EEG decoding. Using EEG-FM-Compass, we evaluated the publicly released checkpoint on 13 datasets spanning nine paradigms. We compared full fine-tuning and linear probing for UBM-Base and REVE-Base on identical partitions and retained the published sc…",
+  "authors": [
+   "Dingkun Liu",
+   "Zhu Chen",
+   "Zelong Yu",
+   "Yuheng Chen",
+   "Qifeng Li",
+   "Yaozhi Wen",
+   "Dongrui Wu"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
   "id": "4ce5b4484228",
   "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
   "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
@@ -43,6 +754,25 @@
   "fetched_at": "2026-12-12T15:36:12+00:00"
  },
  {
+  "id": "6ed50e172d03",
+  "title": "Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models",
+  "url": "https://arxiv.org/abs/2612.19921",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-12T12:40:43+00:00",
+  "summary": "Time-series foundation models (TSFMs) are powerful zero-shot forecasters, yet their internal mechanisms remain poorly understood. Sparse autoencoders (SAEs) are a promising method to decompose the internal activations of a large model into human-interpretable features. Existing SAEs, however, fail to uncover all TSFMs' representations as they reconstruct activations one position at a time, ignoring the temporal structure that a forecaster's internal state is designed to carry. We introduce JEPA-SAE (Joint-Embedding Predictive Sparse Autoencoder), which trains a sparse encoder jointly with a l…",
+  "authors": [
+   "Mohamed Zaouidi",
+   "Amel Bouzeghoub",
+   "Sophie Chabridon"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
   "id": "bdafff65d039",
   "title": "astral-sh/uv 0.13.15",
   "url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
@@ -56,6 +786,47 @@
    "python-tooling"
   ],
   "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "3f02effbbb41",
+  "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+  "url": "https://arxiv.org/abs/2612.19722",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-12T07:17:04+00:00",
+  "summary": "Large language models (LLMs) have made substantial progress in code generation, yet functionally correct programs may still incur considerable runtime and memory overhead. Existing studies primarily examine inefficiencies arising from algorithmic and data-structure choices, leaving API selection underexplored as a distinct performance factor. Moreover, the relative efficiency of functionally equivalent APIs may vary with input characteristics, requiring evaluation under controlled, task-specific workloads. We introduce EffiAPI, an executable benchmark for evaluating API efficiency in LLM-gene…",
+  "authors": [
+   "Weifeng Sun",
+   "Siyao Yu",
+   "Jieke Shi",
+   "Chengyan Ma",
+   "Hongyan Li",
+   "Zhou Yang",
+   "Quanjun Zhang",
+   "Rubing Huang"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "651ac1f144cb",
+  "title": "Are Good First Issues Still Good for OSS Newcomers in the GenAI Era?",
+  "url": "https://arxiv.org/abs/2612.19582",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-12T02:48:03+00:00",
+  "summary": "Good First Issues (GFIs) are widely used in open-source software (OSS) to facilitate newcomer onboarding and sustained participation. However, advancing generative AI (GenAI) capabilities raise questions about whether GFIs still fulfill this role. We conduct a mixed-methods study of 437 GitHub repositories using GFIs in both the Pre-GenAI and GenAI periods, comparing newcomer participation and contribution outcomes and analyzing AI-related discussions on emerging challenges and community responses. Our results reveal a growing gap between participation and contribution outcomes. Despite a 37.…",
+  "authors": [
+   "Shunzi Yang",
+   "Shuoran Dou",
+   "Xin Tan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
  },
  {
   "id": "607797124c65",
@@ -116,6 +887,27 @@
   "fetched_at": "2026-12-12T15:36:12+00:00"
  },
  {
+  "id": "0d39e04ed143",
+  "title": "To Be or Not To Be: Mutually Exclusive Features in Language Models",
+  "url": "https://arxiv.org/abs/2612.19410",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T21:27:04+00:00",
+  "summary": "Sparse autoencoders have become a widespread tool for discovering interpretable and causally relevant features in language models. Standard practice treats these features in isolation, leaving the structure of their relationships unexplored. We study these relationships through feature co-activation graphs, focusing on a particular suppressive relationship that we call mutual exclusivity: features that occur in similar contexts but not together. Across a wide range of models varying in size, we consistently find that mutually exclusive (ME) features form interpretable groups whose members rep…",
+  "authors": [
+   "Cameron McNamee",
+   "Hadas Orgad",
+   "Gaia Grosso",
+   "Naomi Saphra",
+   "Demba Ba"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
   "id": "176d910dd271",
   "title": "datasette-graphql 3.2a0",
   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
@@ -130,6 +922,22 @@
    "testing"
   ],
   "fetched_at": "2026-12-12T15:36:12+00:00"
+ },
+ {
+  "id": "5d93f603ea5a",
+  "title": "PurCA: a physics-based generative model for cardiac digital twins",
+  "url": "https://arxiv.org/abs/2612.19380",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-11T20:56:49+00:00",
+  "summary": "Cardiac digital twins promise to transform cardiovascular care, but their widespread adoption is limited by the need for advanced imaging and computationally intensive patient-specific calibration. Here we present PurCA, a physics-based generative model for accurate, scalable and genuinely multimodal cardiac digital twins. Using more than three million curated, high-fidelity ventricular simulations, PurCA embeds a mechanistic model within a variational autoencoder, learning a joint distribution of cardiac anatomy and electrophysiology from more than half a million clinical ECGs. PurCA generat…",
+  "authors": [
+   "Francisco Sahli Costabal",
+   "Simone Pezzuto"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-15T20:19:44+00:00"
  },
  {
   "id": "53ea7966c36b",
