@@ -1,5 +1,305 @@
 [
  {
+  "id": "cd7a2fae1932",
+  "title": "jbloomAus/SAELens v6.57.2",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.57.2",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-17T01:41:26+00:00",
+  "summary": "# v6.57.2 (2026-12-17) ## Chore * chore: Add Claude Code review workflow for pull requests (#850) ([`d5bd859`](https://github.com/decoderesearch/SAELens/commit/d5bd85999c5876e7e68812b1258ef5085e6fd34f)) ## Fix * fix: keep SAE dtype and device in sync after half(), cuda() and other Module casts (#848) ([`fa8e83d`](https://github.com/decoderesearch/SAELens/commit/fa8e83da60aaa8177fc26e7f557dad42567b8675)) * fix: accept alias names for SAE hook points on SAETransformerBridge (#845) ([`c407b2e`](https://github.com/decoderesearch/SAELens/commit/c407b2ed492244d4aeb942d096189db703761472)) * fix: ful…",
+  "authors": [],
+  "tags": [
+   "claude-code",
+   "sae"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "89b84e528391",
+  "title": "Datasette Enrichments (Datasette Advent Day 16)",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-16T23:54:15+00:00",
+  "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "c4b45c593dc2",
+  "title": "anthropics/claude-code v2.1.351",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-16T23:15:14+00:00",
+  "summary": "## What's changed - Bug fixes and reliability improvements",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "bdb9f3aa8db7",
+  "title": "xkcd 3338: Internet Friends",
+  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-16T22:17:40+00:00",
+  "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "359207c140d4",
+  "title": "astral-sh/uv 0.13.17",
+  "url": "https://github.com/astral-sh/uv/releases/tag/0.13.17",
+  "source": "astral-sh/uv",
+  "source_type": "release",
+  "track": "engineering",
+  "published": "2026-12-16T21:39:26+00:00",
+  "summary": "## Release Notes Released on 2026-12-16. ### Enhancements - Allow selection of bundled TLS roots, system TLS roots, or both with `--tls-ca-store` ([astral-sh/uv#23895](https://github.com/astral-sh/uv/pull/23895)) - Follow PEP 832 `.venv` redirect files, including when creating environments with `uv venv`, without enabling a preview feature ([astral-sh/uv#23813](https://github.com/astral-sh/uv/pull/23813), [astral-sh/uv#23814](https://github.com/astral-sh/uv/pull/23814)) - Show shell setup commands as hints when installed Python or tool executables are missing from `PATH` ([astral-sh/uv#23913]…",
+  "authors": [],
+  "tags": [
+   "python-tooling"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "e8c08f622510",
+  "title": "anthropics/claude-code v2.1.350",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-16T19:45:09+00:00",
+  "summary": "## What's changed - Bug fixes and reliability improvements",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "217ac3a9f5d8",
+  "title": "anthropics/claude-code v2.1.349",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-16T18:15:07+00:00",
+  "summary": "## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues - Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin` - Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call - Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "33e293e30a6f",
+  "title": "Generative Artificial Intelligence",
+  "url": "https://arxiv.org/abs/2612.26960",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-16T16:59:45+00:00",
+  "summary": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer ar…",
+  "authors": [
+   "Raphaël Millière",
+   "Cameron Buckner"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "68cbac45aa75",
+  "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+  "url": "https://arxiv.org/abs/2612.26905",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T16:30:46+00:00",
+  "summary": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-specialization that misses optimizations. We introduce ACES, the first agent system to address this problem through an assumptions as specification paradigm that states user-permitted assumptions explicitly as part of a specialization contract. To support this paradigm, we design an abstract relational assum…",
+  "authors": [
+   "Chenyang Zhang",
+   "Baotong Lu",
+   "Ruize Tang",
+   "Tianzheng Wang",
+   "Chen Xu",
+   "Qi Chen",
+   "Jing Liu"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "ee079d5a6ca3",
+  "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
+  "url": "https://arxiv.org/abs/2612.26833",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T15:49:08+00:00",
+  "summary": "Coding agents increasingly use skill libraries for debugging, testing, and verification, but choosing or developing an effective library remains difficult. Popularity and published benchmark results do not establish whether a library will benefit a team's coding agents, while comprehensive evaluations require substantial effort. We propose a three-condition diagnostic approach for identifying potential limitations before broader evaluation. Routing examines whether relevant skills reach the agent, adherence examines whether the agent follows the prescribed workflow, and scope examines whether…",
+  "authors": [
+   "Kishanthan Thangarajah",
+   "Boyuan Chen",
+   "Ahmed E. Hassan"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "6f1ad50aa411",
+  "title": "Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations",
+  "url": "https://arxiv.org/abs/2612.26814",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T15:37:50+00:00",
+  "summary": "Coding agents increasingly work on software engineering (SWE) tasks where requirements emerge through conversations with users. Yet most training data provide complete requirements upfront, offering few examples of when to ask for clarification. Existing interactive benchmarks expose this gap but the approach cannot scale for training. We present Ask2Solve, a pipeline that automatically converts SWE tasks into verified multi-turn conversations by moving the original requirement to a simulated user while preserving the original verification tests. We used the pipeline to generate 9,006 verifie…",
+  "authors": [
+   "Kishanthan Thangarajah",
+   "Boyuan Chen",
+   "Ahmed E. Hassan"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "fe86540fc9b1",
+  "title": "Building Better WebAssembly Decompilers with Large Language Models",
+  "url": "https://arxiv.org/abs/2612.26703",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T14:49:15+00:00",
+  "summary": "WebAssembly is becoming widely used beyond the browser, but the tools available to decompile and understand it, and therefore to recognize malicious or vulnerable modules, remain far less mature than those for native code. Recent work has explored the use of Large Language Models (LLMs) for decompilation tasks, as they can infer information such as variable names and types from context, yet they are also prone to hallucinations. In this work, we study how LLMs can contribute to WebAssembly decompilation by employing them in different stages of our pipeline. First, we use a coding agent to ext…",
+  "authors": [
+   "Emmanuele Massidda",
+   "Davide Balzarotti",
+   "Giorgio Giacinto"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "c68cc012a225",
+  "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+  "url": "https://arxiv.org/abs/2612.26678",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T14:40:02+00:00",
+  "summary": "Scientific research rests on software, and coding agents are beginning to write it. Existing benchmarks test isolated functions, scripts, or patches, or they ask for whole programs and check only that the code builds, runs, and matches its interface. For scientific software this is not enough, because a program can run and still return plausible but wrong scientific values. We introduce SciProgramBench, in which an agent rebuilds one of 25 real scientific products from six domains, each a command-line tool, a Python library, or a desktop GUI application. Each run starts from an empty reposito…",
+  "authors": [
+   "Yuyang Wu",
+   "Qiyao Xue",
+   "Zhaoyang Chu",
+   "Yueqi Song",
+   "Yue Huang",
+   "Xujian Wang",
+   "Weichen Liu",
+   "Guanxing Lu"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "a32c5f903777",
+  "title": "Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications",
+  "url": "https://arxiv.org/abs/2612.26414",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-16T11:44:57+00:00",
+  "summary": "Reusing verification artifacts requires identifying structural and semantic similarities across programs and their specifications. In this paper, we focus on graph construction as a foundational step toward this goal. We present a pipeline that converts imperative programs and their annotations into typed, attributed graphs. Our experiments cover dataset including C with ACSL annotations. The pipeline integrates abstract syntax tree parsing with semantic embeddings derived from SentenceTransformer model. This enables the generation of graph representations that capture both structural relatio…",
+  "authors": [
+   "Arshad Beg"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "9919736efcdd",
+  "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2612.26329",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T10:43:35+00:00",
+  "summary": "Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few positive examples. We introduce State-Guided Trajectory Intervention and Repair (STIR). Structured execution evidence supports teacher diagnosis, checked sandbox reentry, and student-generated correction. Its text interface supports black-box and white-box teachers without their logits or gradients. The sparse-only variant (\\STIRs{}) replaces failed slots in sparse-success groups. STIR also adds…",
+  "authors": [
+   "Anxin Tian",
+   "Xing Li",
+   "Yiming Li",
+   "Jiannan Wu",
+   "Ruiyuan Gao",
+   "Lewei Yao",
+   "Lanqing Hong",
+   "Weizhe Lin"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "7a6dc4bfb199",
+  "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+  "url": "https://arxiv.org/abs/2612.26127",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T08:22:30+00:00",
+  "summary": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make the tests pass\", \"resolve issue #N\"); five of six more models show the same step, though on Haiku it is clear in only one of three repositories. On 36 real open-source repositories under a productio…",
+  "authors": [
+   "Yang Gao",
+   "Wei Li"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
+  "id": "d81fd352f3e9",
+  "title": "Direction-Stratified Distillation: Directional Supervision and Gradient Concentration in On-Policy Distillation",
+  "url": "https://arxiv.org/abs/2612.26111",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-16T08:07:30+00:00",
+  "summary": "On-policy distillation (OPD) provides dense token-level teacher feedback on student-generated responses. Since the utility of this supervision varies across tokens, recent work has moved beyond full-token updates toward selectively supervising informative positions. However, effectively selecting these positions remains an open question. We observe that selection strategies based primarily on global ranking by absolute correction magnitude suffer from an inherent directional imbalance. Owing to the asymmetric distribution of teacher--student log-probability differences, global ranking disprop…",
+  "authors": [
+   "Jian Xiong",
+   "Jingbo Zhou",
+   "Lemao Liu",
+   "Dejing Dou",
+   "Hua Wu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
   "id": "6e4372168270",
   "title": "astral-sh/uv 0.13.16",
   "url": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
@@ -75,6 +375,22 @@
   "fetched_at": "2026-12-16T12:23:23+00:00"
  },
  {
+  "id": "95a57379a1e8",
+  "title": "LockStep: Detecting Low-Rate Backdoor Poisoning in Code Models from Training Dynamics",
+  "url": "https://arxiv.org/abs/2612.25530",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-15T21:44:31+00:00",
+  "summary": "Recent evidence suggests that backdoors can be implanted with surprisingly few poisoned samples. This creates an asymmetry: while implanting a backdoor may require only a handful of poisoned samples, identifying those samples hidden among a massive training corpus becomes increasingly difficult. For neural code models, this challenge is particularly acute because existing defenses are typically designed and evaluated at poisoning rates of 1% or higher, where poisoned samples are much easier to distinguish from clean data. In this paper, we propose LockStep, a backdoor defense technique for ne…",
+  "authors": [
+   "Xiang Lan",
+   "Bowen Xu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
   "id": "31c5a99a1a50",
   "title": "anthropics/claude-code v2.1.348",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
@@ -119,6 +435,24 @@
    "agents"
   ],
   "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "c6d0560ab568",
+  "title": "Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks",
+  "url": "https://arxiv.org/abs/2612.25276",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-15T14:16:38+00:00",
+  "summary": "A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by deterministic checks on a final state, a checker that examines too little of that state turns some wrong outcomes into reported successes, and those hide among the passes. We report an audit of one such grader on an 800-scenario benchmark for non-linear video editing, conducted during benchmark development after the evaluation runs had been collected. The audit modifies stored reference trajectories in five ways and asks whether the grader still passes them; a modification…",
+  "authors": [
+   "Junha Jang"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
  },
  {
   "id": "0ba2163cd330",
@@ -171,6 +505,25 @@
   "fetched_at": "2026-12-16T12:23:23+00:00"
  },
  {
+  "id": "ee26f58ae398",
+  "title": "Soft Skills in the AI-Driven Software development and design",
+  "url": "https://arxiv.org/abs/2612.25273",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-15T11:14:30+00:00",
+  "summary": "As generative artificial intelligence (GenAI) and autonomous coding agents make syntax production abundant, software organizations must reconsider what separates effective engineers from interchangeable tool operators. We advance an evidence-backed position that soft skills are substantially more critical in the AI age than before, and we analyze which of ten core competencies are appreciating fastest and why. Following the Synthetic Knowledge Synthesis (SKS) methodology, we examine 1,425 Scopus records (1983-2027; relative recall RI = 0.95 against 100 seed papers), combining VOSviewer mappin…",
+  "authors": [
+   "Peter Kokol",
+   "Bojan Žlahtič",
+   "Marko Kokol"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
+ },
+ {
   "id": "f8831f445b9f",
   "title": "From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red",
   "url": "https://arxiv.org/abs/2612.24160",
@@ -185,6 +538,23 @@
   ],
   "tags": [],
   "fetched_at": "2026-12-16T12:23:23+00:00"
+ },
+ {
+  "id": "a03bf16419a2",
+  "title": "Legate: Trust-Boundary Conformance Testing for AI-Integrated Software",
+  "url": "https://arxiv.org/abs/2612.25269",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-15T08:16:51+00:00",
+  "summary": "AI is being integrated into high-stakes, citizen-facing software faster than it can be assured, and the governments regulating it write policy they can neither implement nor verify at scale. We present Legate, an expert-driven, report-only harness that assesses an AI-integrated system -- from a single model call to an autonomous agent -- by reconstructing it as a trust-boundary graph and certifying that graph against policy. Legate has five layers. It identifies the security boundaries where untrusted content or privileged authority crosses into the system; compiles them into a directed trust…",
+  "authors": [
+   "Debjyoti Paul"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
  },
  {
   "id": "71dad22d7a49",
@@ -211,6 +581,23 @@
    "testing"
   ],
   "fetched_at": "2026-12-16T12:23:23+00:00"
+ },
+ {
+  "id": "91f41a70e366",
+  "title": "Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and the Token Cost of Polling Instead",
+  "url": "https://arxiv.org/abs/2612.25264",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-15T00:22:33+00:00",
+  "summary": "A language-model agent run by a command-line harness exists only while the harness invokes it: between turns there is no process, no socket and no event loop to deliver a message to. Coordinating several such agents on one machine is usually handed to a queue, a broker or an inter-agent protocol, which deliver to a running consumer. The missing primitive is a wakeup, and we give one: a blocking receive in a child process. The agent parks a small C program on a shared log; the program sleeps on an inotify watch, costs nothing while it waits, and exits when a message for its seat arrives, which…",
+  "authors": [
+   "Vasili Gavrilov"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
  },
  {
   "id": "028845f08757",
@@ -247,6 +634,27 @@
    "testing"
   ],
   "fetched_at": "2026-12-16T12:23:23+00:00"
+ },
+ {
+  "id": "e4cad367d54e",
+  "title": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
+  "url": "https://arxiv.org/abs/2612.25262",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-14T21:27:44+00:00",
+  "summary": "Spike sorting assigns each spike to the neuron that fired it without knowing the number of neurons K, yet learned spike representations are developed and evaluated with K given. This misses what sorting needs, because decodable is not clusterable: with K unknown, clustering recovers a neuron only if its spikes form one dense region separated from its neighbours by a low-density gap. Holding the encoder, views, data and training schedule fixed, four self-supervised objectives differ by less than two points in linear-probe accuracy yet seventeen-fold in the number of correctly sorted neurons. W…",
+  "authors": [
+   "Zihan Jin",
+   "Dongze Ye",
+   "Shawn Li",
+   "Yue Zhao",
+   "Dong Song"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
  },
  {
   "id": "cdc4b529722d",
@@ -771,6 +1179,32 @@
   ],
   "tags": [],
   "fetched_at": "2026-12-15T20:19:44+00:00"
+ },
+ {
+  "id": "4476aa3c0c1e",
+  "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+  "url": "https://arxiv.org/abs/2612.25624",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-13T15:24:11+00:00",
+  "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenan…",
+  "authors": [
+   "Qiliang Liang",
+   "Jianyong Xia",
+   "Kewen Zhu",
+   "Zhihao Li",
+   "Zhong Liang",
+   "Zongchao Chen",
+   "Ran Le",
+   "Yang Song"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-17T07:18:08+00:00"
  },
  {
   "id": "1538376358f6",
