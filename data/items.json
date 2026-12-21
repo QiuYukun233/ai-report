@@ -84,6 +84,138 @@
   "fetched_at": "2026-12-19T06:11:22+00:00"
  },
  {
+  "id": "f83a2c14287c",
+  "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+  "url": "https://arxiv.org/abs/2612.31107",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-18T16:32:27+00:00",
+  "summary": "Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen sparse autoencoder as an edit-specific coordinate system for LoRA optimization. Normalized edit-loss gradients select the smallest bounded latent set covering a target attribution mass; only the edit gradient is routed through this fixed set, while preservation gradients use a separate unmasked pass. On CounterFact, the method retains comparable success to vanilla…",
+  "authors": [
+   "Rifat Rafiuddin",
+   "Faria Zarin Subah"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "b77903bdd04e",
+  "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+  "url": "https://arxiv.org/abs/2612.30946",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-18T15:12:33+00:00",
+  "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the…",
+  "authors": [
+   "Danial Namazifard",
+   "Peter Schneider-Kamp",
+   "Lukas Galke Poech"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "34cccc1a5daf",
+  "title": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
+  "url": "https://arxiv.org/abs/2612.30813",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-18T14:03:46+00:00",
+  "summary": "Vision-language models (VLMs) can generate executable webpages from UI screenshots, yet correcting their remaining visual discrepancies remains challenging. Existing full-page refinement treats each correction as another page-generation step, leaving the correspondence between a local visual error and its responsible code implicit and potentially disturbing already-correct regions. We instead formulate UI refinement as local visual code editing, where each action pairs a grounded DOM component with an executable code update whose effect is evaluated after full-page rendering. Based on this fo…",
+  "authors": [
+   "Guanzhong He",
+   "Yunjia Qi",
+   "Zhen Yang",
+   "Bin Xu",
+   "Lei Hou",
+   "Juanzi Li"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "c18c9c47097c",
+  "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+  "url": "https://arxiv.org/abs/2612.30697",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-18T13:15:51+00:00",
+  "summary": "Repository instruction files such as AGENTS.md tell coding agents how to work, but checking whether an agent followed them means judging every rule of every run. We ask whether compliance with one planted, automatically checkable instruction can serve as a proxy for compliance with the rest. We introduce harness canaries, planted instructions that can be checked automatically, and evaluate one in 311 completed GPT-4.1 mini runs on 42 tasks, examining seven checkable obligations and three rules that need judgment. Canary failure coincided most strongly with omitted commits (85% vs. 39%), with…",
+  "authors": [
+   "Christoph Treude"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "99e23c25c667",
+  "title": "A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning",
+  "url": "https://arxiv.org/abs/2612.30664",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-18T12:54:11+00:00",
+  "summary": "Federated Learning (FL) enables collaborative model training without exposing private data, but remains vulnerable to backdoor attacks, where malicious clients inject backdoor updates into the global model. Detecting such attacks is challenging due to the noisy and heterogeneous nature of benign updates obscuring backdoor patterns. To this end, we propose Peeler, a lightweight backdoor defense framework that accurately identifies backdoor by dynamically isolating normal model weights orthogonal to malicious ones within client-submitted updates. Peeler employs circuit discovery to prune subnet…",
+  "authors": [
+   "Zihan Ma",
+   "Guangchi Liu",
+   "Xiangyu Xu",
+   "Shaofeng Li",
+   "Zhen Ling",
+   "Junzhou Luo"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "9bb180dbdf13",
+  "title": "Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation",
+  "url": "https://arxiv.org/abs/2612.30539",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-18T11:25:44+00:00",
+  "summary": "We report a case study of porting a real-world computational fluid dynamics (CFD) code with approximately 110,000 lines of Fortran to C++ using a self-hosted large language model (LLM). This work investigates two aspects of LLM-based code porting. First, we examine whether a self-hosted LLM combined with a general-purpose coding agent can handle production-scale code porting. Second, we explore a ``vibe coding''-like approach in which humans provide only instructions without directly writing, editing, or reviewing any code, including test scripts, during the porting process. We used a self-ho…",
+  "authors": [
+   "Kengo Suzuki",
+   "Takeshi Iwashita",
+   "Kenya Kitada",
+   "Ryoichi Kurose"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "3aa16a0bb53b",
+  "title": "Managing Per-Thread State in C++ Across Threading APIs and Implementations: An Experimental Study and Guidelines",
+  "url": "https://arxiv.org/abs/2612.30482",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-18T10:42:35+00:00",
+  "summary": "Libraries used by multithreaded programs often keep per-thread state in threads created by the program. Whether such state is managed correctly depends on the mechanism for thread-local data, the threading API and its implementation, the form of the library, and how threads are reused and ended. We study this configuration space experimentally for C++ on Linux, with OpenMP in three implementations, C++ threads, POSIX threads, and oneTBB. Based on the findings, we derive guidelines for developers of libraries and programs on managing per-thread state both correctly and efficiently. Their purpo…",
+  "authors": [
+   "Daniel Langr"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
   "id": "d9b1f9b0879d",
   "title": "Quoting Hang Xu",
   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
@@ -166,6 +298,40 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-18T06:34:48+00:00"
+ },
+ {
+  "id": "51b475906c4e",
+  "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+  "url": "https://arxiv.org/abs/2612.29747",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-17T22:29:33+00:00",
+  "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and targ…",
+  "authors": [
+   "Subrahmanyam Arunachalam",
+   "Karthik Ragunath Ananda Kumar"
+  ],
+  "tags": [
+   "steering"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
+ },
+ {
+  "id": "92f9ddc7c0f2",
+  "title": "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases",
+  "url": "https://arxiv.org/abs/2612.29676",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-17T21:12:59+00:00",
+  "summary": "Developers are increasingly relying on large language models (LLMs) to generate code. Existing research indicates that LLMs are prone to hallucinating nonexistent package names. This creates a potential supply chain attack: attackers can register these names on public package registries (such as PyPI) and hijack code generated by an LLM. Although model providers frequently release model updates, it remains unclear whether newer releases produce fewer such package hallucinations than older ones. In this paper, we investigate package hallucination across different model releases through a two-p…",
+  "authors": [
+   "Ruining Yang",
+   "Nick Nikiforakis"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
  },
  {
   "id": "5c17a19d319a",
@@ -885,6 +1051,30 @@
    "evals"
   ],
   "fetched_at": "2026-12-18T06:34:48+00:00"
+ },
+ {
+  "id": "534a23e7486c",
+  "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+  "url": "https://arxiv.org/abs/2612.29452",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-16T20:00:14+00:00",
+  "summary": "Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed mo…",
+  "authors": [
+   "Mingyu Jin",
+   "Haoming Wang",
+   "Jie Cai",
+   "Woody Gan",
+   "Hui Shen",
+   "Jie Fu",
+   "Xi Ye",
+   "Mengnan Du"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-21T07:15:51+00:00"
  },
  {
   "id": "e8c08f622510",
