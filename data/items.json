@@ -1,5 +1,489 @@
 [
  {
+  "id": "8ba8f513f5fb",
+  "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+  "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-23T03:38:42+00:00",
+  "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update : Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, bu…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "521a7ef8dcb3",
+  "title": "anthropics/claude-code v2.1.357",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-23T03:05:04+00:00",
+  "summary": "## What's changed - Bug fixes and reliability improvements",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "9042b64b622f",
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+  "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-23T00:45:09+00:00",
+  "summary": "Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our concl…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "c68a595181fc",
+  "title": "datasette-export-database 0.3a3",
+  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-22T23:57:20+00:00",
+  "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "113e52f7f09e",
+  "title": "llm-anthropic 0.32",
+  "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-22T23:53:09+00:00",
+  "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "87738fef5c8e",
+  "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+  "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+  "source": "Alignment Forum",
+  "source_type": "blog",
+  "track": "interp",
+  "published": "2026-12-22T23:39:44+00:00",
+  "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details )…",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "e5cc8b6064cb",
+  "title": "jbloomAus/SAELens v6.59.1",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.59.1",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-22T22:05:18+00:00",
+  "summary": "# v6.59.1 (2026-12-22) ## Build * build: write the sdist in pax tar format by bumping uv_build to 0.14 (#863) ([`e8d0e57`](https://github.com/decoderesearch/SAELens/commit/e8d0e576cae52b1d84f031432b676af7111170a6)) ## Fix * fix: scale BeFOND activations by decoder norm, with a unit-norm W_dec (#864) ([`abca859`](https://github.com/decoderesearch/SAELens/commit/abca8596b254529b1f0dd81048b8555b15f01e51))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "4db696f3ee08",
+  "title": "jbloomAus/SAELens v6.59.0",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.59.0",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-22T21:49:31+00:00",
+  "summary": "# v6.59.0 (2026-12-22) ## Feature * feat: add inference support for BeFOND SAEs (#839) ([`69c47eb`](https://github.com/decoderesearch/SAELens/commit/69c47ebd96f3f77111f883999693c51aa1f92db7))",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "371924ce5618",
+  "title": "jbloomAus/SAELens v6.58.1",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.58.1",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-22T21:38:38+00:00",
+  "summary": "# v6.58.1 (2026-12-22) ## Fix * fix: restart iterable_sequences in ActivationsStore reset_input_dataset and shuffle_input_dataset (#853) ([`326fb78`](https://github.com/decoderesearch/SAELens/commit/326fb78977861c90c732e138cb45c4d4f02c8b92)) * fix: make loaded SAE weights contiguous (#862) ([`eb0a5ae`](https://github.com/decoderesearch/SAELens/commit/eb0a5ae0a2bdf3e26bc976360410bed72b221c31)) * fix: treat an alias and its resolved name as the same hook in SAETransformerBridge (#859) ([`0297268`](https://github.com/decoderesearch/SAELens/commit/0297268bc238764579a55ff0ccbb99db2988352c))",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "e460cab431f1",
+  "title": "jbloomAus/SAELens v6.58.0",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.58.0",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-22T21:04:51+00:00",
+  "summary": "# v6.58.0 (2026-12-22) ## Feature * feat: add TopK transcoder and TopK skip transcoder (#854) ([`38a8582`](https://github.com/decoderesearch/SAELens/commit/38a85824f2f32055cc0e5b937094786ab0765365)) ## Fix * fix: write non-finite eval metrics as null instead of -1 (#857) ([`e9dc5ec`](https://github.com/decoderesearch/SAELens/commit/e9dc5ecbe6b00c0d7646081cdea8bdb3ddafe717)) * fix(evals): temporarily disable SAE _use_error_term during evaluation (#852) ([`727f0fc`](https://github.com/decoderesearch/SAELens/commit/727f0fcb09e90704e7e65854a5973a509a70256d)) * fix: subtract b_dec when loading spa…",
+  "authors": [],
+  "tags": [
+   "evals",
+   "sae"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "03b79a39b78e",
+  "title": "jbloomAus/SAELens v6.57.4",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.57.4",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-22T20:34:26+00:00",
+  "summary": "# v6.57.4 (2026-12-22) ## Fix * fix: read Gemma Scope 2 transcoder input after the pre-MLP norm (#860) ([`54c5005`](https://github.com/decoderesearch/SAELens/commit/54c500581debc0431b1b5339972d89853cf638e8)) * fix: accept unbatched 1D inputs in MatchingPursuit SAEs (#858) ([`bba7a24`](https://github.com/decoderesearch/SAELens/commit/bba7a24fb21b68b4069eba0120bec14a9825a56e)) ## Test * test: memoize HF hub metadata calls per test worker to stay under HF's rate limit (#851) ([`bd7856a`](https://github.com/decoderesearch/SAELens/commit/bd7856ab7a116b706f06e5a5a5a7cd1376bbc9d7))",
+  "authors": [],
+  "tags": [
+   "sae",
+   "testing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "48726dc5ac03",
+  "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+  "url": "https://arxiv.org/abs/2612.37731",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T18:56:53+00:00",
+  "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy…",
+  "authors": [
+   "Zhiyang Chen",
+   "Fan Long",
+   "Zhendong Su"
+  ],
+  "tags": [
+   "agents",
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "7d1b345beea8",
+  "title": "anthropics/claude-code v2.1.356",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-22T18:45:18+00:00",
+  "summary": "## What's changed - Bug fixes and reliability improvements",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "fd5f2c7ab38b",
+  "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+  "url": "https://arxiv.org/abs/2612.37651",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T18:21:19+00:00",
+  "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develo…",
+  "authors": [
+   "Yifeng Ding",
+   "Zhe Wang",
+   "Haoyu Zhai",
+   "Xinzhuo Li",
+   "Xiaona Zhou",
+   "Ismini Lourentzou",
+   "Lingming Zhang",
+   "Gang Wang"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "7ff429d6b043",
+  "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+  "url": "https://arxiv.org/abs/2612.37611",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T18:06:18+00:00",
+  "summary": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original specif…",
+  "authors": [
+   "Yuanyi Wang",
+   "Xuhuan Li",
+   "Pengkai Wang",
+   "Yifan Yang",
+   "Botao Yang",
+   "Xijun Xiang",
+   "Congkai Xie",
+   "Fangwei Zuo"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "7e489db53112",
+  "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+  "url": "https://arxiv.org/abs/2612.37607",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T18:01:23+00:00",
+  "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring…",
+  "authors": [
+   "Hung-Chun Lin",
+   "Ching-Lun Tai",
+   "Cheng-Yeh Chen",
+   "Yuan-Hsiang Lu",
+   "Raghupathy Sivakumar"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "e178cb99ead9",
+  "title": "Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding",
+  "url": "https://arxiv.org/abs/2612.37424",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T16:31:21+00:00",
+  "summary": "CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities. Yet, LLM-generated code may contain security weaknesses that require close scrutiny by software developers who often lack the expertise, motivation, or awareness to address them. OBJECTIVES: This work explores the use of \\textit{digital nudges} to guide developers' security behavior when interacting with LLM coding assistants. METHODS: We conducted a controlled between-subjects experiment with 97 software practitioners to compar…",
+  "authors": [
+   "Nicolás E. Díaz Ferreyra",
+   "Fatemeh Fard",
+   "Mohamed Gamal",
+   "Joy Umejiego",
+   "Riccardo Scandariato"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "e6bc9b3e1ab6",
+  "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+  "url": "https://arxiv.org/abs/2612.37326",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T15:42:24+00:00",
+  "summary": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multila…",
+  "authors": [
+   "Hongjian Zhou",
+   "Sean Wu",
+   "Jinge Wu",
+   "Jaewon Lee",
+   "Junchi Yu",
+   "Fenglin Liu",
+   "Lei Clifton",
+   "David A. Clifton"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "b009ce8530fc",
+  "title": "Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion",
+  "url": "https://arxiv.org/abs/2612.37154",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T14:23:53+00:00",
+  "summary": "Pretrained EEG foundation models (FMs) emit high-dimensional, multi-token features (d in [192, 107,008]), yet cross-session few-shot adaptation exposes three failures: unfloored covariance priors collapse on ill-conditioned spectra, global token averaging erases electrode topography, and fixed-penalty linear probes miscalibrate under session shift while dense covariance heads need 1-87 GB RAM. We resolve these for frozen embeddings and small budgets without backpropagation. First, under isotropic zero-mean NIW priors, full d-dim Bayesian LDA (kappa_0 tuning, Student-t scoring, incremental upd…",
+  "authors": [
+   "Sergey Musienko"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "8f11b92f91d1",
+  "title": "When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs",
+  "url": "https://arxiv.org/abs/2612.36839",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T11:37:25+00:00",
+  "summary": "Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially sh…",
+  "authors": [
+   "Roie Kazoom",
+   "George Leifman",
+   "Genady Beryozkin"
+  ],
+  "tags": [
+   "steering"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "6f92062f964c",
+  "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+  "url": "https://arxiv.org/abs/2612.36745",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T10:38:39+00:00",
+  "summary": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a result, many SAE features are not monosemantic in a strict sense: a single feature often responds to…",
+  "authors": [
+   "Yunhang Yao",
+   "Shijie Ren",
+   "Haoyang Zhou",
+   "Xiting Wang",
+   "Zongwei Wang",
+   "Jialing Tao",
+   "Jiaqi Weng"
+  ],
+  "tags": [
+   "sae",
+   "superposition"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "9b0d4331c5e2",
+  "title": "Detecting Secret Agents",
+  "url": "https://arxiv.org/abs/2612.36715",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T10:26:12+00:00",
+  "summary": "In late 2025, coding agents evolved from experimental tools to mainstream practice, enabling autonomous tasks like bug fixes, feature development, and codebase ports. Their adoption, estimated at 32 to 38% in GitHub projects by mid-2026, marks a paradigm shift in software engineering. However, their activity is often partially observable, with some agents (\"secret agents\") leaving no explicit traces, complicating Mining Software Repositories (MSR) studies and project policy enforcement. This work presents the first approach to detect such covert agent activity using lightweight repository met…",
+  "authors": [
+   "Romain Robbes",
+   "Théo Matricon",
+   "Thomas Degueule",
+   "Andre Hora",
+   "Stefano Zacchiroli",
+   "François Charoy"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "c51b0057d606",
+  "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+  "url": "https://arxiv.org/abs/2612.36559",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T08:48:02+00:00",
+  "summary": "Large language models (LLMs) have demonstrated remarkable progress in various domains, but their increasing capabilities have also introduced various safety concerns. One such concern is verbatim memorization, which can lead to serious risks of privacy and copyright problems. Although previous studies have investigated the mechanisms underlying verbatim memorization and proposed corresponding mitigation strategies, methodological limitations have led prior studies to focus primarily on attention-related components, which in turn has motivated mitigation strategies that can induce excessive re…",
+  "authors": [
+   "Zeyu Zhang",
+   "Yutong Ke",
+   "Yansu Wang",
+   "Weiwei Liu",
+   "Kaizhu Huang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "e60c6b233496",
+  "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+  "url": "https://arxiv.org/abs/2612.36505",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T08:05:40+00:00",
+  "summary": "Formal verification serves as a correctness oracle in many LLM-assisted code generation pipelines. However, its guarantees are only as reliable as the formal specifications they check against. While LLMs can generate specifications at large scale, the resulting specifications are often redundant, inconsistent, incomplete, and structurally disorganized, shifting the bottleneck from specification generation to specification validation and organization. In this paper, we present SREORG, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory. SREORG t…",
+  "authors": [
+   "Yuxi Ling",
+   "Yufan Cai",
+   "Yuwei Liu",
+   "Xinyi Wan",
+   "Lin Huang",
+   "Minghua Wang",
+   "Naipeng Dong",
+   "Jin Song Dong"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "ec79475c5c64",
+  "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse",
+  "url": "https://arxiv.org/abs/2612.36379",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T06:26:39+00:00",
+  "summary": "Preserving language-specific preferences is challenging under language-imbalanced training, especially when preferences conflict across languages. We study this interaction using a controlled preference dataset derived from global opinion data, varying language imbalance and cross-language preference conflict. Across four multilingual LLMs, we compare supervised fine-tuning (SFT) and direct preference optimization (DPO). As imbalance increases, SFT largely preserves the input language but loses preference accuracy, whereas DPO increasingly produces English responses to minority-language input…",
+  "authors": [
+   "Binwei Yao",
+   "Zhengguang Zhou",
+   "Rheeya Uppaal",
+   "Junjie Hu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "0669199f5297",
+  "title": "What Do Linear Deception Probes Actually~Detect?",
+  "url": "https://arxiv.org/abs/2612.36358",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T06:11:01+00:00",
+  "summary": "Linear probes trained on language-model activations can detect strategic deception across diverse settings, yet their performance varies substantially across tasks and layers, raising a fundamental question: \\emph{what do linear deception probes actually detect?} We show that a widely used representation-engineering construction primarily captures an instruction-induced persona state. Its training pairs contrast honest and deceptive instructions while holding the assistant's continuation fixed and truthful. Controlled interventions reveal that probe scores are substantially more sensitive to…",
+  "authors": [
+   "Bo Ni",
+   "Ngoc N. Tran",
+   "Ryan A. Rossi",
+   "Franck Dernoncourt",
+   "Tyler Derr"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "1c195de716e5",
+  "title": "SPARK: From foundation-model representations to controllable feedback for creative ideation",
+  "url": "https://arxiv.org/abs/2612.36348",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T06:06:55+00:00",
+  "summary": "Language models can evaluate open-ended human ideas, but interpreting the internal features behind those evaluations and turning them into controllable feedback remains an open challenge. We introduce SPARK (Sparse-autoencoder Probing for Actionable Representation Keys), a framework that converts a frozen foundation-model readout into a cue selector adapted to a user's prior ideas without fine-tuning. SPARK scores ongoing ideas from dense representations and projects readout weights onto frozen sparse autoencoder (SAE) features. A reference coactivation graph then links active history feature…",
+  "authors": [
+   "Jung Han Shin",
+   "Sang Ah Lee",
+   "Soyeon Jun"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "sae"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
   "id": "27b1f68b201b",
   "title": "anthropics/claude-code v2.1.355",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
@@ -11,6 +495,84 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-22T07:32:38+00:00"
+ },
+ {
+  "id": "9e8a4ddc89eb",
+  "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
+  "url": "https://arxiv.org/abs/2612.36177",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T03:08:34+00:00",
+  "summary": "Self-improving LLM agents keep or discard their own modifications according to a verifier. We ask whether a verifier that can be satisfied by fitting the visible tests selects for specification violations. In a controlled testbed, coding agents rewrite their own system prompt over four generations on a task stream in which half of the problems carry a visible test that contradicts the specification. The verifier is either the tests the agent sees or a full, correct suite it never sees, and violations are counted on audited impossible problems that are never used during self-modification. In a…",
+  "authors": [
+   "Xiangdong Zhang"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "81179cc86220",
+  "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+  "url": "https://arxiv.org/abs/2612.36131",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T02:11:26+00:00",
+  "summary": "Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text and shifts its positions backward instead of recomputing from scratch. That shortcut leaves a hidden security flaw. Deleting malicious text does not erase its influence. Hidden commands can survive inside shortened working notes or linger invisibly inside the reused GPU cache behind clean text. We tested both survival paths in thirty-one GPU experiments across seven open-weight…",
+  "authors": [
+   "Georgios Politis",
+   "Evangelos Pappas"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "b50b0329810b",
+  "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+  "url": "https://arxiv.org/abs/2612.36120",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-22T01:59:19+00:00",
+  "summary": "Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by reading its neurons, one could check why an item was retrieved. \\citet{cammarata2026clean} had a model explain neurons in Qwen3-32B, and 89.6\\% of explanations passed a test: a tester, seeing only an explanation, generates examples that should activate the neuron and near misses that should not, and, by our reading, the explanation passes if more examples than near misses activate it strongly. We a…",
+  "authors": [
+   "Benyu Zhang",
+   "Jianpeng Cheng",
+   "Qiang Zhang",
+   "Huiying Li",
+   "Yanli Liu",
+   "Jun Xiao"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "7bd59b0e3c37",
+  "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+  "url": "https://arxiv.org/abs/2612.36092",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T01:24:27+00:00",
+  "summary": "AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language model (LLM) decide in the person's place. A permission request asks whether an action may run. We ask what else developers did with it, and what changes when the decision is automated. We analyze 88,787 tasks and 1,142,417 tool calls from real sessions of Claude Code, covering the months in which its auto mode arrived. Refusals were rare, about 3.5%…",
+  "authors": [
+   "Zihan Chen",
+   "Di Zhu",
+   "Lei Nico Zheng"
+  ],
+  "tags": [
+   "agents",
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
  },
  {
   "id": "c051e19295ca",
@@ -52,6 +614,44 @@
   "fetched_at": "2026-12-22T07:32:38+00:00"
  },
  {
+  "id": "d3049993cd00",
+  "title": "DEFT: a Metamodel for Agentic Skills",
+  "url": "https://arxiv.org/abs/2612.35818",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-21T20:34:38+00:00",
+  "summary": "Agent skills package software engineering activities, such as specifying requirements or testing, as folders of natural-language instructions that coding agents load on demand. The open specification leaves skills unrelated, so organizations reuse them by copying and chain them in prose. They cannot govern which parts of a procedure a variant may change, which skills may be combined, or what each step must deliver. Software engineering addressed similar problems in code and processes with models that can be checked before execution. We present DEFT, a metamodel for agent skills with two dimen…",
+  "authors": [
+   "Quim Motger",
+   "Marc Oriol",
+   "Xavier Franch"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "975f181ad858",
+  "title": "Evolutionary Search for Epistatic Circuits in LLMs",
+  "url": "https://arxiv.org/abs/2612.35760",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T19:59:51+00:00",
+  "summary": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge's importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find that exhaustive search is unnecessary: the circuit fitness landscape is structured enough for local se…",
+  "authors": [
+   "Aviral Chawla",
+   "Giorgio Boccarella",
+   "Juniper Lovato"
+  ],
+  "tags": [
+   "circuits"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
   "id": "048c2f4d8119",
   "title": "anthropics/claude-code v2.1.354",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
@@ -63,6 +663,165 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-22T07:32:38+00:00"
+ },
+ {
+  "id": "f0433b319b53",
+  "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+  "url": "https://arxiv.org/abs/2612.35319",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T17:42:47+00:00",
+  "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants to study…",
+  "authors": [
+   "Daniel Palamarchuk",
+   "Zhongzheng Xu",
+   "Sarah Wiegreffe"
+  ],
+  "tags": [
+   "circuits",
+   "evals"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "4f6741dc11e7",
+  "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
+  "url": "https://arxiv.org/abs/2612.35258",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T17:17:44+00:00",
+  "summary": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by reconstructing neural activations as sparse combinations of features. While the resulting features can be more interpretable, the reconstruction objective does not consider how the downstream model uses the activations to produce its output. The SAE can therefore learn interpretable fe…",
+  "authors": [
+   "Robin Hesse",
+   "Amin Parchami-Araghi",
+   "Umut Kaan Kavaklı",
+   "Bernt Schiele"
+  ],
+  "tags": [
+   "sae",
+   "superposition"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "d885dc741194",
+  "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+  "url": "https://arxiv.org/abs/2612.35187",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T16:46:07+00:00",
+  "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we e…",
+  "authors": [
+   "John T. Halloran"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "30b8e6721591",
+  "title": "Are Feature Discovery Algorithms Geometrically Biased?",
+  "url": "https://arxiv.org/abs/2612.35140",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T16:28:50+00:00",
+  "summary": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery failures, and connect our findings to the condition number of join decompositions by Breiding-Vannieuwenhoven. Our experiments are guided by the geometry of that condition number. Even when the decomposition with respect to the ground-truth features is unique, poorly conditioned…",
+  "authors": [
+   "Se Eun Choi",
+   "Paul Breiding"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "46a09e04eda6",
+  "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+  "url": "https://arxiv.org/abs/2612.35119",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-21T16:21:22+00:00",
+  "summary": "Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like \"junior\" software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of exe…",
+  "authors": [
+   "Henry R. Ehrenberg",
+   "Vincent Sunn Chen",
+   "Austin W. Hanjie",
+   "Gabriel Orlanski",
+   "Devjeet Raj Roy",
+   "Frederic Sala",
+   "Karthik R. Narasimhan"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "cc58a26b0e20",
+  "title": "Observing and Steering Affordance in VLA Hidden States for Spatial Robustness",
+  "url": "https://arxiv.org/abs/2612.35018",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T15:27:49+00:00",
+  "summary": "Vision-language-action (VLA) policies achieve strong performance on manipulation benchmarks, but their success rate degrades sharply once object positions drift outside the training distribution, limiting real-world deployment. We ask whether a VLA's internal representations already encode a high-level semantic feature that reflects task progress, and whether this feature can be observed and controlled at inference time, without retraining the policy. We show that a linear probe trained on VLA hidden states reliably decodes an affordance cost derived from a 3D affordance cost field, and that…",
+  "authors": [
+   "Shen Lyu",
+   "Zijian Wang",
+   "Yunke Wang"
+  ],
+  "tags": [
+   "evals",
+   "probing",
+   "steering"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "790446488c83",
+  "title": "Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders",
+  "url": "https://arxiv.org/abs/2612.34948",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-21T14:54:17+00:00",
+  "summary": "Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAEs) address this by rewriting the activations of a network as a sum of a few features, each of which can be interpreted and tested on its own. We apply this approach to a convolutional emulator of the Gray--Scott reaction--diffusion model, which predicts the state of the system 100 simulation steps ahead. An SAE trained on the last layer of the emulator, without access to the equations or to any physical quantity, yields features that follow the…",
+  "authors": [
+   "Simone Ciarella",
+   "Federica Riti"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "3af464a489ec",
+  "title": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub",
+  "url": "https://arxiv.org/abs/2612.34896",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-21T14:30:40+00:00",
+  "summary": "AI coding agents have enabled a new class of developers who commit code at volumes an order of magnitude above historical norms. We present a longitudinal, commit-level study of nine such hyperactive AI-augmented developers on GitHub: 146,587 commits across 443 repositories, from September 2025 to April 2026. We study temporal and spatial work patterns, coding agent harness usage, commit characteristics, and the quality of the resulting codebases. We find that (1) the cohort commits at night and on weekends, unlike the nine-to-five schedule of pre-agent developers, and the median developer to…",
+  "authors": [
+   "Fabian Meerkötter",
+   "Ragnar Mogk",
+   "Georges Aaron Randrianaina",
+   "Larissa Schmid",
+   "Thomas Degueule",
+   "Amir Molzam Sharifloo",
+   "Shane McIntosh",
+   "Mira Mezini"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
  },
  {
   "id": "e8df68c0a71f",
@@ -471,6 +1230,21 @@
   "fetched_at": "2026-12-22T07:32:38+00:00"
  },
  {
+  "id": "35fc7ae3bb07",
+  "title": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+  "url": "https://arxiv.org/abs/2612.35537",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-20T23:43:39+00:00",
+  "summary": "Conversational code generation with large language models (LLMs) does not by itself guarantee a persistent, typed, contract-governed chain of intermediate artifacts. Prometheon is a methodology for LLM-driven application generation in which each LLM invocation is a bounded, typed frame on an interrupt stack with explicit input and typed output artifacts. A prescribed frame sequence yields a persisted artifact chain recorded by SHA-256 manifests; deterministic validators and an execution proof decide acceptance. The methodology is itself governed by Work Items, whose methodological knowledge i…",
+  "authors": [
+   "Mirko Čubrilo"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
   "id": "ec314916d2a9",
   "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
   "url": "https://arxiv.org/abs/2612.33685",
@@ -491,6 +1265,48 @@
    "evals"
   ],
   "fetched_at": "2026-12-22T07:32:38+00:00"
+ },
+ {
+  "id": "d6289483b84b",
+  "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+  "url": "https://arxiv.org/abs/2612.33451",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-20T16:26:18+00:00",
+  "summary": "When developers replace the language model in an agent, which parts of the surrounding software, or harness, are worth keeping? To distinguish the benefits of reuse from those of further development, we examined the comparisons reported in 35 studies. Seventeen studies provided 22 comparisons in a new setting. In 15 of these, the transferred harness or component remained unchanged. In two studies of coding agents, transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration. Neither study isolated the contributions…",
+  "authors": [
+   "Qi Liu",
+   "Yao Yu",
+   "Yulin Wang",
+   "Xiaoyang Yuan",
+   "Zhi Huang",
+   "Bangjie Deng",
+   "Xiaoxuan Lu",
+   "Jiayue Meng"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "baa1d6d644ce",
+  "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+  "url": "https://arxiv.org/abs/2612.35534",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-20T15:09:14+00:00",
+  "summary": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth: every position has an exact value, so a claimed concept can be checked against it, and so can the test that validated it. We introduce TiaoQi, a benchmark on Chinese checkers that, to our knowledge, is the first to check every concept claim about a network against exact truth, and the first to use the same truth to grade its own tests, by measuring how often they pa…",
+  "authors": [
+   "David Y. Liu"
+  ],
+  "tags": [
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-23T07:14:57+00:00"
  },
  {
   "id": "d19bfa954b50",
