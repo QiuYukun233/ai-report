@@ -1,5 +1,236 @@
 [
  {
+  "id": "e66e91e63621",
+  "title": "anthropics/claude-code v2.1.358",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+  "source": "anthropics/claude-code",
+  "source_type": "release",
+  "track": "ai-coding",
+  "published": "2026-12-24T03:55:01+00:00",
+  "summary": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "61a9eafa0d27",
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-23T23:55:15+00:00",
+  "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , you…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "940165793bde",
+  "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+  "url": "https://arxiv.org/abs/2612.39703",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-23T18:36:21+00:00",
+  "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For…",
+  "authors": [
+   "Vijayaraghavan Murali",
+   "Shubham Ugare",
+   "Pengcheng Yin",
+   "Satish Chandra"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "e70eb4ba8384",
+  "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+  "url": "https://arxiv.org/abs/2612.39656",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-23T18:15:10+00:00",
+  "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each train…",
+  "authors": [
+   "Farhad Pourkamali-Anaraki",
+   "Nisar R. Ahmed"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "c870c345d458",
+  "title": "Finding the Zeitgeist in Time Series Foundation Models",
+  "url": "https://arxiv.org/abs/2612.39630",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-23T18:01:01+00:00",
+  "summary": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model intern…",
+  "authors": [
+   "Felix Divo",
+   "Paul Rabich",
+   "Maurice Kraus",
+   "Ruben Härle",
+   "Simon Kohaut",
+   "Patrick Ahrend",
+   "Devendra S. Dhami",
+   "Kristian Kersting"
+  ],
+  "tags": [
+   "probing",
+   "sae"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "067069fe5144",
+  "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+  "url": "https://arxiv.org/abs/2612.39595",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-23T17:41:36+00:00",
+  "summary": "Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized. In this manuscript, we present a view for understanding regularized autoencoders, including sparse autoencoders, through PCA. This begins with understanding when linear PCA fails to be identifiable. Linear PCA recovers orthonormal principal eigenvectors of the covariance matrix by successively maximizing projected variance, resulting in uncorrelated components. However, when two or more components have equal (or nearly equal) variances, th…",
+  "authors": [
+   "Fahdi Kanavati",
+   "Lucy Katsnith"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "328ce282070c",
+  "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
+  "url": "https://arxiv.org/abs/2612.39567",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-23T17:28:47+00:00",
+  "summary": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operation reproduces the edit exactly. It then tracks the attributed text through later edits. A partly attributed line is labeled a possible human--AI mix, and its unattributed text is not credited to any…",
+  "authors": [
+   "Nam Huynh",
+   "Samiul Mushfik",
+   "Egawati Panjei",
+   "Sanjana Mudduluru",
+   "Jie Cao",
+   "Sean Mackay",
+   "Sridhar Radhakrishnan",
+   "Ze Shi Li"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "13f58ee8d32a",
+  "title": "Coding Agents Can Write Code. Can They Delete It?",
+  "url": "https://arxiv.org/abs/2612.39207",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-23T14:33:02+00:00",
+  "summary": "Coding agents are increasingly capable of writing code. But do they know what code to delete? As software evolves, some code outlives its original purpose, while other seemingly obsolete code continues to serve users in ways that are difficult to observe within the repository. Deciding what to remove requires a form of engineering judgment that we refer to as code taste. We introduce RepoDiet, a benchmark built from historical cleanups in Python repositories. Given only a general cleanup request, agents must independently identify what to remove. RepoDiet checks for regressions and allows del…",
+  "authors": [
+   "Bowen Qin",
+   "Yi Xie"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "c1ce58fb876d",
+  "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+  "url": "https://arxiv.org/abs/2612.38982",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-23T12:25:30+00:00",
+  "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe $R^2$ can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg…",
+  "authors": [
+   "Taekhyun Park",
+   "Minseop Kim",
+   "Sunghyun Sim",
+   "Hyerim Bae"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "1fee6f221105",
+  "title": "Quoting Boris Cherny",
+  "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-23T10:29:47+00:00",
+  "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build ne…",
+  "authors": [],
+  "tags": [
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "d797af024c94",
+  "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?",
+  "url": "https://arxiv.org/abs/2612.38770",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-23T10:12:43+00:00",
+  "summary": "LLM-based code generators are stochastic, meaning independent runs on the same input can potentially produce different output. This phenomenon is even more evident in agentic-based code generation, where LLM non-determinism is propagated throughout iterative generations, affecting the agent's autonomous decisions. While running the agent multiple times can help to gain confidence on the LLM's certainty when it converges to the same implementation (self-consistency), it raises the question of whether agreement across runs can serve as a correctness signal. We study this question on SWE-bench V…",
+  "authors": [
+   "Aayush Garg",
+   "Jordi Cabot",
+   "Renzo Degiovanni"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "f863f54b634a",
+  "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+  "url": "https://arxiv.org/abs/2612.38524",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-23T08:01:32+00:00",
+  "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verif…",
+  "authors": [
+   "Jiawen Song",
+   "Bingfei Zhang",
+   "Sai Gao",
+   "Hao Wu",
+   "Yinxia Hong",
+   "Xueyao Zhang",
+   "Zhengxin Luo",
+   "Junwei Xing"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
   "id": "8ba8f513f5fb",
   "title": "My personal takes on METR’s alignment assessment of Anthropic models",
   "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
@@ -80,6 +311,28 @@
   "fetched_at": "2026-12-23T07:14:57+00:00"
  },
  {
+  "id": "caab714d98fa",
+  "title": "Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios",
+  "url": "https://arxiv.org/abs/2612.38031",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T23:06:14+00:00",
+  "summary": "Software engineering agents are trained by distilling a teacher model into a student model. The teacher generates rollouts on executable tasks that hidden tests check, and its successful rollouts become the student's training examples. Existing training sets provide one problem statement per task, so the teacher spends its whole budget of k rollouts on the same statement. However, if this statement omits a requirement that the hidden tests check, the teacher can miss that requirement in every rollout, and lead to a failure trajectory. To address this problem, we propose Statement Portfolios,…",
+  "authors": [
+   "Youssef Esseddiq Ouatiti",
+   "Yihao Chen",
+   "Boyuan Chen",
+   "Shaowei Wang",
+   "Ahmed E. Hassan"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
   "id": "e5cc8b6064cb",
   "title": "jbloomAus/SAELens v6.59.1",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.59.1",
@@ -123,6 +376,44 @@
   "fetched_at": "2026-12-23T07:14:57+00:00"
  },
  {
+  "id": "626b39bb7fdd",
+  "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations",
+  "url": "https://arxiv.org/abs/2612.37939",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T21:16:49+00:00",
+  "summary": "A software specification describes in natural language what a program should do and how it is built, from user scenarios and functional requirements to interfaces and architecture. Checking code against such a document differs from reviewing a pull request. A pull request comes with a diff that shows which code to read, while an automated reviewer that receives a specification and a repository has to find the relevant source files and tests for each requirement on its own. We build an LLM reviewer agent for this task and compare six workflows, each a different configuration of its pipeline. T…",
+  "authors": [
+   "Lev Zyurikov",
+   "Maria Khodorchenko"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "12749db7aceb",
+  "title": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+  "url": "https://arxiv.org/abs/2612.37932",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T21:09:12+00:00",
+  "summary": "Reinforcement learning (RL) for software engineering tasks relies heavily on execution-based feedback, yet incomplete or poorly targeted tests can provide sparse and misleading training signals. We propose an adaptive verification approach that combines policy-conditioned test selection with refinement of tests when learning progress stalls. For repository-level program repair, the approach additionally employs a dense test-level reward that credits partial progress while penalizing regressions and excessive token consumption. We first evaluate our approach on 800 issue-resolution instances s…",
+  "authors": [
+   "Hamed Taherkhani",
+   "Mohammad Abdollahi",
+   "Hadi Hemmati"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
   "id": "e460cab431f1",
   "title": "jbloomAus/SAELens v6.58.0",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.58.0",
@@ -153,6 +444,23 @@
    "testing"
   ],
   "fetched_at": "2026-12-23T07:14:57+00:00"
+ },
+ {
+  "id": "90af7593504c",
+  "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+  "url": "https://arxiv.org/abs/2612.37895",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-22T20:28:46+00:00",
+  "summary": "Verifying LLM-agent claims against fixed evidence typically pairs a sentence selector with a stronger verifier. We ask when a higher selection score actually lowers total verification loss. Across four complementary audits, we show that the answer depends on target labels, selection budgets, execution interface, and prefix caching. Switching the target label reverses selector rankings on identical scores. On the 4,745-sentence prose subset of 426 coding-agent reports, global selection favors mmBERT by 16 known errors; our allocation, ranking, and coverage (ARC) decomposition attributes 32.72…",
+  "authors": [
+   "Mujing Li"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-24T07:26:11+00:00"
  },
  {
   "id": "48726dc5ac03",
