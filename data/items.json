@@ -1,5 +1,290 @@
 [
  {
+  "id": "26c47d7a7ca9",
+  "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+  "url": "https://arxiv.org/abs/2612.41406",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T18:43:14+00:00",
+  "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each un…",
+  "authors": [
+   "Mehmet Iscan"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "65681294c6e8",
+  "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+  "url": "https://arxiv.org/abs/2612.41320",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T17:46:25+00:00",
+  "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study recovery from such states through Patch-Conditioned Regression Recovery (PCRR), where an agent must repair the introduced regression without undoing the target fix already achieved. We introduce Repair-the-Repair, a benchmark of 67 behaviorally verifi…",
+  "authors": [
+   "Lang Hong Nguyet Anh",
+   "Ho Viet Duc Luong"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "d77e0a42b1be",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "url": "https://arxiv.org/abs/2612.41291",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T17:24:14+00:00",
+  "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to d…",
+  "authors": [
+   "Yuanhang Xiao",
+   "Weijia Zhang",
+   "Qiyi Wang",
+   "Dongming Zhang",
+   "Zetao Lian",
+   "Ruiqi Chen",
+   "Yuhang Tian",
+   "Haozhe Wang"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "28a0aef076dd",
+  "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+  "url": "https://arxiv.org/abs/2612.41268",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-24T17:07:58+00:00",
+  "summary": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (…",
+  "authors": [
+   "Recep Kerem Çelik",
+   "Can Göloğlu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "4b85cae7f7d4",
+  "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+  "url": "https://arxiv.org/abs/2612.41246",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-24T16:51:11+00:00",
+  "summary": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that uses coarse work-level metadata to factor a frozen music transformer's residual stream into work-iden…",
+  "authors": [
+   "Jan Chen",
+   "Manuel Cherep",
+   "Pattie Maes",
+   "Nikhil Singh"
+  ],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "2ed7806fbc35",
+  "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+  "url": "https://arxiv.org/abs/2612.41217",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T16:31:16+00:00",
+  "summary": "Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI), where an agent can run a script and submit only the script's edits. Before a maintainer sees the patch, the script can read the job's secrets and send data out. We call code ephemeral software if the agent writes or fetches it, runs it and leaves it out of what it submits. In GitHub Agentic Workflows (gh-aw), the shell tool checks command names, the firewall checks hosts and a threat detector reads the prompt, outputs and patch. A program that sends a secret…",
+  "authors": [
+   "Igor Santos-Grueiro"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "e184b8f6dde3",
+  "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+  "url": "https://arxiv.org/abs/2612.41014",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T14:06:19+00:00",
+  "summary": "A watermark is a signal embedded in a record to help verify its origin or integrity. A file read inserted to mark a coding agent's log also changes what the agent sees. Which successful repairs would have failed after the read? We show that two ways of pairing runs can preserve both policies and the joint law of test outcomes, yet assign losses to complementary sets of successful histories. Under squared loss, Bayes risk for prediction from both runs is nonincreasing in history length, whereas minimax regret for attribution from the baseline alone is nondecreasing. We compute sharp bounds on…",
+  "authors": [
+   "Xiaoyu Li",
+   "Penghao Jiang",
+   "Bokang Zeng",
+   "Zheng Gao",
+   "Zhicheng Bao",
+   "Jiaojiao Jiang"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "f63de214d711",
+  "title": "Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To",
+  "url": "https://arxiv.org/abs/2612.40735",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-24T10:37:14+00:00",
+  "summary": "Questionnaire audits assume that a language model's context-free answers reflect its own political views, whereas deployed models respond after processing retrieved text, user cues, and ongoing dialogue. We fix one questionnaire of 82 Voting Advice Application statements (48 unique) that place a model on the Chapel Hill Expert Survey (CHES) map of European parties, varying only the context around each question. Across 24 models (half of them decision models returning answer probabilities), context explains 56-69% of the variance in position across our four conditions, while model identity exp…",
+  "authors": [
+   "Adib Sakhawat",
+   "Syed Rifat Raiyan"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "bddd6bff1598",
+  "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+  "url": "https://arxiv.org/abs/2612.40730",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-24T10:23:58+00:00",
+  "summary": "Ambiguous figures offer a way to examine how features in the vision transformer (ViT) visual encoder contribute to competing interpretations in vision-language models (VLMs). We analyzed nine VLM configurations across 13 stimulus families using layerwise sparse autoencoders (SAEs). Unambiguous control images identified feature pools associated with each interpretation. We traced these pools across visual layers, ranked features by their standardized activation on an anchor image, and compared steering and ablation of Top1, Rank2+3, and Top3. We then tested the fixed Top3 features on 20 within…",
+  "authors": [
+   "Junfei Lin",
+   "Jiehui Qian"
+  ],
+  "tags": [
+   "patching",
+   "sae",
+   "steering"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "e19e966b7589",
+  "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+  "url": "https://arxiv.org/abs/2612.40707",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T10:04:44+00:00",
+  "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the pl…",
+  "authors": [
+   "Yixuan Tang",
+   "Yi Yang"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "d37e8f2aeaf6",
+  "title": "Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer",
+  "url": "https://arxiv.org/abs/2612.40643",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-24T09:14:45+00:00",
+  "summary": "Connecting internal computational mechanisms to macroscopic model behaviors, such as grokking and adversarial transfer, is one of the central goals of mechanistic interpretation. However, while existing methods analyze isolated components or global representations, whether the structure of attributed contributions supporting model decisions admits a general macroscopic observable remains fundamentally open. We introduce Attribution Vergence, a measure that quantifies this structural reorganization across feature aggregation by measuring the change in Rényi-2 effective dimensionality. Under a…",
+  "authors": [
+   "Jin Hu",
+   "Jiakai Wang",
+   "Ke Xu",
+   "Xianglong Liu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "1c81d5727beb",
+  "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions",
+  "url": "https://arxiv.org/abs/2612.40537",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T07:59:50+00:00",
+  "summary": "In spec-driven development (SDD), coding agents implement software from a specification of its intended behavior. In a recent study of SDD, practitioners report \"spec decay\": the code changes, but the specification does not. To our knowledge, no prior work has measured how often later changes contradict the specification. We study 257 OpenSpec repositories in Python, Java and TypeScript from the SpecMine dataset. A jury of three large language models links specification scenarios to the tests written in the same OpenSpec change, and we follow the resulting scenario-test pairs through the comm…",
+  "authors": [
+   "Samra Mehboob",
+   "Yannic Noller"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "e2aea8a1e2ef",
+  "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+  "url": "https://arxiv.org/abs/2612.40457",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-24T07:12:20+00:00",
+  "summary": "Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition, LLMs have become social actors in their own right, capable of perceiving and adapting to us in return. Whereas prior psychological research primarily focused on the user, we argue that explaining their impact requires an account of both sides of the interaction. First, we show how a model's persona is a dynamically constructed object of design, e…",
+  "authors": [
+   "Luke Nicholls",
+   "Cheryl L. Carmichael"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "dfee42051acf",
+  "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
+  "url": "https://arxiv.org/abs/2612.40441",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T06:53:55+00:00",
+  "summary": "On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function calling, we find that dense supervision yields a surprisingly concentrated learning signal. On average, the top 5% of tokens by gradient norm account for over 90% of the net projection, which holds across tasks and training stages. To efficiently identify these tokens, we introduce NormProxy, a lightweight scoring method that requ…",
+  "authors": [
+   "Yifan He",
+   "Rui Su",
+   "Feng Lv",
+   "Yang Yang",
+   "Guanjun Jiang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "fb7e6ea631fb",
+  "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+  "url": "https://arxiv.org/abs/2612.40396",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-24T06:12:51+00:00",
+  "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relocate that dependency instead of paying it per case: a harness declares its privileged effects once (who is paid or granted access, where data flows, what state changes), and every case is then checke…",
+  "authors": [
+   "Wei Ma"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
   "id": "e66e91e63621",
   "title": "anthropics/claude-code v2.1.358",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -26,6 +311,49 @@
    "agents"
   ],
   "fetched_at": "2026-12-24T07:26:11+00:00"
+ },
+ {
+  "id": "7ff74199947b",
+  "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+  "url": "https://arxiv.org/abs/2612.40022",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-23T21:55:01+00:00",
+  "summary": "Language models (LMs) are widely explored to assign and interpret the medical codes that underlie clinical documentation, billing, and research, but remain limited by inaccurate or imprecise coding. We investigate these failures and show that LMs' apparent familiarity with coding reflects structural shortcuts drawn from broad disease categories rather than knowledge of the lower-level subdivisions where clinical details reside. Specifically, we pair real codes with look-alike variants that substitute fictitious characters across hierarchical subdivision, category, and chapter levels, finding…",
+  "authors": [
+   "Kevin H. Guo",
+   "Chao Yan",
+   "Zhijun Yin",
+   "Bradley Malin"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
+ },
+ {
+  "id": "a33228a63f3c",
+  "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+  "url": "https://arxiv.org/abs/2612.39844",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-23T19:11:34+00:00",
+  "summary": "A coding agent can complete a task while taking actions that exceed its authorization, such as deleting a backup during routine cleanup. With the requested model fixed, the harness determines which proposed actions take effect, yet existing evaluations vary the agent or base model without isolating it, and identify overeager behavior by matching command text, which can flag blocked commands as violations and miss effects on resources the text does not name. We present DiffScope, an overeager-testing method that treats the harness as a unit under test. It derives 7 overeager types from five at…",
+  "authors": [
+   "Yubin Qu",
+   "Ying Zhang",
+   "Gelei Deng",
+   "Yuekang Li",
+   "Yanjun Zhang",
+   "Leo Yu Zhang",
+   "Yi Liu"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-25T07:39:53+00:00"
  },
  {
   "id": "940165793bde",
