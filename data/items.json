@@ -1,5 +1,48 @@
 [
  {
+  "id": "0144fbd4a030",
+  "title": "jbloomAus/SAELens v6.60.0",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.60.0",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-26T04:19:31+00:00",
+  "summary": "# v6.60.0 (2026-12-26) ## Feature * feat: add Inkling 2 Mini SAEs to the pretrained SAE list (#878) ([`08c1e72`](https://github.com/decoderesearch/SAELens/commit/08c1e728992845fb991763da6583a0e1f772b2c6)) ## Fix * fix: reject unknown keys in HierarchyNode.from_dict and correct the docs example (#870) ([`5308993`](https://github.com/decoderesearch/SAELens/commit/5308993e32775040a1a7dc4bc4d080f0093096ec)) * fix: pick the mutual exclusion winner uniformly on the sparse path (#868) ([`7883a7e`](https://github.com/decoderesearch/SAELens/commit/7883a7ec899759ccee5ef1ef584ee60a8a220eb0)) * fix: don'…",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-26T07:15:59+00:00"
+ },
+ {
+  "id": "d383c390fcb4",
+  "title": "Pelican brass band Christmas carols",
+  "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-25T15:45:33+00:00",
+  "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-26T07:15:59+00:00"
+ },
+ {
+  "id": "c8c84f9757f2",
+  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-25T11:31:54+00:00",
+  "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+  "authors": [],
+  "tags": [
+   "claude-code"
+  ],
+  "fetched_at": "2026-12-26T07:15:59+00:00"
+ },
+ {
   "id": "26c47d7a7ca9",
   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
   "url": "https://arxiv.org/abs/2612.41406",
