@@ -1,5 +1,103 @@
 [
  {
+  "id": "cf7cf230057d",
+  "title": "jbloomAus/SAELens v6.61.0",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.61.0",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-28T05:28:10+00:00",
+  "summary": "# v6.61.0 (2026-12-28) ## Feature * feat: block-sparse featurizers (BSFs) (#844) ([`1bcd275`](https://github.com/decoderesearch/SAELens/commit/1bcd2757b1e11bcfa580a4433f7b8fcae8579288))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "bca86f694163",
+  "title": "jbloomAus/SAELens v6.60.9",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.60.9",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-27T22:23:39+00:00",
+  "summary": "# v6.60.9 (2026-12-27) ## Performance * perf: skip AuxK when its coefficient is zero (#889) ([`f548ede`](https://github.com/decoderesearch/SAELens/commit/f548ededc89d014ecf73397ac5c53d80533d5f6f))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "469777275c60",
+  "title": "jbloomAus/SAELens v6.60.8",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.60.8",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-27T19:16:23+00:00",
+  "summary": "# v6.60.8 (2026-12-27) ## Fix * fix: compute only the requested metrics when the evals CLI gets --compute_* flags (#886) ([`63b374a`](https://github.com/decoderesearch/SAELens/commit/63b374ae89050763b0c2f2764063f29ab068703a))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "ed32a7a8435c",
+  "title": "jbloomAus/SAELens v6.60.7",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.60.7",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-27T19:05:41+00:00",
+  "summary": "# v6.60.7 (2026-12-27) ## Fix * fix: support trainable and low-precision features in synthetic MCC (#884) ([`e675d91`](https://github.com/decoderesearch/SAELens/commit/e675d916eac894bf6f4610b6484c7a01789919da)) * fix: fire hook_sae_output in transcoders (#887) ([`4d72284`](https://github.com/decoderesearch/SAELens/commit/4d72284f79b5bb2ef29d35670806a621d81c3f72))",
+  "authors": [],
+  "tags": [
+   "sae"
+  ],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "62172e9b026e",
+  "title": "jbloomAus/SAELens v6.60.6",
+  "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.60.6",
+  "source": "jbloomAus/SAELens",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-27T17:25:30+00:00",
+  "summary": "# v6.60.6 (2026-12-27) ## Fix * fix: round BatchTopK activation count to the nearest integer (#888) ([`064960e`](https://github.com/decoderesearch/SAELens/commit/064960e7c7e517a25a5f512c4ffc2a9fbca7f6b3))",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "c131aa7ec72d",
+  "title": "Endings and Beginnings",
+  "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-27T11:54:04+00:00",
+  "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this te…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "1f42131e05e1",
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-27T10:05:56+00:00",
+  "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the result…",
+  "authors": [],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
   "id": "4ab65f61322d",
   "title": "jbloomAus/SAELens v6.60.5",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.60.5",
