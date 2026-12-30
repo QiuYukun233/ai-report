@@ -1,5 +1,353 @@
 [
  {
+  "id": "1651f3127d97",
+  "title": "Jarvis",
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-30T01:28:11+00:00",
+  "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "01bbc1661e75",
+  "title": "Quoting Amos Wenger",
+  "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-30T01:19:23+00:00",
+  "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "713091de68a9",
+  "title": "safety-research/circuit-tracer v0.5.6",
+  "url": "https://github.com/decoderesearch/circuit-tracer/releases/tag/v0.5.6",
+  "source": "safety-research/circuit-tracer",
+  "source_type": "release",
+  "track": "interp",
+  "published": "2026-12-29T20:31:39+00:00",
+  "summary": "This release contains no new features, but a number of bugfixes! See the list below for details. ## What's Changed * Stop loading frontend data from the legacy CloudFront CDN by @mntss in https://github.com/decoderesearch/circuit-tracer/pull/141 * Keep separate RoPE buffers for local and global attention layers (Gemma 3) by @Zephyr4772 in https://github.com/decoderesearch/circuit-tracer/pull/143 * Load every layer of a GemmaScope2 CLT by @MansurPro in https://github.com/decoderesearch/circuit-tracer/pull/138 * Fix CrossLayerTranscoder.forward with a skip connection by @MansurPro in https://gi…",
+  "authors": [],
+  "tags": [
+   "circuits",
+   "sae"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "1f1acd691f07",
+  "title": "Datasette video advent calendar retrospective",
+  "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-29T20:24:35+00:00",
+  "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to ta…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "4031369300fa",
+  "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+  "url": "https://arxiv.org/abs/2612.47085",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-29T18:09:46+00:00",
+  "summary": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answ…",
+  "authors": [
+   "Xianquan Yan",
+   "Kehan Liu",
+   "Hakan Akgün",
+   "Kenji Kawaguchi",
+   "Ching Hua Lee"
+  ],
+  "tags": [
+   "testing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "a9839d635ad4",
+  "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+  "url": "https://arxiv.org/abs/2612.47041",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T17:50:29+00:00",
+  "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W pow…",
+  "authors": [
+   "Chafik Moucharaf",
+   "Ashish Gupta",
+   "Prayush Adhikari"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "149e68484d45",
+  "title": "TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution",
+  "url": "https://arxiv.org/abs/2612.46986",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T17:16:23+00:00",
+  "summary": "Textual user interfaces (TUIs) have become an increasingly important interaction layer in modern developer workflows, especially as large language model (LLM)-based coding agents operate through terminal-native interfaces. Yet TUI reliability remains underexplored. Unlike conventional command-line interfaces (CLIs) and graphical user interfaces (GUIs), TUIs are governed by terminal-mediated interaction state, including rendering behavior and session context. Their output and control share one byte stream that the terminal renders as a cell grid, so observing a TUI failure requires replaying i…",
+  "authors": [
+   "Fulun Ye",
+   "Jiongchi Yu",
+   "Kai Huang",
+   "Xiao Peng",
+   "Haoran Wang",
+   "Zhaoxuan Li",
+   "Zhipeng Liu",
+   "Ziming Zhao"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "ec323235aba2",
+  "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+  "url": "https://arxiv.org/abs/2612.46964",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T17:06:59+00:00",
+  "summary": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engineering tasks, evolving user interactions, and execution environments with external dependencies and dynamic events. Through scope-aware evaluation, RealCodeBench verifies each turn only against the…",
+  "authors": [
+   "Mengjie Ren",
+   "Guozhao Mo",
+   "Xingyu Li",
+   "Jie Lou"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "c6d61bd8923f",
+  "title": "Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations",
+  "url": "https://arxiv.org/abs/2612.46852",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-29T16:01:27+00:00",
+  "summary": "Large language models (LLMs) have been shown to encode information about the difficulty of the problems they process. However, it remains unclear whether these representations capture the difficulty of the underlying problem or are sensitive to how that problem is formulated. In this work, we investigate the robustness of difficulty representations in LLMs under meaning-preserving paraphrases. Using 3,975 mathematical questions from the AMC subset of the Easy2Hard benchmark, we generate ten paraphrases per problem and train linear probes on layer-wise representations from eight instruction-tu…",
+  "authors": [
+   "Riccardo Lunardi",
+   "Stefano Civelli",
+   "Kevin Roitero",
+   "Gianluca Demartini"
+  ],
+  "tags": [
+   "evals",
+   "probing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "5c2e2b1b958a",
+  "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+  "url": "https://arxiv.org/abs/2612.46810",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-29T15:38:00+00:00",
+  "summary": "How should a supervised readout aggregate frozen video tokens to recognize the same behavior when the manipulated object changes? Standard readouts either pool spatial patches before temporal modeling or mix verb and noun supervision in one vector, weakening cross-noun retrieval -- ranking same-verb clips after excluding candidates sharing the query object (CN-mAP). We propose Structured Slot Readouts (SSR) on frozen video tokens without backbone fine-tuning, modularly combining: (C3) single-pass overlapping spatial slots preserving hand-object regions with cross-frame alignment; (C1) detache…",
+  "authors": [
+   "Yiwen Zhu",
+   "Shuo Liu",
+   "Jinyi Liu",
+   "Haonan Ye",
+   "Shuang Liu",
+   "Jing-Wen Yang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "15946612cbd1",
+  "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+  "url": "https://arxiv.org/abs/2612.46686",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T14:28:28+00:00",
+  "summary": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should r…",
+  "authors": [
+   "Shuyang Xie",
+   "Shuxiao Xie",
+   "Dezhi Ran",
+   "Wei Yang",
+   "Tao Xie"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "3226dbdf3258",
+  "title": "From Training to Formulas: Rethinking Linear Probing",
+  "url": "https://arxiv.org/abs/2612.46473",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-29T12:06:56+00:00",
+  "summary": "Researchers often train a classifier for every frozen encoder only to keep the ranking. Across 24 encoders and four image classification tasks, ridge regression changes 14.1% of a trained linear probe's predictions yet recovers the same ordered top three on every task. A single solve gives a median 61.6-fold speedup on cached features. To isolate what the solve captures, we compare two shortcuts for the same cross-entropy objective. One Newton step from zero recovers the ordered top three on all four tasks. L-BFGS capped at ten iterations does so on one. Median times per head are 4.73 ms and…",
+  "authors": [
+   "Jiahuan Wang"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "ec0c92d315a5",
+  "title": "REVEAL: Vision-Language Models Encode More Graph Information Than Their Answers Suggest",
+  "url": "https://arxiv.org/abs/2612.46100",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-29T07:18:46+00:00",
+  "summary": "A wrong answer from a vision-language model about a graph image does not tell whether the information was missing from the image, not extracted by the model, or extracted but left out of the answer. To separate these cases, we render graphs as covariance maps, whose content we characterize mathematically, and measure on the same images what can be read from the pixels, from the features of the model, and from its answers. On synthetic graphs, simple image statistics recover this information, and a linear probe recovers it from the features of every model to which we apply it. However, models…",
+  "authors": [
+   "Yosef Yehoshua",
+   "Moshe Eliasof"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "95bb61c7a4ae",
+  "title": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+  "url": "https://arxiv.org/abs/2612.46058",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T06:52:40+00:00",
+  "summary": "Reinforcement learning for repository-level coding agents is limited by the supply of executable tasks, and the work that enlarges it either curates more real issues or manufactures new defects. An issue-resolution instance carries four artifacts: the problem description, the repository snapshot in which the issue is present, the reference patch that fixes it, and the reference tests that the fix turns from failing to passing. Issue resolution withholds the patch and judges with the tests. Exchange the two roles and the same instance defines a second task, writing a test that reproduces the r…",
+  "authors": [
+   "Dian Xie",
+   "Weibin Li",
+   "Shikun Feng",
+   "Hanchao Yu"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "23ad9af9e309",
+  "title": "CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic",
+  "url": "https://arxiv.org/abs/2612.46038",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T06:39:47+00:00",
+  "summary": "Preserving design knowledge in explicit artifacts supports a shared understanding of software systems and provides a foundation for their continued evolution. Model-Driven Engineering (MDE) gives these artifacts a direct role in implementation, but generating detailed business logic requires substantial modeling and tooling support. We present CANVAS, an LLM-assisted MDE approach developed within WeChat Pay. Engineers express domain structure, workflows, and business rules through Enhanced UML class and sequence diagrams. CANVAS renders these designs into a step-partitioned workspace for a Sp…",
+  "authors": [
+   "Kunyi Li",
+   "Zhitao Wang",
+   "Long Wang",
+   "Sai Wu",
+   "Luyang Cao",
+   "Ziming Liu",
+   "Fangwen Mu",
+   "Jiameng Bai"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "f473b7b8d2c6",
+  "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+  "url": "https://arxiv.org/abs/2612.45716",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T00:51:01+00:00",
+  "summary": "Agentic reinforcement learning (RL) trains language models in real environments (search engines, code interpreters). As real data prevent model collapse, it is often assumed immune to knowledge collapse. Yet the environment only scores answers and never demonstrates one, so low-confidence long-tail knowledge is reinforced mainly by rollouts that happen to be right: rare successes. In closed-book audits of search and code agents, training lowers accuracy on the least popular known facts by 2.3 points; deleting token gradients for stability, as mainstream frameworks do, costs another 2.0, dose-…",
+  "authors": [
+   "Chuanqi Gao",
+   "Liang Li",
+   "Yelei Xiao",
+   "Sijun Liu",
+   "Can Guo"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "3f3ff129b2e2",
+  "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+  "url": "https://arxiv.org/abs/2612.45715",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-29T00:50:43+00:00",
+  "summary": "As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can show that every step ran as planned even when the implementation omits a requirement. Asking another agent to write tests can leave the omission undetected if both agents misread the specification in the same way. We introduce AgenticOps, an engineer…",
+  "authors": [
+   "Yongyao Duan",
+   "Xiangzhen Gan",
+   "Peng Luo",
+   "Da Lei",
+   "Zhihong Wang",
+   "Fang Chen",
+   "Ran Chen"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
+  "id": "b57ecab8ae19",
+  "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+  "url": "https://arxiv.org/abs/2612.45632",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-28T22:35:11+00:00",
+  "summary": "Cloud coding agents send directory listings, searches, and code from a private repository to an inference provider that can retain and link sessions. A repository's skeleton, its file paths and definition names, shows what a team is building. GhostRepo is a benchmark that tests how much of this skeleton a provider can reconstruct. A single session exposes files and definitions it never mentions. Linking sessions from different agents, or across a repository's issues over time, reveals more. Without an attack, a team can use one small public model to see for itself how much a session gives awa…",
+  "authors": [
+   "Yi Sun",
+   "David Budziwojski",
+   "Kevin Mo",
+   "Yangruibo Ding"
+  ],
+  "tags": [
+   "agents",
+   "evals",
+   "testing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
+ },
+ {
   "id": "fdb91400691b",
   "title": "jbloomAus/SAELens v6.61.5",
   "url": "https://github.com/decoderesearch/SAELens/releases/tag/v6.61.5",
@@ -13,6 +361,31 @@
    "sae"
   ],
   "fetched_at": "2026-12-29T08:19:56+00:00"
+ },
+ {
+  "id": "25c6062a5796",
+  "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+  "url": "https://arxiv.org/abs/2612.45348",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-28T18:46:40+00:00",
+  "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video…",
+  "authors": [
+   "Yunqiao Yang",
+   "Yuhao Liu",
+   "Jiale Yuan",
+   "Rongjin Guo",
+   "Dong Liang",
+   "Yanghao Wang",
+   "Ka Chun Leung",
+   "Yiling Kuang"
+  ],
+  "tags": [
+   "agents",
+   "testing"
+  ],
+  "fetched_at": "2026-12-30T07:54:17+00:00"
  },
  {
   "id": "d118e93c09dc",
