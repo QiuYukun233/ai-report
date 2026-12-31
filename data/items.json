@@ -1,5 +1,265 @@
 [
  {
+  "id": "8fb8de069afa",
+  "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+  "url": "https://arxiv.org/abs/2612.49156",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-30T18:59:37+00:00",
+  "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activ…",
+  "authors": [
+   "Mu Nan",
+   "Changmin Chen",
+   "Chenghan Xie",
+   "Yujie Sun",
+   "Yiheng Zhang",
+   "Chunfeng Song",
+   "Michael Häusser",
+   "Zhiguo Zhang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "93b51873036a",
+  "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+  "url": "https://arxiv.org/abs/2612.49042",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T18:24:34+00:00",
+  "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general user…",
+  "authors": [
+   "Zihan Chen",
+   "Di Zhu",
+   "Zixuan Li",
+   "Lei Nico Zheng"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "60f44980387a",
+  "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+  "url": "https://arxiv.org/abs/2612.48890",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-30T17:12:17+00:00",
+  "summary": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets and introduce HEP-JEPA2. Starting from the HEP-JEPA task applied to single particles, we vary one choice at a time and probe what the encoder and teacher retain. We query hidden particles by momentum…",
+  "authors": [
+   "Cyrin Neeraj",
+   "Jai Bardhan",
+   "Abhiram Tilak",
+   "Subhadip Mitra"
+  ],
+  "tags": [
+   "probing"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "ac91ea8dacd5",
+  "title": "Cache Once, Adapt Loops in Looped Diffusion Language Models",
+  "url": "https://arxiv.org/abs/2612.48709",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T15:57:52+00:00",
+  "summary": "Looped diffusion language models run a shared block of layers for several loops within each denoising step. Their default decoder restarts the loops at every step and keeps a cache for every loop, although consecutive steps differ by only a few tokens. We find that the remedy of autoregressive looped models, fewer loops reading the deepest cache, fails here: tokens restarted from noise gain much less from that cache than tokens continuing from the previous step, and may even be harmed. We therefore propose COAL (Cache Once, Adapt Loops), a training-free decoder that carries loop states across…",
+  "authors": [
+   "Qi Lu",
+   "Wenrui Zhu",
+   "Yiran Zhu",
+   "Zilin Li",
+   "Xuran Wang",
+   "Chuhan Song",
+   "Yucheng Zhao",
+   "Wei Yang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "e22cbaac3a26",
+  "title": "Supporting Tokens First: Dirichlet Prior-Guided Decoding for Diffusion Language Models",
+  "url": "https://arxiv.org/abs/2612.48493",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T14:04:51+00:00",
+  "summary": "Unlike auto-regressive language models, diffusion language models (DLMs) iteratively refine masked sequences and can reveal multiple positions in parallel, offering the potential for faster generation. However, unresolved positions can remain conditionally dependent, making parallel decoding potentially unreliable. Explicitly modelling these dependencies through latent-variable inference is computationally expensive. Existing DLM decoding strategies primarily rely on instance-level signals, such as model confidence or attention, which can be noisy indicators of a token's influence on subseque…",
+  "authors": [
+   "Ruowen Qu",
+   "Ziquan Liu"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "03a6920f747c",
+  "title": "Quoting Helen Toner",
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2026-12-30T12:44:22+00:00",
+  "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+  "authors": [],
+  "tags": [],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "6e00a91d4e80",
+  "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+  "url": "https://arxiv.org/abs/2612.48374",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-30T12:43:19+00:00",
+  "summary": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans d…",
+  "authors": [
+   "Zixuan Zhang",
+   "Jinxin Zuo",
+   "Jinxiang Pang",
+   "Yueming Lu",
+   "Fenghua Li"
+  ],
+  "tags": [
+   "probing",
+   "sae"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "7807e280a4ef",
+  "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+  "url": "https://arxiv.org/abs/2612.48282",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-30T11:38:38+00:00",
+  "summary": "Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrations in every prompt and inference call. We propose ShotAlign, a training-free method that adds one steering vector per format to the model's hidden states at inference time, moving the hidden state of a zero-shot prompt to the few-shot state of its template. It needs only a few demonstrations and l…",
+  "authors": [
+   "Branislav Pecher",
+   "Jan Cegin",
+   "Robert Belanec",
+   "Simon Ostermann"
+  ],
+  "tags": [
+   "steering"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "becaf48b650a",
+  "title": "Mutation-Guided Hallucination Repair in Large Language Models",
+  "url": "https://arxiv.org/abs/2612.47890",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T07:04:18+00:00",
+  "summary": "Large language models (LLMs) can produce plausible but incorrect answers and code. Many existing methods focus on detection, require external evidence or model adaptation, or assess consistency across perturbed inputs. We propose MutRepair, a self-contained framework that repairs hallucinations by applying metamorphic mutations to model outputs. Starting from an initial response, MutRepair generates variants guided by metamorphic relations, independently examines and repairs each candidate under an explicit fault assumption, and uses LLM-as-Judge Aggregation to select the final output. Task-s…",
+  "authors": [
+   "Borui Yang",
+   "Zeyu Sun",
+   "Md Afif Al Mamun",
+   "Gias Uddin",
+   "Fanjiang Xu",
+   "Jie M. Zhang"
+  ],
+  "tags": [],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "d40b94b44b8b",
+  "title": "Scaling by Stacking: From Repository History to ML System Design Tasks",
+  "url": "https://arxiv.org/abs/2612.47838",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T06:17:32+00:00",
+  "summary": "Benchmarking coding agents beyond localized patches requires a scalable supply of executable feature-implementation tasks. While prior work extracts features from a single repository snapshot, we observe that repository histories capture real-world feature development, providing a rich source of task candidates. We therefore build two agentic pipelines to automate task synthesis from these histories. FIRE reconstructs coherent features from changes scattered across pull requests and composes related features into stacks for joint implementation. FAST translates historical implementations into…",
+  "authors": [
+   "Yuqi Mai",
+   "Zihan Zhao",
+   "Bohan Cui",
+   "Haiying Shen",
+   "Zhuangzhuang Zhou",
+   "Yanqi Zhang"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "a34f6e891070",
+  "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+  "url": "https://arxiv.org/abs/2612.47694",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T03:53:10+00:00",
+  "summary": "Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for finding recurring real-world scenarios that lack real or practical solutions, making them impossible for an LLM to solve. We use three methods that vary the LLM's input and observe whether this increases the hallucination rate. In current code benchmarks, state-of-the-art models hallucinate 3.2\\% of the time. Using our strategies, we can triple this rate, even in larger models. Anal…",
+  "authors": [
+   "Clarissa Miranda-Pena",
+   "Andrew Reeson",
+   "Cécile Paris",
+   "Josiah Poon",
+   "Jonathan K. Kummerfeld"
+  ],
+  "tags": [
+   "evals"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "a609fa33d84d",
+  "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+  "url": "https://arxiv.org/abs/2612.47634",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "interp",
+  "published": "2026-12-30T03:03:43+00:00",
+  "summary": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion methods share this problem: they condense the retrieved facts into a single passage that is appended to the query or interpolated with its embedding, and they either disturb the quer…",
+  "authors": [
+   "Seungwon Ha",
+   "Mujeen Sung",
+   "Donghee Choi"
+  ],
+  "tags": [
+   "steering"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
+  "id": "88853ed7f29c",
+  "title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
+  "url": "https://arxiv.org/abs/2612.47603",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-30T02:33:26+00:00",
+  "summary": "Coding agents have shown growing promise for optimizing the performance of real-world software, motivating recent benchmarks that assess this capability through executable workloads. However, these benchmarks typically provide only one or a few visible workloads per task due to the substantial expert effort required to construct high-quality workloads. These workloads then act as both optimization feedback and the final evaluation. Agents can thus obtain large reported speedups by exploiting properties of the observed inputs rather than resolving the underlying performance bottleneck, produci…",
+  "authors": [
+   "Jun Yang",
+   "Jack Luo",
+   "Wei Zhang",
+   "Shyam Ramji",
+   "Kexin Pei"
+  ],
+  "tags": [
+   "agents",
+   "evals"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
+ },
+ {
   "id": "1651f3127d97",
   "title": "Jarvis",
   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -796,6 +1056,23 @@
   "authors": [],
   "tags": [],
   "fetched_at": "2026-12-28T08:06:44+00:00"
+ },
+ {
+  "id": "f5ff18696177",
+  "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+  "url": "https://arxiv.org/abs/2612.47484",
+  "source": "arXiv",
+  "source_type": "paper",
+  "track": "ai-coding",
+  "published": "2026-12-27T14:25:50+00:00",
+  "summary": "The same coding agent, run five times on the same task, often succeeds in some runs and fails in others. On public leaderboard data with five runs per agent and task (two SWE-rebench sets with 48 configurations and the Terminal-Bench 2.0 leaderboard with 67), we audit which simple harness policies recover that variance with the agent's model held fixed, comparing each finding with a null model or noise baseline. 28-36% of (agent, task) pairs are flaky, pass@5 exceeds pass@1 by 13 to 18 points, and on about 100 tasks, telling two harness variants apart by 3 points takes 12 to 15 runs each. No…",
+  "authors": [
+   "Milad Shabani"
+  ],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2026-12-31T07:57:34+00:00"
  },
  {
   "id": "32a92165961b",
