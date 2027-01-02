@@ -1,5 +1,20 @@
 [
  {
+  "id": "e95e6495008e",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "source": "Simon Willison",
+  "source_type": "blog",
+  "track": "ai-coding",
+  "published": "2027-01-01T23:58:18+00:00",
+  "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we f…",
+  "authors": [],
+  "tags": [
+   "agents"
+  ],
+  "fetched_at": "2027-01-02T07:44:32+00:00"
+ },
+ {
   "id": "3d5549298cd0",
   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
   "url": "https://arxiv.org/abs/2612.51184",
